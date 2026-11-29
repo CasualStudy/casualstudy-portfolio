@@ -51355,43 +51355,43 @@
   },
   {
     "date": "2026-11-27",
-    "total_revenue": 40649247.39,
+    "total_revenue": 40649546.52,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
         "name": "Anthropic: Claude Opus 5.5",
-        "revenue": 10763097.99,
-        "total_tokens": 896924832770
+        "revenue": 10763115.18,
+        "total_tokens": 896926264626
       },
       {
         "id": "deepseek/deepseek-v4.1-flash",
         "name": "DeepSeek: DeepSeek V4.1 Flash",
-        "revenue": 4202303.31,
-        "total_tokens": 15008226115341
+        "revenue": 4202306.09,
+        "total_tokens": 15008236027251
       },
       {
         "id": "anthropic/claude-fable-5.2",
         "name": "Anthropic: Claude Fable 5.2",
-        "revenue": 3780110.6,
-        "total_tokens": 157504608318
+        "revenue": 3780228.05,
+        "total_tokens": 157509502073
       },
       {
         "id": "google/gemini-4-neon",
         "name": "Google: Gemini 4 Neon",
-        "revenue": 3662612.59,
-        "total_tokens": 406956954611
+        "revenue": 3662621.46,
+        "total_tokens": 406957940073
       },
       {
         "id": "openai/gpt-6.2-astra",
         "name": "OpenAI: GPT-6.2 Astra",
-        "revenue": 2942279.94,
-        "total_tokens": 122594997549
+        "revenue": 2942285.91,
+        "total_tokens": 122595246237
       },
       {
         "id": "moonshotai/kimi-k3.1-pro",
         "name": "MoonshotAI: Kimi K3.1 Pro",
-        "revenue": 2757212.56,
-        "total_tokens": 638051642214
+        "revenue": 2757226.48,
+        "total_tokens": 638054863673
       },
       {
         "id": "anthropic/claude-sonnet-5.5",
@@ -51408,56 +51408,56 @@
       {
         "id": "openai/gpt-6.1-sol",
         "name": "OpenAI: GPT-6.1 Sol",
-        "revenue": 1323080.26,
-        "total_tokens": 220513375904
+        "revenue": 1323080.8,
+        "total_tokens": 220513467315
       },
       {
         "id": "google/gemini-4-carbon",
         "name": "Google: Gemini 4 Carbon",
-        "revenue": 887940.99,
-        "total_tokens": 147990165383
+        "revenue": 888015.18,
+        "total_tokens": 148002529620
       },
       {
         "id": "moonshotai/kimi-k3",
         "name": "MoonshotAI: Kimi K3",
-        "revenue": 825223.88,
-        "total_tokens": 101929826797
+        "revenue": 825252.69,
+        "total_tokens": 101933385406
       },
       {
         "id": "google/gemini-4-argon",
         "name": "Google: Gemini 4 Argon",
-        "revenue": 640529.37,
-        "total_tokens": 106754894722
+        "revenue": 640530.26,
+        "total_tokens": 106755042866
       },
       {
         "id": "google/gemini-3.8-flash",
         "name": "Google: Gemini 3.8 Flash",
-        "revenue": 532646.57,
-        "total_tokens": 215210736467
+        "revenue": 532646.58,
+        "total_tokens": 215210737942
       },
       {
         "id": "openai/gpt-6.1-terra",
         "name": "OpenAI: GPT-6.1 Terra",
-        "revenue": 531716.4,
-        "total_tokens": 177238801314
+        "revenue": 531716.71,
+        "total_tokens": 177238902645
       },
       {
         "id": "deepseek/deepseek-v4.1-flash",
         "name": "DeepSeek: DeepSeek V4.1 Flash",
-        "revenue": 499539.56,
-        "total_tokens": 1784069844009
+        "revenue": 499540.56,
+        "total_tokens": 1784073423100
       },
       {
         "id": "z-ai/glm-5.3",
         "name": "Z.ai: GLM 5.3",
-        "revenue": 481734.52,
-        "total_tokens": 655465708018
+        "revenue": 481737.9,
+        "total_tokens": 655470305103
       },
       {
         "id": "z-ai/glm-5.3-flash",
         "name": "Z.ai: GLM 5.3 Flash",
-        "revenue": 415483.96,
-        "total_tokens": 1278412173966
+        "revenue": 415487.54,
+        "total_tokens": 1278423196247
       },
       {
         "id": "tencent/hy4-flash",
@@ -51474,14 +51474,14 @@
       {
         "id": "openai/gpt-6-luna",
         "name": "OpenAI: GPT-6 Luna",
-        "revenue": 324647.58,
-        "total_tokens": 1082158609247
+        "revenue": 324651.5,
+        "total_tokens": 1082171661614
       },
       {
         "id": "z-ai/glm-5.2",
         "name": "Z.ai: GLM 5.2",
-        "revenue": 232807.53,
-        "total_tokens": 153162851433
+        "revenue": 232808.28,
+        "total_tokens": 153163343046
       },
       {
         "id": "google/gemini-3-flash-preview",
@@ -51492,62 +51492,62 @@
       {
         "id": "minimax/minimax-m3.1-flash",
         "name": "MiniMax: MiniMax M3.1 Flash",
-        "revenue": 127918.61,
-        "total_tokens": 682232606490
+        "revenue": 127920.07,
+        "total_tokens": 682240367660
       },
       {
         "id": "anthropic/claude-haiku-5.5",
         "name": "Anthropic: Claude Haiku 5.5",
-        "revenue": 127781.97,
-        "total_tokens": 425939884592
+        "revenue": 127782.49,
+        "total_tokens": 425941646430
       },
       {
         "id": "deepseek/deepseek-v4-pro",
         "name": "DeepSeek: DeepSeek V4 Pro 0423",
-        "revenue": 113416.03,
-        "total_tokens": 105774559438
+        "revenue": 113416.32,
+        "total_tokens": 105774832969
       },
       {
         "id": "qwen/qwen3.8-27b",
         "name": "Qwen: Qwen3.8 27B",
-        "revenue": 106831.63,
-        "total_tokens": 105773892835
+        "revenue": 106832.61,
+        "total_tokens": 105774859905
       },
       {
         "id": "openai/gpt-5.6-luna",
         "name": "OpenAI: GPT-5.6 Luna",
-        "revenue": 87632.79,
-        "total_tokens": 125189696503
+        "revenue": 87632.88,
+        "total_tokens": 125189834240
       },
       {
         "id": "deepseek/deepseek-v4-pro",
         "name": "DeepSeek: DeepSeek V4 Pro 0423",
-        "revenue": 86740.95,
-        "total_tokens": 80896732011
+        "revenue": 86741.45,
+        "total_tokens": 80897196258
       },
       {
         "id": "meta/muse-spark-1.3-contributor",
         "name": "Meta: Muse Spark 1.3 Contributor",
-        "revenue": 74941.01,
-        "total_tokens": 499606734064
+        "revenue": 74941.02,
+        "total_tokens": 499606820793
       },
       {
         "id": "xiaomi/mimo-v2.6-flash",
         "name": "Xiaomi: MiMo-V2.6-Flash",
-        "revenue": 69412.32,
-        "total_tokens": 330534858465
+        "revenue": 69414.03,
+        "total_tokens": 330542990488
       },
       {
         "id": "tencent/hy4",
         "name": "Tencent: Hy4",
-        "revenue": 67760.87,
-        "total_tokens": 81272411033
+        "revenue": 67761.31,
+        "total_tokens": 81272933654
       },
       {
         "id": "xiaomi/mimo-v2.6-pro",
         "name": "Xiaomi: MiMo-V2.6-Pro",
-        "revenue": 63898.2,
-        "total_tokens": 97928270903
+        "revenue": 63901.49,
+        "total_tokens": 97933319892
       },
       {
         "id": "google/gemini-3.1-flash-lite",
@@ -51564,38 +51564,38 @@
       {
         "id": "deepseek/deepseek-v4-flash",
         "name": "DeepSeek: DeepSeek V4 Flash 0423",
-        "revenue": 53457.8,
-        "total_tokens": 395983715901
+        "revenue": 53458.1,
+        "total_tokens": 395985948199
       },
       {
         "id": "minimax/minimax-m3",
         "name": "MiniMax: MiniMax M3",
-        "revenue": 52285.87,
-        "total_tokens": 69714497267
+        "revenue": 52286.49,
+        "total_tokens": 69715319199
       },
       {
         "id": "thinkingmachines/inkling-2-small",
         "name": "Thinking Machines: Inkling 2 Small",
-        "revenue": 46876.06,
-        "total_tokens": 72117018366
+        "revenue": 46879.61,
+        "total_tokens": 72122480678
       },
       {
         "id": "qwen/qwen3.8-flash",
         "name": "Qwen: Qwen3.8 Flash",
-        "revenue": 43247.68,
-        "total_tokens": 139508648833
+        "revenue": 43247.76,
+        "total_tokens": 139508917543
       },
       {
         "id": "deepseek/deepseek-v4-flash",
         "name": "DeepSeek: DeepSeek V4 Flash 0423",
-        "revenue": 33627.98,
-        "total_tokens": 249096147651
+        "revenue": 33629.24,
+        "total_tokens": 249105498442
       },
       {
         "id": "google/gemma-4-31b-it",
         "name": "Google: Gemma 4 31B",
-        "revenue": 27456.33,
-        "total_tokens": 91521087291
+        "revenue": 27456.65,
+        "total_tokens": 91522172235
       },
       {
         "id": "openai/gpt-6-luna-pro",
@@ -51606,20 +51606,20 @@
       {
         "id": "upstage/solar-mini4",
         "name": "Upstage: Solar Mini 4",
-        "revenue": 17670.61,
-        "total_tokens": 141364891395
+        "revenue": 17670.62,
+        "total_tokens": 141364926926
       },
       {
         "id": "google/gemma-4-26b-a4b-it",
         "name": "Google: Gemma 4 26B A4B ",
-        "revenue": 16265.21,
-        "total_tokens": 98130980398
+        "revenue": 16265.35,
+        "total_tokens": 98131850574
       },
       {
         "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
         "name": "NVIDIA: Nemotron 3 Ultra (free)",
         "revenue": 0.0,
-        "total_tokens": 550093543221
+        "total_tokens": 550095690700
       },
       {
         "id": "baidu/ernie-5.5-flash-preview:free",
@@ -51631,13 +51631,295 @@
         "id": "nvidia/nemotron-3.5-super-vl:free",
         "name": "NVIDIA: Nemotron 3.5 Super VL (free)",
         "revenue": 0.0,
-        "total_tokens": 348188997270
+        "total_tokens": 348189370399
       },
       {
         "id": "particle-ai/particle-1:free",
         "name": "Particle AI: Particle-1 (free)",
         "revenue": 0.0,
         "total_tokens": 86984739418
+      }
+    ]
+  },
+  {
+    "date": "2026-11-28",
+    "total_revenue": 39899842.93,
+    "models": [
+      {
+        "id": "google/gemini-4-neon",
+        "name": "Google: Gemini 4 Neon",
+        "revenue": 8193637.5,
+        "total_tokens": 910404166328
+      },
+      {
+        "id": "anthropic/claude-opus-5.5",
+        "name": "Anthropic: Claude Opus 5.5",
+        "revenue": 7696618.37,
+        "total_tokens": 641384864487
+      },
+      {
+        "id": "deepseek/deepseek-v4.1-flash",
+        "name": "DeepSeek: DeepSeek V4.1 Flash",
+        "revenue": 5128949.49,
+        "total_tokens": 16598542045121
+      },
+      {
+        "id": "anthropic/claude-fable-5.2",
+        "name": "Anthropic: Claude Fable 5.2",
+        "revenue": 3049270.25,
+        "total_tokens": 127052927281
+      },
+      {
+        "id": "openai/gpt-6.2-astra",
+        "name": "OpenAI: GPT-6.2 Astra",
+        "revenue": 2674201.96,
+        "total_tokens": 111425081602
+      },
+      {
+        "id": "moonshotai/kimi-k3.1-pro",
+        "name": "MoonshotAI: Kimi K3.1 Pro",
+        "revenue": 2660770.96,
+        "total_tokens": 615733914170
+      },
+      {
+        "id": "anthropic/claude-sonnet-5.5",
+        "name": "Anthropic: Claude Sonnet 5.5",
+        "revenue": 1477447.89,
+        "total_tokens": 246241314597
+      },
+      {
+        "id": "openai/gpt-6.1-sol",
+        "name": "OpenAI: GPT-6.1 Sol",
+        "revenue": 1339359.23,
+        "total_tokens": 223226539152
+      },
+      {
+        "id": "openai/gpt-6.2-sol",
+        "name": "OpenAI: GPT-6.2 Sol",
+        "revenue": 1169423.92,
+        "total_tokens": 194903986822
+      },
+      {
+        "id": "google/gemini-4-carbon",
+        "name": "Google: Gemini 4 Carbon",
+        "revenue": 881168.81,
+        "total_tokens": 146861467913
+      },
+      {
+        "id": "moonshotai/kimi-k3",
+        "name": "MoonshotAI: Kimi K3",
+        "revenue": 827398.85,
+        "total_tokens": 102198474874
+      },
+      {
+        "id": "google/gemini-4-argon",
+        "name": "Google: Gemini 4 Argon",
+        "revenue": 513629.47,
+        "total_tokens": 85604912146
+      },
+      {
+        "id": "deepseek/deepseek-v4.1-flash",
+        "name": "DeepSeek: DeepSeek V4.1 Flash",
+        "revenue": 475717.81,
+        "total_tokens": 1539539824881
+      },
+      {
+        "id": "google/gemini-3.8-flash",
+        "name": "Google: Gemini 3.8 Flash",
+        "revenue": 448915.05,
+        "total_tokens": 181379816370
+      },
+      {
+        "id": "z-ai/glm-5.3-flash",
+        "name": "Z.ai: GLM 5.3 Flash",
+        "revenue": 386845.41,
+        "total_tokens": 1190293576983
+      },
+      {
+        "id": "z-ai/glm-5.3",
+        "name": "Z.ai: GLM 5.3",
+        "revenue": 384901.81,
+        "total_tokens": 523711556858
+      },
+      {
+        "id": "openai/gpt-6.1-terra",
+        "name": "OpenAI: GPT-6.1 Terra",
+        "revenue": 367725.53,
+        "total_tokens": 122575177519
+      },
+      {
+        "id": "tencent/hy4-flash",
+        "name": "Tencent: Hy4 flash",
+        "revenue": 353395.58,
+        "total_tokens": 4027300085112
+      },
+      {
+        "id": "google/gemini-4-hydrogen",
+        "name": "Google: Gemini 4 Hydrogen",
+        "revenue": 262551.14,
+        "total_tokens": 58344696860
+      },
+      {
+        "id": "openai/gpt-6-luna",
+        "name": "OpenAI: GPT-6 Luna",
+        "revenue": 215033.69,
+        "total_tokens": 716778969272
+      },
+      {
+        "id": "z-ai/glm-5.2",
+        "name": "Z.ai: GLM 5.2",
+        "revenue": 190236.74,
+        "total_tokens": 125155752320
+      },
+      {
+        "id": "google/gemini-3-flash-preview",
+        "name": "Google: Gemini 3 Flash Preview",
+        "revenue": 153688.58,
+        "total_tokens": 87822048335
+      },
+      {
+        "id": "minimax/minimax-m3.1-flash",
+        "name": "MiniMax: MiniMax M3.1 Flash",
+        "revenue": 123497.15,
+        "total_tokens": 658651456000
+      },
+      {
+        "id": "anthropic/claude-haiku-5.5",
+        "name": "Anthropic: Claude Haiku 5.5",
+        "revenue": 118391.61,
+        "total_tokens": 394638690763
+      },
+      {
+        "id": "deepseek/deepseek-v4-pro",
+        "name": "DeepSeek: DeepSeek V4 Pro 0423",
+        "revenue": 93894.95,
+        "total_tokens": 89526504581
+      },
+      {
+        "id": "meta/muse-spark-1.3-contributor",
+        "name": "Meta: Muse Spark 1.3 Contributor",
+        "revenue": 71094.02,
+        "total_tokens": 473960130774
+      },
+      {
+        "id": "deepseek/deepseek-v4-pro",
+        "name": "DeepSeek: DeepSeek V4 Pro 0423",
+        "revenue": 67117.03,
+        "total_tokens": 63994421114
+      },
+      {
+        "id": "xiaomi/mimo-v2.6-flash",
+        "name": "Xiaomi: MiMo-V2.6-Flash",
+        "revenue": 65928.69,
+        "total_tokens": 313946142495
+      },
+      {
+        "id": "xiaomi/mimo-v2.6-pro",
+        "name": "Xiaomi: MiMo-V2.6-Pro",
+        "revenue": 65851.29,
+        "total_tokens": 100921517295
+      },
+      {
+        "id": "tencent/hy4",
+        "name": "Tencent: Hy4",
+        "revenue": 63867.15,
+        "total_tokens": 76602275108
+      },
+      {
+        "id": "openai/gpt-5.6-luna",
+        "name": "OpenAI: GPT-5.6 Luna",
+        "revenue": 62206.89,
+        "total_tokens": 88866985853
+      },
+      {
+        "id": "minimax/minimax-m3",
+        "name": "MiniMax: MiniMax M3",
+        "revenue": 54471.48,
+        "total_tokens": 72628633342
+      },
+      {
+        "id": "thinkingmachines/inkling-2-small",
+        "name": "Thinking Machines: Inkling 2 Small",
+        "revenue": 46687.11,
+        "total_tokens": 143652643441
+      },
+      {
+        "id": "deepseek/deepseek-v4-flash",
+        "name": "DeepSeek: DeepSeek V4 Flash 0423",
+        "revenue": 41165.77,
+        "total_tokens": 304931610396
+      },
+      {
+        "id": "meta/muse-ember",
+        "name": "Meta: Muse Ember",
+        "revenue": 40962.67,
+        "total_tokens": 136542235034
+      },
+      {
+        "id": "deepseek/deepseek-v4-flash",
+        "name": "DeepSeek: DeepSeek V4 Flash 0423",
+        "revenue": 32481.32,
+        "total_tokens": 240602346186
+      },
+      {
+        "id": "google/gemma-4-31b-it",
+        "name": "Google: Gemma 4 31B",
+        "revenue": 25303.35,
+        "total_tokens": 84344486171
+      },
+      {
+        "id": "qwen/qwen3.8-flash",
+        "name": "Qwen: Qwen3.8 Flash",
+        "revenue": 23911.16,
+        "total_tokens": 77132767575
+      },
+      {
+        "id": "openai/gpt-6-luna-pro",
+        "name": "OpenAI: GPT-6 Luna Pro",
+        "revenue": 19196.95,
+        "total_tokens": 63989835851
+      },
+      {
+        "id": "upstage/solar-mini4",
+        "name": "Upstage: Solar Mini 4",
+        "revenue": 17219.98,
+        "total_tokens": 137759816915
+      },
+      {
+        "id": "google/gemma-4-26b-a4b-it",
+        "name": "Google: Gemma 4 26B A4B ",
+        "revenue": 13681.3,
+        "total_tokens": 93547331401
+      },
+      {
+        "id": "mistralai/mistral-nemo",
+        "name": "Mistral: Mistral Nemo",
+        "revenue": 2025.02,
+        "total_tokens": 68644576502
+      },
+      {
+        "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "name": "NVIDIA: Nemotron 3 Ultra (free)",
+        "revenue": 0.0,
+        "total_tokens": 636497246575
+      },
+      {
+        "id": "baidu/ernie-5.5-flash-preview:free",
+        "name": "Baidu: ERNIE-5.5-Flash-Preview (free)",
+        "revenue": 0.0,
+        "total_tokens": 412178619801
+      },
+      {
+        "id": "nvidia/nemotron-3.5-super-vl:free",
+        "name": "NVIDIA: Nemotron 3.5 Super VL (free)",
+        "revenue": 0.0,
+        "total_tokens": 347865583940
+      },
+      {
+        "id": "particle-ai/particle-1:free",
+        "name": "Particle AI: Particle-1 (free)",
+        "revenue": 0.0,
+        "total_tokens": 116606460023
       }
     ]
   }
