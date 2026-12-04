@@ -35497,7 +35497,7 @@
   },
   {
     "date": "2026-10-02",
-    "total_revenue": 32200766.69,
+    "total_revenue": 32194318.07,
     "models": [
       {
         "id": "openai/gpt-6-astra",
@@ -35740,12 +35740,6 @@
         "total_tokens": 76460953490
       },
       {
-        "id": "upstage/solar-mini4",
-        "name": "Upstage: Solar Mini 4",
-        "revenue": 6448.62,
-        "total_tokens": 51588961453
-      },
-      {
         "id": "qwen/qwen3.7-flash",
         "name": "Qwen: Qwen3.7 Flash",
         "revenue": 4398.96,
@@ -35773,7 +35767,7 @@
   },
   {
     "date": "2026-10-03",
-    "total_revenue": 22548418.14,
+    "total_revenue": 22531263.44,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -35986,12 +35980,6 @@
         "total_tokens": 50729927662
       },
       {
-        "id": "upstage/solar-mini4",
-        "name": "Upstage: Solar Mini 4",
-        "revenue": 17154.7,
-        "total_tokens": 137237584649
-      },
-      {
         "id": "deepseek/deepseek-v4-flash",
         "name": "DeepSeek: DeepSeek V4 Flash 0423",
         "revenue": 16728.11,
@@ -36055,7 +36043,7 @@
   },
   {
     "date": "2026-10-04",
-    "total_revenue": 20979343.94,
+    "total_revenue": 20962451.47,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -36262,12 +36250,6 @@
         "total_tokens": 55154430081
       },
       {
-        "id": "upstage/solar-mini4",
-        "name": "Upstage: Solar Mini 4",
-        "revenue": 16892.47,
-        "total_tokens": 135139799713
-      },
-      {
         "id": "nvidia/nemotron-3-super-120b-a12b",
         "name": "NVIDIA: Nemotron 3 Super",
         "revenue": 16375.83,
@@ -36331,7 +36313,7 @@
   },
   {
     "date": "2026-10-05",
-    "total_revenue": 33714986.76,
+    "total_revenue": 33706757.95,
     "models": [
       {
         "id": "deepseek/deepseek-v4.1-flash",
@@ -36562,12 +36544,6 @@
         "total_tokens": 63093048230
       },
       {
-        "id": "upstage/solar-mini4",
-        "name": "Upstage: Solar Mini 4",
-        "revenue": 8228.81,
-        "total_tokens": 65830503003
-      },
-      {
         "id": "google/gemma-4-26b-a4b-it",
         "name": "Google: Gemma 4 26B A4B ",
         "revenue": 7745.27,
@@ -36607,7 +36583,7 @@
   },
   {
     "date": "2026-10-06",
-    "total_revenue": 36972596.4,
+    "total_revenue": 36957580.11,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -36832,12 +36808,6 @@
         "total_tokens": 63542805988
       },
       {
-        "id": "upstage/solar-mini4",
-        "name": "Upstage: Solar Mini 4",
-        "revenue": 15016.29,
-        "total_tokens": 120130336225
-      },
-      {
         "id": "google/gemma-4-31b-it",
         "name": "Google: Gemma 4 31B",
         "revenue": 13280.5,
@@ -36889,7 +36859,7 @@
   },
   {
     "date": "2026-10-07",
-    "total_revenue": 37697329.67,
+    "total_revenue": 37676588.67,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -37108,12 +37078,6 @@
         "total_tokens": 93030123140
       },
       {
-        "id": "upstage/solar-mini4",
-        "name": "Upstage: Solar Mini 4",
-        "revenue": 20741.0,
-        "total_tokens": 165928029758
-      },
-      {
         "id": "qwen/qwen3.8-flash",
         "name": "Qwen: Qwen3.8 Flash",
         "revenue": 20580.85,
@@ -37171,7 +37135,7 @@
   },
   {
     "date": "2026-10-08",
-    "total_revenue": 38215604.64,
+    "total_revenue": 38196476.28,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -37228,8 +37192,8 @@
         "total_tokens": 246925979420
       },
       {
-        "id": "stepfun/step-5-preview",
-        "name": "StepFun: Step 5 Preview",
+        "id": "stepfun/step-5",
+        "name": "StepFun: Step 5",
         "revenue": 1169554.93,
         "total_tokens": 632191853921
       },
@@ -37402,12 +37366,6 @@
         "total_tokens": 88067827771
       },
       {
-        "id": "upstage/solar-mini4",
-        "name": "Upstage: Solar Mini 4",
-        "revenue": 19128.36,
-        "total_tokens": 153026882440
-      },
-      {
         "id": "google/gemma-4-31b-it",
         "name": "Google: Gemma 4 31B",
         "revenue": 14622.59,
@@ -37453,7 +37411,7 @@
   },
   {
     "date": "2026-10-09",
-    "total_revenue": 42860345.33,
+    "total_revenue": 42840138.66,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -37462,8 +37420,8 @@
         "total_tokens": 830267538712
       },
       {
-        "id": "stepfun/step-5-preview",
-        "name": "StepFun: Step 5 Preview",
+        "id": "stepfun/step-5",
+        "name": "StepFun: Step 5",
         "revenue": 4786624.8,
         "total_tokens": 2587364754135
       },
@@ -37684,12 +37642,6 @@
         "total_tokens": 91059115593
       },
       {
-        "id": "upstage/solar-mini4",
-        "name": "Upstage: Solar Mini 4",
-        "revenue": 20206.67,
-        "total_tokens": 161653344858
-      },
-      {
         "id": "qwen/qwen3.8-flash",
         "name": "Qwen: Qwen3.8 Flash",
         "revenue": 17425.35,
@@ -37735,7 +37687,7 @@
   },
   {
     "date": "2026-10-10",
-    "total_revenue": 37939293.41,
+    "total_revenue": 37923882.84,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -37744,8 +37696,8 @@
         "total_tokens": 699435464442
       },
       {
-        "id": "stepfun/step-5-preview",
-        "name": "StepFun: Step 5 Preview",
+        "id": "stepfun/step-5",
+        "name": "StepFun: Step 5",
         "revenue": 5827299.03,
         "total_tokens": 3149891365259
       },
@@ -37966,12 +37918,6 @@
         "total_tokens": 75754770916
       },
       {
-        "id": "upstage/solar-mini4",
-        "name": "Upstage: Solar Mini 4",
-        "revenue": 15410.57,
-        "total_tokens": 123284525668
-      },
-      {
         "id": "google/gemma-4-31b-it",
         "name": "Google: Gemma 4 31B",
         "revenue": 14014.18,
@@ -38017,7 +37963,7 @@
   },
   {
     "date": "2026-10-11",
-    "total_revenue": 38833118.14,
+    "total_revenue": 38815329.95,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -38026,8 +37972,8 @@
         "total_tokens": 689978363698
       },
       {
-        "id": "stepfun/step-5-preview",
-        "name": "StepFun: Step 5 Preview",
+        "id": "stepfun/step-5",
+        "name": "StepFun: Step 5",
         "revenue": 4563696.57,
         "total_tokens": 2466863011089
       },
@@ -38248,12 +38194,6 @@
         "total_tokens": 68505004084
       },
       {
-        "id": "upstage/solar-mini4",
-        "name": "Upstage: Solar Mini 4",
-        "revenue": 17788.19,
-        "total_tokens": 142305493175
-      },
-      {
         "id": "google/gemini-2.5-flash-lite",
         "name": "Google: Gemini 2.5 Flash Lite",
         "revenue": 16972.93,
@@ -38299,7 +38239,7 @@
   },
   {
     "date": "2026-10-12",
-    "total_revenue": 42047583.4,
+    "total_revenue": 42029675.69,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -38308,8 +38248,8 @@
         "total_tokens": 788542034297
       },
       {
-        "id": "stepfun/step-5-preview",
-        "name": "StepFun: Step 5 Preview",
+        "id": "stepfun/step-5",
+        "name": "StepFun: Step 5",
         "revenue": 6010741.31,
         "total_tokens": 3249049356669
       },
@@ -38530,12 +38470,6 @@
         "total_tokens": 90624278405
       },
       {
-        "id": "upstage/solar-mini4",
-        "name": "Upstage: Solar Mini 4",
-        "revenue": 17907.71,
-        "total_tokens": 143261706428
-      },
-      {
         "id": "google/gemma-4-31b-it",
         "name": "Google: Gemma 4 31B",
         "revenue": 15690.39,
@@ -38575,7 +38509,7 @@
   },
   {
     "date": "2026-10-13",
-    "total_revenue": 40511538.08,
+    "total_revenue": 40494108.75,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -38584,8 +38518,8 @@
         "total_tokens": 931821267503
       },
       {
-        "id": "stepfun/step-5-preview",
-        "name": "StepFun: Step 5 Preview",
+        "id": "stepfun/step-5",
+        "name": "StepFun: Step 5",
         "revenue": 5487929.65,
         "total_tokens": 2966448461113
       },
@@ -38812,12 +38746,6 @@
         "total_tokens": 94147593219
       },
       {
-        "id": "upstage/solar-mini4",
-        "name": "Upstage: Solar Mini 4",
-        "revenue": 17429.33,
-        "total_tokens": 139434666418
-      },
-      {
         "id": "google/gemma-4-31b-it",
         "name": "Google: Gemma 4 31B",
         "revenue": 15662.59,
@@ -38857,7 +38785,7 @@
   },
   {
     "date": "2026-10-14",
-    "total_revenue": 38803294.82,
+    "total_revenue": 38786264.25,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -38866,8 +38794,8 @@
         "total_tokens": 887438539653
       },
       {
-        "id": "stepfun/step-5-preview",
-        "name": "StepFun: Step 5 Preview",
+        "id": "stepfun/step-5",
+        "name": "StepFun: Step 5",
         "revenue": 6914313.95,
         "total_tokens": 3737466999284
       },
@@ -39106,12 +39034,6 @@
         "total_tokens": 96844437523
       },
       {
-        "id": "upstage/solar-mini4",
-        "name": "Upstage: Solar Mini 4",
-        "revenue": 17030.57,
-        "total_tokens": 136244591219
-      },
-      {
         "id": "google/gemma-4-31b-it",
         "name": "Google: Gemma 4 31B",
         "revenue": 15932.09,
@@ -39139,7 +39061,7 @@
   },
   {
     "date": "2026-10-15",
-    "total_revenue": 37971258.26,
+    "total_revenue": 37953395.63,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -39148,8 +39070,8 @@
         "total_tokens": 1019903781529
       },
       {
-        "id": "stepfun/step-5-preview",
-        "name": "StepFun: Step 5 Preview",
+        "id": "stepfun/step-5",
+        "name": "StepFun: Step 5",
         "revenue": 2451249.51,
         "total_tokens": 1324999735450
       },
@@ -39382,12 +39304,6 @@
         "total_tokens": 77246591160
       },
       {
-        "id": "upstage/solar-mini4",
-        "name": "Upstage: Solar Mini 4",
-        "revenue": 17862.63,
-        "total_tokens": 142901067719
-      },
-      {
         "id": "openai/gpt-oss-120b",
         "name": "OpenAI: gpt-oss-120b",
         "revenue": 10019.52,
@@ -39415,7 +39331,7 @@
   },
   {
     "date": "2026-10-16",
-    "total_revenue": 35189175.34,
+    "total_revenue": 35170864.93,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -39514,8 +39430,8 @@
         "total_tokens": 65252915513
       },
       {
-        "id": "stepfun/step-5-preview",
-        "name": "StepFun: Step 5 Preview",
+        "id": "stepfun/step-5",
+        "name": "StepFun: Step 5",
         "revenue": 331177.2,
         "total_tokens": 179014703322
       },
@@ -39664,12 +39580,6 @@
         "total_tokens": 62480574708
       },
       {
-        "id": "upstage/solar-mini4",
-        "name": "Upstage: Solar Mini 4",
-        "revenue": 18310.41,
-        "total_tokens": 146483295376
-      },
-      {
         "id": "nvidia/nemotron-3.5-super-vl:free",
         "name": "NVIDIA: Nemotron 3.5 Super VL (free)",
         "revenue": 0.0,
@@ -39691,7 +39601,7 @@
   },
   {
     "date": "2026-10-17",
-    "total_revenue": 24384997.22,
+    "total_revenue": 24366393.05,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -39922,12 +39832,6 @@
         "total_tokens": 83459511115
       },
       {
-        "id": "upstage/solar-mini4",
-        "name": "Upstage: Solar Mini 4",
-        "revenue": 18604.17,
-        "total_tokens": 148833322931
-      },
-      {
         "id": "openai/gpt-6-luna-pro",
         "name": "OpenAI: GPT-6 Luna Pro",
         "revenue": 13519.26,
@@ -39967,7 +39871,7 @@
   },
   {
     "date": "2026-10-18",
-    "total_revenue": 22496989.79,
+    "total_revenue": 22478782.42,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -40174,12 +40078,6 @@
         "total_tokens": 73911684440
       },
       {
-        "id": "upstage/solar-mini4",
-        "name": "Upstage: Solar Mini 4",
-        "revenue": 18207.37,
-        "total_tokens": 145658930334
-      },
-      {
         "id": "openai/gpt-oss-120b",
         "name": "OpenAI: gpt-oss-120b",
         "revenue": 17080.62,
@@ -40243,7 +40141,7 @@
   },
   {
     "date": "2026-10-19",
-    "total_revenue": 30547357.22,
+    "total_revenue": 30528128.8,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -40474,12 +40372,6 @@
         "total_tokens": 73690070170
       },
       {
-        "id": "upstage/solar-mini4",
-        "name": "Upstage: Solar Mini 4",
-        "revenue": 19228.42,
-        "total_tokens": 153827361817
-      },
-      {
         "id": "upstage/solar-pro4",
         "name": "Upstage: Solar Pro 4",
         "revenue": 17693.29,
@@ -40519,7 +40411,7 @@
   },
   {
     "date": "2026-10-20",
-    "total_revenue": 37876201.64,
+    "total_revenue": 37857198.22,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -40570,8 +40462,8 @@
         "total_tokens": 3912882323169
       },
       {
-        "id": "stepfun/step-5-preview",
-        "name": "StepFun: Step 5 Preview",
+        "id": "stepfun/step-5",
+        "name": "StepFun: Step 5",
         "revenue": 1047091.19,
         "total_tokens": 565995238278
       },
@@ -40756,12 +40648,6 @@
         "total_tokens": 78593875745
       },
       {
-        "id": "upstage/solar-mini4",
-        "name": "Upstage: Solar Mini 4",
-        "revenue": 19003.42,
-        "total_tokens": 152027351444
-      },
-      {
         "id": "google/gemini-2.5-flash-lite",
         "name": "Google: Gemini 2.5 Flash Lite",
         "revenue": 15978.56,
@@ -40795,7 +40681,7 @@
   },
   {
     "date": "2026-10-21",
-    "total_revenue": 38554270.09,
+    "total_revenue": 38533833.33,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -40882,8 +40768,8 @@
         "total_tokens": 4984608777958
       },
       {
-        "id": "stepfun/step-5-preview",
-        "name": "StepFun: Step 5 Preview",
+        "id": "stepfun/step-5",
+        "name": "StepFun: Step 5",
         "revenue": 434017.77,
         "total_tokens": 234604199857
       },
@@ -41044,12 +40930,6 @@
         "total_tokens": 55962699809
       },
       {
-        "id": "upstage/solar-mini4",
-        "name": "Upstage: Solar Mini 4",
-        "revenue": 20436.76,
-        "total_tokens": 163494090374
-      },
-      {
         "id": "google/gemma-4-26b-a4b-it",
         "name": "Google: Gemma 4 26B A4B ",
         "revenue": 9178.6,
@@ -41077,7 +40957,7 @@
   },
   {
     "date": "2026-10-22",
-    "total_revenue": 47001335.36,
+    "total_revenue": 46975879.81,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -41146,8 +41026,8 @@
         "total_tokens": 3333185271894
       },
       {
-        "id": "stepfun/step-5-preview",
-        "name": "StepFun: Step 5 Preview",
+        "id": "stepfun/step-5",
+        "name": "StepFun: Step 5",
         "revenue": 1183926.97,
         "total_tokens": 639960525309
       },
@@ -41314,12 +41194,6 @@
         "total_tokens": 70586108992
       },
       {
-        "id": "upstage/solar-mini4",
-        "name": "Upstage: Solar Mini 4",
-        "revenue": 25455.55,
-        "total_tokens": 203644396507
-      },
-      {
         "id": "google/gemma-4-31b-it",
         "name": "Google: Gemma 4 31B",
         "revenue": 23517.01,
@@ -41359,7 +41233,7 @@
   },
   {
     "date": "2026-10-23",
-    "total_revenue": 49246087.38,
+    "total_revenue": 49221389.13,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -41428,8 +41302,8 @@
         "total_tokens": 816357756313
       },
       {
-        "id": "stepfun/step-5-preview",
-        "name": "StepFun: Step 5 Preview",
+        "id": "stepfun/step-5",
+        "name": "StepFun: Step 5",
         "revenue": 1081290.9,
         "total_tokens": 584481568476
       },
@@ -41596,12 +41470,6 @@
         "total_tokens": 71257373570
       },
       {
-        "id": "upstage/solar-mini4",
-        "name": "Upstage: Solar Mini 4",
-        "revenue": 24698.25,
-        "total_tokens": 197585970301
-      },
-      {
         "id": "openai/gpt-6-luna-pro",
         "name": "OpenAI: GPT-6 Luna Pro",
         "revenue": 19902.61,
@@ -41641,7 +41509,7 @@
   },
   {
     "date": "2026-10-24",
-    "total_revenue": 33484711.57,
+    "total_revenue": 33462440.23,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -41680,8 +41548,8 @@
         "total_tokens": 978259499188
       },
       {
-        "id": "stepfun/step-5-preview",
-        "name": "StepFun: Step 5 Preview",
+        "id": "stepfun/step-5",
+        "name": "StepFun: Step 5",
         "revenue": 1479887.0,
         "total_tokens": 799938919712
       },
@@ -41866,12 +41734,6 @@
         "total_tokens": 72995993431
       },
       {
-        "id": "upstage/solar-mini4",
-        "name": "Upstage: Solar Mini 4",
-        "revenue": 22271.34,
-        "total_tokens": 178170755280
-      },
-      {
         "id": "openai/gpt-6-luna",
         "name": "OpenAI: GPT-6 Luna",
         "revenue": 17509.96,
@@ -41923,7 +41785,7 @@
   },
   {
     "date": "2026-10-25",
-    "total_revenue": 27701972.12,
+    "total_revenue": 27679801.99,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -41950,8 +41812,8 @@
         "total_tokens": 252710384035
       },
       {
-        "id": "stepfun/step-5-preview",
-        "name": "StepFun: Step 5 Preview",
+        "id": "stepfun/step-5",
+        "name": "StepFun: Step 5",
         "revenue": 1480980.98,
         "total_tokens": 800530259513
       },
@@ -42148,12 +42010,6 @@
         "total_tokens": 66541466190
       },
       {
-        "id": "upstage/solar-mini4",
-        "name": "Upstage: Solar Mini 4",
-        "revenue": 22170.13,
-        "total_tokens": 177361024860
-      },
-      {
         "id": "google/gemma-4-31b-it",
         "name": "Google: Gemma 4 31B",
         "revenue": 15952.62,
@@ -42205,7 +42061,7 @@
   },
   {
     "date": "2026-10-26",
-    "total_revenue": 34914761.13,
+    "total_revenue": 34889751.6,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -42244,8 +42100,8 @@
         "total_tokens": 51390089827
       },
       {
-        "id": "stepfun/step-5-preview",
-        "name": "StepFun: Step 5 Preview",
+        "id": "stepfun/step-5",
+        "name": "StepFun: Step 5",
         "revenue": 1481564.11,
         "total_tokens": 800845463367
       },
@@ -42442,12 +42298,6 @@
         "total_tokens": 67554602305
       },
       {
-        "id": "upstage/solar-mini4",
-        "name": "Upstage: Solar Mini 4",
-        "revenue": 25009.53,
-        "total_tokens": 200076267663
-      },
-      {
         "id": "google/gemma-4-31b-it",
         "name": "Google: Gemma 4 31B",
         "revenue": 19921.62,
@@ -42487,7 +42337,7 @@
   },
   {
     "date": "2026-10-27",
-    "total_revenue": 36729303.72,
+    "total_revenue": 36703380.71,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -42532,8 +42382,8 @@
         "total_tokens": 6042199685349
       },
       {
-        "id": "stepfun/step-5-preview",
-        "name": "StepFun: Step 5 Preview",
+        "id": "stepfun/step-5",
+        "name": "StepFun: Step 5",
         "revenue": 1483066.82,
         "total_tokens": 801657742227
       },
@@ -42712,12 +42562,6 @@
         "total_tokens": 73158861997
       },
       {
-        "id": "upstage/solar-mini4",
-        "name": "Upstage: Solar Mini 4",
-        "revenue": 25923.01,
-        "total_tokens": 207384071400
-      },
-      {
         "id": "qwen/qwen3.8-flash",
         "name": "Qwen: Qwen3.8 Flash",
         "revenue": 25658.47,
@@ -42769,7 +42613,7 @@
   },
   {
     "date": "2026-10-28",
-    "total_revenue": 39880810.45,
+    "total_revenue": 39855389.38,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -42814,8 +42658,8 @@
         "total_tokens": 7296949088020
       },
       {
-        "id": "stepfun/step-5-preview",
-        "name": "StepFun: Step 5 Preview",
+        "id": "stepfun/step-5",
+        "name": "StepFun: Step 5",
         "revenue": 1776295.33,
         "total_tokens": 960159640416
       },
@@ -42994,12 +42838,6 @@
         "total_tokens": 92779774505
       },
       {
-        "id": "upstage/solar-mini4",
-        "name": "Upstage: Solar Mini 4",
-        "revenue": 25421.07,
-        "total_tokens": 203368574178
-      },
-      {
         "id": "upstage/solar-pro4",
         "name": "Upstage: Solar Pro 4",
         "revenue": 23833.29,
@@ -43051,7 +42889,7 @@
   },
   {
     "date": "2026-10-29",
-    "total_revenue": 47900032.37,
+    "total_revenue": 47876233.72,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -43096,8 +42934,8 @@
         "total_tokens": 8056121268720
       },
       {
-        "id": "stepfun/step-5-preview",
-        "name": "StepFun: Step 5 Preview",
+        "id": "stepfun/step-5",
+        "name": "StepFun: Step 5",
         "revenue": 2178449.07,
         "total_tokens": 1177540037455
       },
@@ -43282,12 +43120,6 @@
         "total_tokens": 67214293735
       },
       {
-        "id": "upstage/solar-mini4",
-        "name": "Upstage: Solar Mini 4",
-        "revenue": 23798.65,
-        "total_tokens": 190389176085
-      },
-      {
         "id": "google/gemma-4-31b-it",
         "name": "Google: Gemma 4 31B",
         "revenue": 23479.1,
@@ -43327,7 +43159,7 @@
   },
   {
     "date": "2026-10-30",
-    "total_revenue": 40227288.74,
+    "total_revenue": 40202477.34,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -43372,8 +43204,8 @@
         "total_tokens": 360515924542
       },
       {
-        "id": "stepfun/step-5-preview",
-        "name": "StepFun: Step 5 Preview",
+        "id": "stepfun/step-5",
+        "name": "StepFun: Step 5",
         "revenue": 1775779.9,
         "total_tokens": 959881026860
       },
@@ -43552,12 +43384,6 @@
         "total_tokens": 82854978420
       },
       {
-        "id": "upstage/solar-mini4",
-        "name": "Upstage: Solar Mini 4",
-        "revenue": 24811.4,
-        "total_tokens": 198491236337
-      },
-      {
         "id": "openai/gpt-oss-120b",
         "name": "OpenAI: gpt-oss-120b",
         "revenue": 23842.91,
@@ -43609,7 +43435,7 @@
   },
   {
     "date": "2026-10-31",
-    "total_revenue": 26734739.26,
+    "total_revenue": 26712074.17,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -43642,8 +43468,8 @@
         "total_tokens": 52239723449
       },
       {
-        "id": "stepfun/step-5-preview",
-        "name": "StepFun: Step 5 Preview",
+        "id": "stepfun/step-5",
+        "name": "StepFun: Step 5",
         "revenue": 1479396.55,
         "total_tokens": 799673810182
       },
@@ -43834,12 +43660,6 @@
         "total_tokens": 313261568139
       },
       {
-        "id": "upstage/solar-mini4",
-        "name": "Upstage: Solar Mini 4",
-        "revenue": 22665.09,
-        "total_tokens": 181320754725
-      },
-      {
         "id": "openai/gpt-6-luna-pro",
         "name": "OpenAI: GPT-6 Luna Pro",
         "revenue": 21233.14,
@@ -43891,7 +43711,7 @@
   },
   {
     "date": "2026-11-01",
-    "total_revenue": 26773113.66,
+    "total_revenue": 26747367.73,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -43924,8 +43744,8 @@
         "total_tokens": 201545384846
       },
       {
-        "id": "stepfun/step-5-preview",
-        "name": "StepFun: Step 5 Preview",
+        "id": "stepfun/step-5",
+        "name": "StepFun: Step 5",
         "revenue": 1383066.01,
         "total_tokens": 747603247369
       },
@@ -44110,12 +43930,6 @@
         "total_tokens": 84725535798
       },
       {
-        "id": "upstage/solar-mini4",
-        "name": "Upstage: Solar Mini 4",
-        "revenue": 25745.93,
-        "total_tokens": 205967470099
-      },
-      {
         "id": "openai/gpt-6-luna-pro",
         "name": "OpenAI: GPT-6 Luna Pro",
         "revenue": 20763.1,
@@ -44179,7 +43993,7 @@
   },
   {
     "date": "2026-11-02",
-    "total_revenue": 39593967.03,
+    "total_revenue": 39567110.42,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -44224,8 +44038,8 @@
         "total_tokens": 260940929636
       },
       {
-        "id": "stepfun/step-5-preview",
-        "name": "StepFun: Step 5 Preview",
+        "id": "stepfun/step-5",
+        "name": "StepFun: Step 5",
         "revenue": 1871602.2,
         "total_tokens": 1011676864857
       },
@@ -44404,12 +44218,6 @@
         "total_tokens": 94217137358
       },
       {
-        "id": "upstage/solar-mini4",
-        "name": "Upstage: Solar Mini 4",
-        "revenue": 26856.61,
-        "total_tokens": 214852880157
-      },
-      {
         "id": "upstage/solar-pro4",
         "name": "Upstage: Solar Pro 4",
         "revenue": 25819.19,
@@ -44467,7 +44275,7 @@
   },
   {
     "date": "2026-11-03",
-    "total_revenue": 41088781.61,
+    "total_revenue": 41061353.71,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -44512,8 +44320,8 @@
         "total_tokens": 385039983171
       },
       {
-        "id": "stepfun/step-5-preview",
-        "name": "StepFun: Step 5 Preview",
+        "id": "stepfun/step-5",
+        "name": "StepFun: Step 5",
         "revenue": 1886316.6,
         "total_tokens": 1019630594327
       },
@@ -44704,12 +44512,6 @@
         "total_tokens": 74494936028
       },
       {
-        "id": "upstage/solar-mini4",
-        "name": "Upstage: Solar Mini 4",
-        "revenue": 27427.9,
-        "total_tokens": 219423225298
-      },
-      {
         "id": "nvidia/nemotron-3.5-super-vl",
         "name": "NVIDIA: Nemotron 3.5 Super VL",
         "revenue": 23236.71,
@@ -44755,7 +44557,7 @@
   },
   {
     "date": "2026-11-04",
-    "total_revenue": 40384930.84,
+    "total_revenue": 40358882.49,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -44794,8 +44596,8 @@
         "total_tokens": 394268011937
       },
       {
-        "id": "stepfun/step-5-preview",
-        "name": "StepFun: Step 5 Preview",
+        "id": "stepfun/step-5",
+        "name": "StepFun: Step 5",
         "revenue": 1884027.75,
         "total_tokens": 1018393380367
       },
@@ -44986,12 +44788,6 @@
         "total_tokens": 89249466353
       },
       {
-        "id": "upstage/solar-mini4",
-        "name": "Upstage: Solar Mini 4",
-        "revenue": 26048.35,
-        "total_tokens": 208386767981
-      },
-      {
         "id": "google/gemma-4-31b-it",
         "name": "Google: Gemma 4 31B",
         "revenue": 20423.35,
@@ -45031,7 +44827,7 @@
   },
   {
     "date": "2026-11-05",
-    "total_revenue": 40044864.53,
+    "total_revenue": 40019739.67,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -45070,8 +44866,8 @@
         "total_tokens": 71844890530
       },
       {
-        "id": "stepfun/step-5-preview",
-        "name": "StepFun: Step 5 Preview",
+        "id": "stepfun/step-5",
+        "name": "StepFun: Step 5",
         "revenue": 2050761.75,
         "total_tokens": 1108519867400
       },
@@ -45262,12 +45058,6 @@
         "total_tokens": 95215549920
       },
       {
-        "id": "upstage/solar-mini4",
-        "name": "Upstage: Solar Mini 4",
-        "revenue": 25124.86,
-        "total_tokens": 200998847222
-      },
-      {
         "id": "google/gemma-4-31b-it",
         "name": "Google: Gemma 4 31B",
         "revenue": 19789.66,
@@ -45307,7 +45097,7 @@
   },
   {
     "date": "2026-11-06",
-    "total_revenue": 39194510.65,
+    "total_revenue": 39169416.85,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -45346,8 +45136,8 @@
         "total_tokens": 7825657438622
       },
       {
-        "id": "stepfun/step-5-preview",
-        "name": "StepFun: Step 5 Preview",
+        "id": "stepfun/step-5",
+        "name": "StepFun: Step 5",
         "revenue": 2073341.25,
         "total_tokens": 1120725000893
       },
@@ -45532,12 +45322,6 @@
         "total_tokens": 87832479572
       },
       {
-        "id": "upstage/solar-mini4",
-        "name": "Upstage: Solar Mini 4",
-        "revenue": 25093.8,
-        "total_tokens": 200750365045
-      },
-      {
         "id": "google/gemma-4-31b-it",
         "name": "Google: Gemma 4 31B",
         "revenue": 20510.4,
@@ -45583,7 +45367,7 @@
   },
   {
     "date": "2026-11-07",
-    "total_revenue": 31417217.12,
+    "total_revenue": 31393439.19,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -45616,8 +45400,8 @@
         "total_tokens": 6984338620815
       },
       {
-        "id": "stepfun/step-5-preview",
-        "name": "StepFun: Step 5 Preview",
+        "id": "stepfun/step-5",
+        "name": "StepFun: Step 5",
         "revenue": 1778801.07,
         "total_tokens": 961514090847
       },
@@ -45790,12 +45574,6 @@
         "total_tokens": 71729030135
       },
       {
-        "id": "upstage/solar-mini4",
-        "name": "Upstage: Solar Mini 4",
-        "revenue": 23777.93,
-        "total_tokens": 190223473148
-      },
-      {
         "id": "nvidia/nemotron-3.5-super-vl",
         "name": "NVIDIA: Nemotron 3.5 Super VL",
         "revenue": 22080.34,
@@ -45859,7 +45637,7 @@
   },
   {
     "date": "2026-11-08",
-    "total_revenue": 28808249.52,
+    "total_revenue": 28785385.42,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -45892,8 +45670,8 @@
         "total_tokens": 6007650897365
       },
       {
-        "id": "stepfun/step-5-preview",
-        "name": "StepFun: Step 5 Preview",
+        "id": "stepfun/step-5",
+        "name": "StepFun: Step 5",
         "revenue": 1774110.37,
         "total_tokens": 958978575794
       },
@@ -46060,12 +45838,6 @@
         "total_tokens": 123504120404
       },
       {
-        "id": "upstage/solar-mini4",
-        "name": "Upstage: Solar Mini 4",
-        "revenue": 22864.1,
-        "total_tokens": 182912811414
-      },
-      {
         "id": "upstage/solar-pro4",
         "name": "Upstage: Solar Pro 4",
         "revenue": 22809.55,
@@ -46135,7 +45907,7 @@
   },
   {
     "date": "2026-11-09",
-    "total_revenue": 35134406.48,
+    "total_revenue": 35112675.44,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -46174,8 +45946,8 @@
         "total_tokens": 348854234076
       },
       {
-        "id": "stepfun/step-5-preview",
-        "name": "StepFun: Step 5 Preview",
+        "id": "stepfun/step-5",
+        "name": "StepFun: Step 5",
         "revenue": 1782117.94,
         "total_tokens": 963306996869
       },
@@ -46360,12 +46132,6 @@
         "total_tokens": 58952801903
       },
       {
-        "id": "upstage/solar-mini4",
-        "name": "Upstage: Solar Mini 4",
-        "revenue": 21731.04,
-        "total_tokens": 173848350427
-      },
-      {
         "id": "google/gemma-4-31b-it",
         "name": "Google: Gemma 4 31B",
         "revenue": 19617.83,
@@ -46411,7 +46177,7 @@
   },
   {
     "date": "2026-11-10",
-    "total_revenue": 42459576.69,
+    "total_revenue": 42437446.56,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -46462,8 +46228,8 @@
         "total_tokens": 185145676564
       },
       {
-        "id": "stepfun/step-5-preview",
-        "name": "StepFun: Step 5 Preview",
+        "id": "stepfun/step-5",
+        "name": "StepFun: Step 5",
         "revenue": 1486038.82,
         "total_tokens": 803264228801
       },
@@ -46648,12 +46414,6 @@
         "total_tokens": 80093198386
       },
       {
-        "id": "upstage/solar-mini4",
-        "name": "Upstage: Solar Mini 4",
-        "revenue": 22130.13,
-        "total_tokens": 177041000013
-      },
-      {
         "id": "google/gemma-4-31b-it",
         "name": "Google: Gemma 4 31B",
         "revenue": 20863.45,
@@ -46693,7 +46453,7 @@
   },
   {
     "date": "2026-11-11",
-    "total_revenue": 46479451.86,
+    "total_revenue": 46456095.9,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -46744,8 +46504,8 @@
         "total_tokens": 2397634091628
       },
       {
-        "id": "stepfun/step-5-preview",
-        "name": "StepFun: Step 5 Preview",
+        "id": "stepfun/step-5",
+        "name": "StepFun: Step 5",
         "revenue": 1778157.07,
         "total_tokens": 961165982850
       },
@@ -46930,12 +46690,6 @@
         "total_tokens": 87466290014
       },
       {
-        "id": "upstage/solar-mini4",
-        "name": "Upstage: Solar Mini 4",
-        "revenue": 23355.96,
-        "total_tokens": 186847640224
-      },
-      {
         "id": "qwen/qwen3.7-flash",
         "name": "Qwen: Qwen3.7 Flash",
         "revenue": 7016.12,
@@ -46975,7 +46729,7 @@
   },
   {
     "date": "2026-11-12",
-    "total_revenue": 42859605.26,
+    "total_revenue": 42835932.7,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -47020,8 +46774,8 @@
         "total_tokens": 2738041754117
       },
       {
-        "id": "stepfun/step-5-preview",
-        "name": "StepFun: Step 5 Preview",
+        "id": "stepfun/step-5",
+        "name": "StepFun: Step 5",
         "revenue": 1781612.22,
         "total_tokens": 963033631845
       },
@@ -47218,12 +46972,6 @@
         "total_tokens": 85620034215
       },
       {
-        "id": "upstage/solar-mini4",
-        "name": "Upstage: Solar Mini 4",
-        "revenue": 23672.56,
-        "total_tokens": 189380446843
-      },
-      {
         "id": "qwen/qwen3.7-flash",
         "name": "Qwen: Qwen3.7 Flash",
         "revenue": 6570.67,
@@ -47257,7 +47005,7 @@
   },
   {
     "date": "2026-11-13",
-    "total_revenue": 48024535.2,
+    "total_revenue": 47998236.64,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -47308,8 +47056,8 @@
         "total_tokens": 2387362718936
       },
       {
-        "id": "stepfun/step-5-preview",
-        "name": "StepFun: Step 5 Preview",
+        "id": "stepfun/step-5",
+        "name": "StepFun: Step 5",
         "revenue": 1775107.01,
         "total_tokens": 959517302632
       },
@@ -47488,12 +47236,6 @@
         "total_tokens": 91860826554
       },
       {
-        "id": "upstage/solar-mini4",
-        "name": "Upstage: Solar Mini 4",
-        "revenue": 26298.56,
-        "total_tokens": 210388456587
-      },
-      {
         "id": "nvidia/nemotron-3.5-super-vl",
         "name": "NVIDIA: Nemotron 3.5 Super VL",
         "revenue": 23464.23,
@@ -47539,7 +47281,7 @@
   },
   {
     "date": "2026-11-14",
-    "total_revenue": 35210734.83,
+    "total_revenue": 35149976.36,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -47572,8 +47314,8 @@
         "total_tokens": 343751442337
       },
       {
-        "id": "stepfun/step-5-preview",
-        "name": "StepFun: Step 5 Preview",
+        "id": "stepfun/step-5",
+        "name": "StepFun: Step 5",
         "revenue": 1773808.86,
         "total_tokens": 958815601946
       },
@@ -47752,12 +47494,6 @@
         "total_tokens": 63860703176
       },
       {
-        "id": "particle-ai/particle-1",
-        "name": "Particle AI: Particle-1",
-        "revenue": 35756.91,
-        "total_tokens": 130025121215
-      },
-      {
         "id": "deepseek/deepseek-v4-flash",
         "name": "DeepSeek: DeepSeek V4 Flash 0423",
         "revenue": 34497.97,
@@ -47774,12 +47510,6 @@
         "name": "NVIDIA: Nemotron 3.5 Super VL",
         "revenue": 26481.89,
         "total_tokens": 85425453009
-      },
-      {
-        "id": "upstage/solar-mini4",
-        "name": "Upstage: Solar Mini 4",
-        "revenue": 25001.56,
-        "total_tokens": 200012480609
       },
       {
         "id": "google/gemma-4-31b-it",
@@ -47816,12 +47546,18 @@
         "name": "NVIDIA: Nemotron 3.5 Lightning (free)",
         "revenue": 0.0,
         "total_tokens": 162852203936
+      },
+      {
+        "id": "particle-ai/particle-1:free",
+        "name": "Particle AI: Particle-1 (free)",
+        "revenue": 0.0,
+        "total_tokens": 130025121215
       }
     ]
   },
   {
     "date": "2026-11-15",
-    "total_revenue": 27216639.41,
+    "total_revenue": 27144474.26,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -47860,8 +47596,8 @@
         "total_tokens": 1927517308095
       },
       {
-        "id": "stepfun/step-5-preview",
-        "name": "StepFun: Step 5 Preview",
+        "id": "stepfun/step-5",
+        "name": "StepFun: Step 5",
         "revenue": 1482168.48,
         "total_tokens": 801172151627
       },
@@ -48022,12 +47758,6 @@
         "total_tokens": 357751103034
       },
       {
-        "id": "particle-ai/particle-1",
-        "name": "Particle AI: Particle-1",
-        "revenue": 47670.11,
-        "total_tokens": 170250385812
-      },
-      {
         "id": "deepseek/deepseek-v4-flash",
         "name": "DeepSeek: DeepSeek V4 Flash 0423",
         "revenue": 34548.5,
@@ -48038,12 +47768,6 @@
         "name": "Meta: Muse Ember",
         "revenue": 26518.93,
         "total_tokens": 88396419516
-      },
-      {
-        "id": "upstage/solar-mini4",
-        "name": "Upstage: Solar Mini 4",
-        "revenue": 24495.04,
-        "total_tokens": 195960333696
       },
       {
         "id": "nvidia/nemotron-3.5-super-vl",
@@ -48088,6 +47812,12 @@
         "total_tokens": 407701486458
       },
       {
+        "id": "particle-ai/particle-1:free",
+        "name": "Particle AI: Particle-1 (free)",
+        "revenue": 0.0,
+        "total_tokens": 170250385812
+      },
+      {
         "id": "nvidia/nemotron-3.5-lightning:free",
         "name": "NVIDIA: Nemotron 3.5 Lightning (free)",
         "revenue": 0.0,
@@ -48097,7 +47827,7 @@
   },
   {
     "date": "2026-11-16",
-    "total_revenue": 43847132.72,
+    "total_revenue": 43792047.74,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -48148,8 +47878,8 @@
         "total_tokens": 359858485779
       },
       {
-        "id": "stepfun/step-5-preview",
-        "name": "StepFun: Step 5 Preview",
+        "id": "stepfun/step-5",
+        "name": "StepFun: Step 5",
         "revenue": 1689072.65,
         "total_tokens": 913012243610
       },
@@ -48334,18 +48064,6 @@
         "total_tokens": 92795818395
       },
       {
-        "id": "upstage/solar-mini4",
-        "name": "Upstage: Solar Mini 4",
-        "revenue": 27660.84,
-        "total_tokens": 221286684576
-      },
-      {
-        "id": "particle-ai/particle-1",
-        "name": "Particle AI: Particle-1",
-        "revenue": 27424.14,
-        "total_tokens": 97943363972
-      },
-      {
         "id": "google/gemma-4-31b-it",
         "name": "Google: Gemma 4 31B",
         "revenue": 23707.03,
@@ -48380,12 +48098,18 @@
         "name": "NVIDIA: Nemotron 3.5 Lightning (free)",
         "revenue": 0.0,
         "total_tokens": 160641475621
+      },
+      {
+        "id": "particle-ai/particle-1:free",
+        "name": "Particle AI: Particle-1 (free)",
+        "revenue": 0.0,
+        "total_tokens": 97943363972
       }
     ]
   },
   {
     "date": "2026-11-17",
-    "total_revenue": 44961019.41,
+    "total_revenue": 44887650.04,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -48430,8 +48154,8 @@
         "total_tokens": 109660236171
       },
       {
-        "id": "stepfun/step-5-preview",
-        "name": "StepFun: Step 5 Preview",
+        "id": "stepfun/step-5",
+        "name": "StepFun: Step 5",
         "revenue": 1868481.34,
         "total_tokens": 1009989911447
       },
@@ -48598,12 +48322,6 @@
         "total_tokens": 161215910600
       },
       {
-        "id": "particle-ai/particle-1",
-        "name": "Particle AI: Particle-1",
-        "revenue": 48337.29,
-        "total_tokens": 172633193699
-      },
-      {
         "id": "deepseek/deepseek-v4-flash",
         "name": "DeepSeek: DeepSeek V4 Flash 0423",
         "revenue": 44421.66,
@@ -48634,12 +48352,6 @@
         "total_tokens": 85633980575
       },
       {
-        "id": "upstage/solar-mini4",
-        "name": "Upstage: Solar Mini 4",
-        "revenue": 25032.08,
-        "total_tokens": 200256602732
-      },
-      {
         "id": "google/gemma-4-26b-a4b-it",
         "name": "Google: Gemma 4 26B A4B ",
         "revenue": 18180.89,
@@ -48664,6 +48376,12 @@
         "total_tokens": 421774037251
       },
       {
+        "id": "particle-ai/particle-1:free",
+        "name": "Particle AI: Particle-1 (free)",
+        "revenue": 0.0,
+        "total_tokens": 172633193699
+      },
+      {
         "id": "nvidia/nemotron-3.5-lightning:free",
         "name": "NVIDIA: Nemotron 3.5 Lightning (free)",
         "revenue": 0.0,
@@ -48673,7 +48391,7 @@
   },
   {
     "date": "2026-11-18",
-    "total_revenue": 41363515.04,
+    "total_revenue": 41280566.93,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -48718,8 +48436,8 @@
         "total_tokens": 23814603406561
       },
       {
-        "id": "stepfun/step-5-preview",
-        "name": "StepFun: Step 5 Preview",
+        "id": "stepfun/step-5",
+        "name": "StepFun: Step 5",
         "revenue": 1445457.59,
         "total_tokens": 781328429037
       },
@@ -48886,12 +48604,6 @@
         "total_tokens": 197210821913
       },
       {
-        "id": "particle-ai/particle-1",
-        "name": "Particle AI: Particle-1",
-        "revenue": 59657.88,
-        "total_tokens": 213063855902
-      },
-      {
         "id": "deepseek/deepseek-v4-flash",
         "name": "DeepSeek: DeepSeek V4 Flash 0423",
         "revenue": 52524.36,
@@ -48928,12 +48640,6 @@
         "total_tokens": 83620697715
       },
       {
-        "id": "upstage/solar-mini4",
-        "name": "Upstage: Solar Mini 4",
-        "revenue": 23290.23,
-        "total_tokens": 186321808957
-      },
-      {
         "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
         "name": "NVIDIA: Nemotron 3 Ultra (free)",
         "revenue": 0.0,
@@ -48952,6 +48658,12 @@
         "total_tokens": 397876609568
       },
       {
+        "id": "particle-ai/particle-1:free",
+        "name": "Particle AI: Particle-1 (free)",
+        "revenue": 0.0,
+        "total_tokens": 213063855902
+      },
+      {
         "id": "nvidia/nemotron-3.5-lightning:free",
         "name": "NVIDIA: Nemotron 3.5 Lightning (free)",
         "revenue": 0.0,
@@ -48961,7 +48673,7 @@
   },
   {
     "date": "2026-11-19",
-    "total_revenue": 46294779.29,
+    "total_revenue": 46247647.62,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -49054,8 +48766,8 @@
         "total_tokens": 263380159990
       },
       {
-        "id": "stepfun/step-5-preview",
-        "name": "StepFun: Step 5 Preview",
+        "id": "stepfun/step-5",
+        "name": "StepFun: Step 5",
         "revenue": 594241.52,
         "total_tokens": 321211634684
       },
@@ -49210,18 +48922,6 @@
         "total_tokens": 94413118370
       },
       {
-        "id": "particle-ai/particle-1",
-        "name": "Particle AI: Particle-1",
-        "revenue": 27671.63,
-        "total_tokens": 98827259795
-      },
-      {
-        "id": "upstage/solar-mini4",
-        "name": "Upstage: Solar Mini 4",
-        "revenue": 19460.04,
-        "total_tokens": 155680315857
-      },
-      {
         "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
         "name": "NVIDIA: Nemotron 3 Ultra (free)",
         "revenue": 0.0,
@@ -49244,12 +48944,18 @@
         "name": "NVIDIA: Nemotron 3.5 Lightning (free)",
         "revenue": 0.0,
         "total_tokens": 149817498005
+      },
+      {
+        "id": "particle-ai/particle-1:free",
+        "name": "Particle AI: Particle-1 (free)",
+        "revenue": 0.0,
+        "total_tokens": 98827259795
       }
     ]
   },
   {
     "date": "2026-11-20",
-    "total_revenue": 43102465.91,
+    "total_revenue": 43083248.09,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -49498,12 +49204,6 @@
         "total_tokens": 74766547346
       },
       {
-        "id": "upstage/solar-mini4",
-        "name": "Upstage: Solar Mini 4",
-        "revenue": 19217.82,
-        "total_tokens": 153742559509
-      },
-      {
         "id": "google/gemma-4-26b-a4b-it",
         "name": "Google: Gemma 4 26B A4B ",
         "revenue": 16781.24,
@@ -49537,7 +49237,7 @@
   },
   {
     "date": "2026-11-21",
-    "total_revenue": 31863088.29,
+    "total_revenue": 31829362.8,
     "models": [
       {
         "id": "deepseek/deepseek-v4.1-flash",
@@ -49780,18 +49480,6 @@
         "total_tokens": 58578915642
       },
       {
-        "id": "upstage/solar-mini4",
-        "name": "Upstage: Solar Mini 4",
-        "revenue": 17030.96,
-        "total_tokens": 136247689712
-      },
-      {
-        "id": "particle-ai/particle-1",
-        "name": "Particle AI: Particle-1",
-        "revenue": 16694.53,
-        "total_tokens": 58577289716
-      },
-      {
         "id": "google/gemma-4-26b-a4b-it",
         "name": "Google: Gemma 4 26B A4B ",
         "revenue": 13823.23,
@@ -49826,12 +49514,18 @@
         "name": "NVIDIA: Nemotron 3.5 Lightning (free)",
         "revenue": 0.0,
         "total_tokens": 170853393171
+      },
+      {
+        "id": "particle-ai/particle-1:free",
+        "name": "Particle AI: Particle-1 (free)",
+        "revenue": 0.0,
+        "total_tokens": 58577289716
       }
     ]
   },
   {
     "date": "2026-11-22",
-    "total_revenue": 25431828.68,
+    "total_revenue": 25389158.89,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -49918,8 +49612,8 @@
         "total_tokens": 436910308228
       },
       {
-        "id": "stepfun/step-5-preview",
-        "name": "StepFun: Step 5 Preview",
+        "id": "stepfun/step-5",
+        "name": "StepFun: Step 5",
         "revenue": 353208.73,
         "total_tokens": 190923635726
       },
@@ -50062,12 +49756,6 @@
         "total_tokens": 143929058769
       },
       {
-        "id": "particle-ai/particle-1",
-        "name": "Particle AI: Particle-1",
-        "revenue": 26060.02,
-        "total_tokens": 91438674626
-      },
-      {
         "id": "google/gemma-4-31b-it",
         "name": "Google: Gemma 4 31B",
         "revenue": 20169.11,
@@ -50078,12 +49766,6 @@
         "name": "OpenAI: GPT-6 Luna Pro",
         "revenue": 17016.48,
         "total_tokens": 56721611052
-      },
-      {
-        "id": "upstage/solar-mini4",
-        "name": "Upstage: Solar Mini 4",
-        "revenue": 16609.77,
-        "total_tokens": 132878198597
       },
       {
         "id": "google/gemma-4-26b-a4b-it",
@@ -50120,12 +49802,18 @@
         "name": "NVIDIA: Nemotron 3.5 Lightning (free)",
         "revenue": 0.0,
         "total_tokens": 173675121531
+      },
+      {
+        "id": "particle-ai/particle-1:free",
+        "name": "Particle AI: Particle-1 (free)",
+        "revenue": 0.0,
+        "total_tokens": 91438674626
       }
     ]
   },
   {
     "date": "2026-11-23",
-    "total_revenue": 34109101.52,
+    "total_revenue": 34068510.36,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -50188,8 +49876,8 @@
         "total_tokens": 120640628895
       },
       {
-        "id": "stepfun/step-5-preview",
-        "name": "StepFun: Step 5 Preview",
+        "id": "stepfun/step-5",
+        "name": "StepFun: Step 5",
         "revenue": 955298.18,
         "total_tokens": 516377394941
       },
@@ -50362,18 +50050,6 @@
         "total_tokens": 83219289513
       },
       {
-        "id": "particle-ai/particle-1",
-        "name": "Particle AI: Particle-1",
-        "revenue": 22607.17,
-        "total_tokens": 79323398159
-      },
-      {
-        "id": "upstage/solar-mini4",
-        "name": "Upstage: Solar Mini 4",
-        "revenue": 17983.99,
-        "total_tokens": 143871889255
-      },
-      {
         "id": "google/gemma-4-26b-a4b-it",
         "name": "Google: Gemma 4 26B A4B ",
         "revenue": 16951.51,
@@ -50408,12 +50084,18 @@
         "name": "NVIDIA: Nemotron 3.5 Lightning (free)",
         "revenue": 0.0,
         "total_tokens": 176366857273
+      },
+      {
+        "id": "particle-ai/particle-1:free",
+        "name": "Particle AI: Particle-1 (free)",
+        "revenue": 0.0,
+        "total_tokens": 79323398159
       }
     ]
   },
   {
     "date": "2026-11-24",
-    "total_revenue": 48815768.1,
+    "total_revenue": 48797996.22,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -50476,8 +50158,8 @@
         "total_tokens": 120015283451
       },
       {
-        "id": "stepfun/step-5-preview",
-        "name": "StepFun: Step 5 Preview",
+        "id": "stepfun/step-5",
+        "name": "StepFun: Step 5",
         "revenue": 889967.34,
         "total_tokens": 481063428787
       },
@@ -50668,12 +50350,6 @@
         "total_tokens": 110992957260
       },
       {
-        "id": "upstage/solar-mini4",
-        "name": "Upstage: Solar Mini 4",
-        "revenue": 17771.88,
-        "total_tokens": 142175054219
-      },
-      {
         "id": "thinkingmachines/inkling-2-mini",
         "name": "Thinking Machines: Inkling 2 Mini",
         "revenue": 14559.77,
@@ -50701,7 +50377,7 @@
   },
   {
     "date": "2026-11-25",
-    "total_revenue": 42414087.16,
+    "total_revenue": 42393288.45,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -50950,12 +50626,6 @@
         "total_tokens": 92687146605
       },
       {
-        "id": "upstage/solar-mini4",
-        "name": "Upstage: Solar Mini 4",
-        "revenue": 20798.71,
-        "total_tokens": 166389693256
-      },
-      {
         "id": "google/gemma-4-26b-a4b-it",
         "name": "Google: Gemma 4 26B A4B ",
         "revenue": 16880.79,
@@ -50983,7 +50653,7 @@
   },
   {
     "date": "2026-11-26",
-    "total_revenue": 42160935.02,
+    "total_revenue": 42141491.81,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -51046,8 +50716,8 @@
         "total_tokens": 160010721685
       },
       {
-        "id": "stepfun/step-5-preview",
-        "name": "StepFun: Step 5 Preview",
+        "id": "stepfun/step-5",
+        "name": "StepFun: Step 5",
         "revenue": 887671.92,
         "total_tokens": 479822659773
       },
@@ -51232,12 +50902,6 @@
         "total_tokens": 86953975589
       },
       {
-        "id": "upstage/solar-mini4",
-        "name": "Upstage: Solar Mini 4",
-        "revenue": 19443.21,
-        "total_tokens": 155545694755
-      },
-      {
         "id": "google/gemma-4-26b-a4b-it",
         "name": "Google: Gemma 4 26B A4B ",
         "revenue": 16873.58,
@@ -51265,7 +50929,7 @@
   },
   {
     "date": "2026-11-27",
-    "total_revenue": 40674337.17,
+    "total_revenue": 40631875.9,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -51514,18 +51178,6 @@
         "total_tokens": 84532327181
       },
       {
-        "id": "particle-ai/particle-1",
-        "name": "Particle AI: Particle-1",
-        "revenue": 24790.65,
-        "total_tokens": 86984739418
-      },
-      {
-        "id": "upstage/solar-mini4",
-        "name": "Upstage: Solar Mini 4",
-        "revenue": 17670.62,
-        "total_tokens": 141364926926
-      },
-      {
         "id": "google/gemma-4-26b-a4b-it",
         "name": "Google: Gemma 4 26B A4B ",
         "revenue": 16265.35,
@@ -51548,12 +51200,18 @@
         "name": "NVIDIA: Nemotron 3.5 Super VL (free)",
         "revenue": 0.0,
         "total_tokens": 348189370399
+      },
+      {
+        "id": "particle-ai/particle-1:free",
+        "name": "Particle AI: Particle-1 (free)",
+        "revenue": 0.0,
+        "total_tokens": 86984739418
       }
     ]
   },
   {
     "date": "2026-11-28",
-    "total_revenue": 39933206.65,
+    "total_revenue": 39882753.76,
     "models": [
       {
         "id": "google/gemini-4-neon",
@@ -51766,12 +51424,6 @@
         "total_tokens": 136542235034
       },
       {
-        "id": "particle-ai/particle-1",
-        "name": "Particle AI: Particle-1",
-        "revenue": 33232.86,
-        "total_tokens": 116606528326
-      },
-      {
         "id": "deepseek/deepseek-v4-flash",
         "name": "DeepSeek: DeepSeek V4 Flash 0423",
         "revenue": 32481.5,
@@ -51794,12 +51446,6 @@
         "name": "OpenAI: GPT-6 Luna Pro",
         "revenue": 19197.38,
         "total_tokens": 63991265875
-      },
-      {
-        "id": "upstage/solar-mini4",
-        "name": "Upstage: Solar Mini 4",
-        "revenue": 17220.03,
-        "total_tokens": 137760229114
       },
       {
         "id": "google/gemma-4-26b-a4b-it",
@@ -51830,12 +51476,18 @@
         "name": "NVIDIA: Nemotron 3.5 Super VL (free)",
         "revenue": 0.0,
         "total_tokens": 347866356315
+      },
+      {
+        "id": "particle-ai/particle-1:free",
+        "name": "Particle AI: Particle-1 (free)",
+        "revenue": 0.0,
+        "total_tokens": 116606528326
       }
     ]
   },
   {
     "date": "2026-11-29",
-    "total_revenue": 42921723.51,
+    "total_revenue": 42863125.1,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -52042,12 +51694,6 @@
         "total_tokens": 142289820032
       },
       {
-        "id": "particle-ai/particle-1",
-        "name": "Particle AI: Particle-1",
-        "revenue": 41232.11,
-        "total_tokens": 144674076256
-      },
-      {
         "id": "deepseek/deepseek-v4-flash",
         "name": "DeepSeek: DeepSeek V4 Flash 0423",
         "revenue": 31570.18,
@@ -52078,12 +51724,6 @@
         "total_tokens": 60557507210
       },
       {
-        "id": "upstage/solar-mini4",
-        "name": "Upstage: Solar Mini 4",
-        "revenue": 17366.3,
-        "total_tokens": 138930396476
-      },
-      {
         "id": "google/gemma-4-26b-a4b-it",
         "name": "Google: Gemma 4 26B A4B ",
         "revenue": 15238.09,
@@ -52112,12 +51752,18 @@
         "name": "NVIDIA: Nemotron 3.5 Super VL (free)",
         "revenue": 0.0,
         "total_tokens": 350131332843
+      },
+      {
+        "id": "particle-ai/particle-1:free",
+        "name": "Particle AI: Particle-1 (free)",
+        "revenue": 0.0,
+        "total_tokens": 144674076256
       }
     ]
   },
   {
     "date": "2026-11-30",
-    "total_revenue": 49891787.77,
+    "total_revenue": 49837205.33,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -52336,12 +51982,6 @@
         "total_tokens": 276620299279
       },
       {
-        "id": "particle-ai/particle-1",
-        "name": "Particle AI: Particle-1",
-        "revenue": 34267.84,
-        "total_tokens": 120238044922
-      },
-      {
         "id": "qwen/qwen3.8-flash",
         "name": "Qwen: Qwen3.8 Flash",
         "revenue": 33746.6,
@@ -52358,12 +51998,6 @@
         "name": "Google: Gemma 4 31B",
         "revenue": 28520.76,
         "total_tokens": 95069202484
-      },
-      {
-        "id": "upstage/solar-mini4",
-        "name": "Upstage: Solar Mini 4",
-        "revenue": 20314.6,
-        "total_tokens": 162516811085
       },
       {
         "id": "thinkingmachines/inkling-2-mini",
@@ -52394,12 +52028,18 @@
         "name": "NVIDIA: Nemotron 3.5 Super VL (free)",
         "revenue": 0.0,
         "total_tokens": 372509244087
+      },
+      {
+        "id": "particle-ai/particle-1:free",
+        "name": "Particle AI: Particle-1 (free)",
+        "revenue": 0.0,
+        "total_tokens": 120238044922
       }
     ]
   },
   {
     "date": "2026-12-01",
-    "total_revenue": 53964751.46,
+    "total_revenue": 53922492.92,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -52648,18 +52288,6 @@
         "total_tokens": 86884516468
       },
       {
-        "id": "particle-ai/particle-1",
-        "name": "Particle AI: Particle-1",
-        "revenue": 22094.27,
-        "total_tokens": 77523742197
-      },
-      {
-        "id": "upstage/solar-mini4",
-        "name": "Upstage: Solar Mini 4",
-        "revenue": 20164.27,
-        "total_tokens": 161314199399
-      },
-      {
         "id": "thinkingmachines/inkling-2-mini",
         "name": "Thinking Machines: Inkling 2 Mini",
         "revenue": 14262.59,
@@ -52682,84 +52310,90 @@
         "name": "NVIDIA: Nemotron 3.5 Super VL (free)",
         "revenue": 0.0,
         "total_tokens": 390116389933
+      },
+      {
+        "id": "particle-ai/particle-1:free",
+        "name": "Particle AI: Particle-1 (free)",
+        "revenue": 0.0,
+        "total_tokens": 77523742197
       }
     ]
   },
   {
     "date": "2026-12-02",
-    "total_revenue": 58196094.44,
+    "total_revenue": 58180725.87,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
         "name": "Anthropic: Claude Opus 5.5",
-        "revenue": 16482218.59,
-        "total_tokens": 1373518215845
+        "revenue": 16482293.8,
+        "total_tokens": 1373524483561
       },
       {
         "id": "google/gemini-4-neon",
         "name": "Google: Gemini 4 Neon",
-        "revenue": 8641132.46,
-        "total_tokens": 960125829302
+        "revenue": 8641133.29,
+        "total_tokens": 960125921035
       },
       {
         "id": "anthropic/claude-fable-5.2",
         "name": "Anthropic: Claude Fable 5.2",
-        "revenue": 4577741.01,
-        "total_tokens": 190739208745
+        "revenue": 4577815.27,
+        "total_tokens": 190742302927
       },
       {
         "id": "deepseek/deepseek-v4.1-flash",
         "name": "DeepSeek: DeepSeek V4.1 Flash",
-        "revenue": 3883951.22,
-        "total_tokens": 12569421420133
+        "revenue": 3883954.36,
+        "total_tokens": 12569431600978
       },
       {
         "id": "moonshotai/kimi-k3.1-pro",
         "name": "MoonshotAI: Kimi K3.1 Pro",
-        "revenue": 3599518.43,
-        "total_tokens": 795210079692
+        "revenue": 3599546.55,
+        "total_tokens": 795216293998
       },
       {
         "id": "anthropic/claude-sonnet-5.5",
         "name": "Anthropic: Claude Sonnet 5.5",
-        "revenue": 3264881.89,
-        "total_tokens": 544146982093
+        "revenue": 3264900.81,
+        "total_tokens": 544150135426
       },
       {
         "id": "openai/gpt-6.2-astra",
         "name": "OpenAI: GPT-6.2 Astra",
-        "revenue": 3036263.62,
-        "total_tokens": 126510984016
+        "revenue": 3036270.56,
+        "total_tokens": 126511273139
       },
       {
         "id": "openai/gpt-6.2-sol",
         "name": "OpenAI: GPT-6.2 Sol",
-        "revenue": 2272040.51,
-        "total_tokens": 378673418372
+        "revenue": 2272046.15,
+        "total_tokens": 378674358534
       },
       {
         "id": "openai/gpt-6.1-sol",
         "name": "OpenAI: GPT-6.1 Sol",
-        "revenue": 2253386.24,
-        "total_tokens": 375564372641
+        "revenue": 2253397.84,
+        "total_tokens": 375566306760
       },
       {
         "id": "google/gemini-4-carbon",
         "name": "Google: Gemini 4 Carbon",
-        "revenue": 1247535.24,
-        "total_tokens": 103961270197
+        "revenue": 1247559.39,
+        "total_tokens": 103963282268
       },
       {
         "id": "moonshotai/kimi-k3",
         "name": "MoonshotAI: Kimi K3",
-        "revenue": 905912.06,
-        "total_tokens": 111896251946
+        "revenue": 905928.08,
+        "total_tokens": 111898231171
       },
       {
         "id": "amazon/ergo-1.0",
         "name": "Amazon Ergo",
-        "revenue": 736066.77,
-        "total_tokens": 368033383193
+        "revenue": 736067.92,
+        "total_tokens": 368033957902
       },
       {
         "id": "google/gemini-3.8-flash",
@@ -52776,32 +52410,32 @@
       {
         "id": "deepseek/deepseek-v4.1-flash",
         "name": "DeepSeek: DeepSeek V4.1 Flash",
-        "revenue": 617020.17,
-        "total_tokens": 1996829038033
+        "revenue": 617021.03,
+        "total_tokens": 1996831816357
       },
       {
         "id": "z-ai/glm-5.3-flash",
         "name": "Z.ai: GLM 5.3 Flash",
-        "revenue": 594121.47,
-        "total_tokens": 1828066071767
+        "revenue": 594135.33,
+        "total_tokens": 1828108692472
       },
       {
         "id": "openai/gpt-6.1-terra",
         "name": "OpenAI: GPT-6.1 Terra",
-        "revenue": 537312.81,
-        "total_tokens": 179104268785
+        "revenue": 537313.04,
+        "total_tokens": 179104347662
       },
       {
         "id": "z-ai/glm-5.3",
         "name": "Z.ai: GLM 5.3",
-        "revenue": 502974.21,
-        "total_tokens": 684365211277
+        "revenue": 502979.07,
+        "total_tokens": 684371816012
       },
       {
         "id": "z-ai/glm-5.2",
         "name": "Z.ai: GLM 5.2",
-        "revenue": 452228.45,
-        "total_tokens": 155752868792
+        "revenue": 452231.91,
+        "total_tokens": 155754059982
       },
       {
         "id": "google/gemini-4-hydrogen",
@@ -52812,26 +52446,26 @@
       {
         "id": "z-ai/glm-5.4",
         "name": "Z.ai: GLM 5.4",
-        "revenue": 374332.89,
-        "total_tokens": 129080308138
+        "revenue": 374334.89,
+        "total_tokens": 129080995863
       },
       {
         "id": "openai/gpt-6-luna",
         "name": "OpenAI: GPT-6 Luna",
-        "revenue": 347695.2,
-        "total_tokens": 1158983991732
+        "revenue": 347695.36,
+        "total_tokens": 1158984548193
       },
       {
         "id": "tencent/hy4-flash",
         "name": "Tencent: Hy4 flash",
-        "revenue": 260398.45,
-        "total_tokens": 1483751857219
+        "revenue": 260398.52,
+        "total_tokens": 1483752239664
       },
       {
         "id": "openai/gpt-5.6-luna",
         "name": "OpenAI: GPT-5.6 Luna",
-        "revenue": 257626.29,
-        "total_tokens": 368037558715
+        "revenue": 257626.33,
+        "total_tokens": 368037618507
       },
       {
         "id": "google/gemini-3-flash-preview",
@@ -52842,32 +52476,32 @@
       {
         "id": "deepseek/deepseek-v4-pro",
         "name": "DeepSeek: DeepSeek V4 Pro 0423",
-        "revenue": 158257.27,
-        "total_tokens": 139818064588
+        "revenue": 158258.46,
+        "total_tokens": 139819117499
       },
       {
         "id": "anthropic/claude-haiku-5.5",
         "name": "Anthropic: Claude Haiku 5.5",
-        "revenue": 148148.85,
-        "total_tokens": 493829504302
+        "revenue": 148148.89,
+        "total_tokens": 493829633203
       },
       {
         "id": "tencent/hy4",
         "name": "Tencent: Hy4",
-        "revenue": 131656.2,
-        "total_tokens": 157908487273
+        "revenue": 131657.02,
+        "total_tokens": 157909465416
       },
       {
         "id": "qwen/qwen3.8-27b",
         "name": "Qwen: Qwen3.8 27B",
-        "revenue": 130031.41,
-        "total_tokens": 128743969350
+        "revenue": 130033.01,
+        "total_tokens": 128745554398
       },
       {
         "id": "minimax/minimax-m3.1-flash",
         "name": "MiniMax: MiniMax M3.1 Flash",
-        "revenue": 125430.52,
-        "total_tokens": 668962763700
+        "revenue": 125430.93,
+        "total_tokens": 668964948742
       },
       {
         "id": "google/gemini-3.1-flash-lite",
@@ -52878,26 +52512,26 @@
       {
         "id": "qwen/qwen3.6-35b-a3b",
         "name": "Qwen: Qwen3.6 35B A3B",
-        "revenue": 86357.46,
-        "total_tokens": 174459517704
+        "revenue": 86358.17,
+        "total_tokens": 174460956803
       },
       {
         "id": "xiaomi/mimo-v2.6-flash",
         "name": "Xiaomi: MiMo-V2.6-Flash",
-        "revenue": 85161.8,
-        "total_tokens": 405532376642
+        "revenue": 85163.86,
+        "total_tokens": 405542208069
       },
       {
         "id": "xiaomi/mimo-v2.6-pro",
         "name": "Xiaomi: MiMo-V2.6-Pro",
-        "revenue": 80492.48,
-        "total_tokens": 123360123674
+        "revenue": 80492.95,
+        "total_tokens": 123360835312
       },
       {
         "id": "meta/muse-spark-1.3-contributor",
         "name": "Meta: Muse Spark 1.3 Contributor",
-        "revenue": 71713.76,
-        "total_tokens": 478091760866
+        "revenue": 71713.87,
+        "total_tokens": 478092448219
       },
       {
         "id": "meta/muse-ember",
@@ -52908,26 +52542,26 @@
       {
         "id": "thinkingmachines/inkling-2-small",
         "name": "Thinking Machines: Inkling 2 Small",
-        "revenue": 53970.75,
-        "total_tokens": 166063850826
+        "revenue": 53970.8,
+        "total_tokens": 166063985140
       },
       {
         "id": "deepseek/deepseek-v4-flash",
         "name": "DeepSeek: DeepSeek V4 Flash 0423",
-        "revenue": 53328.36,
-        "total_tokens": 367781807283
+        "revenue": 53328.73,
+        "total_tokens": 367784369370
       },
       {
         "id": "qwen/qwen3.8-flash",
         "name": "Qwen: Qwen3.8 Flash",
-        "revenue": 41293.02,
-        "total_tokens": 133203281967
+        "revenue": 41293.31,
+        "total_tokens": 133204220555
       },
       {
         "id": "deepseek/deepseek-v4-flash",
         "name": "DeepSeek: DeepSeek V4 Flash 0423",
-        "revenue": 38401.94,
-        "total_tokens": 264840949064
+        "revenue": 38402.62,
+        "total_tokens": 264845620972
       },
       {
         "id": "openai/gpt-6-luna-pro",
@@ -52938,26 +52572,20 @@
       {
         "id": "google/gemma-4-31b-it",
         "name": "Google: Gemma 4 31B",
-        "revenue": 31437.26,
-        "total_tokens": 104790854096
-      },
-      {
-        "id": "upstage/solar-mini4",
-        "name": "Upstage: Solar Mini 4",
-        "revenue": 15669.25,
-        "total_tokens": 125353973858
+        "revenue": 31437.62,
+        "total_tokens": 104792061956
       },
       {
         "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
         "name": "NVIDIA: Nemotron 3 Ultra (free)",
         "revenue": 0.0,
-        "total_tokens": 612692007181
+        "total_tokens": 612694708211
       },
       {
         "id": "nvidia/nemotron-3.5-super-vl:free",
         "name": "NVIDIA: Nemotron 3.5 Super VL (free)",
         "revenue": 0.0,
-        "total_tokens": 469130965833
+        "total_tokens": 469132270063
       },
       {
         "id": "baidu/ernie-5.5-flash-preview:free",
@@ -52970,6 +52598,288 @@
         "name": "ScaleDown: Toolcall (free)",
         "revenue": 0.0,
         "total_tokens": 120722973350
+      }
+    ]
+  },
+  {
+    "date": "2026-12-03",
+    "total_revenue": 56897412.05,
+    "models": [
+      {
+        "id": "anthropic/claude-opus-5.5",
+        "name": "Anthropic: Claude Opus 5.5",
+        "revenue": 19027823.08,
+        "total_tokens": 1585651922948
+      },
+      {
+        "id": "google/gemini-4-neon",
+        "name": "Google: Gemini 4 Neon",
+        "revenue": 5203875.56,
+        "total_tokens": 578208395990
+      },
+      {
+        "id": "anthropic/claude-fable-5.2",
+        "name": "Anthropic: Claude Fable 5.2",
+        "revenue": 4281877.47,
+        "total_tokens": 178411561288
+      },
+      {
+        "id": "deepseek/deepseek-v4.1-flash",
+        "name": "DeepSeek: DeepSeek V4.1 Flash",
+        "revenue": 3706305.37,
+        "total_tokens": 13959718919648
+      },
+      {
+        "id": "moonshotai/kimi-k3.1-pro",
+        "name": "MoonshotAI: Kimi K3.1 Pro",
+        "revenue": 3476989.42,
+        "total_tokens": 768140819649
+      },
+      {
+        "id": "openai/gpt-6.2-astra",
+        "name": "OpenAI: GPT-6.2 Astra",
+        "revenue": 3183343.83,
+        "total_tokens": 132639326414
+      },
+      {
+        "id": "anthropic/claude-sonnet-5.5",
+        "name": "Anthropic: Claude Sonnet 5.5",
+        "revenue": 3131338.94,
+        "total_tokens": 521889822986
+      },
+      {
+        "id": "openai/gpt-6.2-sol",
+        "name": "OpenAI: GPT-6.2 Sol",
+        "revenue": 2511597.93,
+        "total_tokens": 418599655129
+      },
+      {
+        "id": "openai/gpt-6.1-sol",
+        "name": "OpenAI: GPT-6.1 Sol",
+        "revenue": 1604481.68,
+        "total_tokens": 267413613919
+      },
+      {
+        "id": "google/gemini-4-carbon",
+        "name": "Google: Gemini 4 Carbon",
+        "revenue": 1140952.0,
+        "total_tokens": 95079333052
+      },
+      {
+        "id": "amazon/ergo-1.0",
+        "name": "Amazon Ergo",
+        "revenue": 941683.89,
+        "total_tokens": 470841946392
+      },
+      {
+        "id": "moonshotai/kimi-k3",
+        "name": "MoonshotAI: Kimi K3",
+        "revenue": 921052.71,
+        "total_tokens": 113766391991
+      },
+      {
+        "id": "z-ai/glm-5.3-flash",
+        "name": "Z.ai: GLM 5.3 Flash",
+        "revenue": 818207.0,
+        "total_tokens": 2517560006691
+      },
+      {
+        "id": "openai/gpt-6.1-terra",
+        "name": "OpenAI: GPT-6.1 Terra",
+        "revenue": 727377.09,
+        "total_tokens": 242459029983
+      },
+      {
+        "id": "google/gemini-3.8-flash",
+        "name": "Google: Gemini 3.8 Flash",
+        "revenue": 658872.73,
+        "total_tokens": 266211205614
+      },
+      {
+        "id": "z-ai/glm-5.4",
+        "name": "Z.ai: GLM 5.4",
+        "revenue": 658604.37,
+        "total_tokens": 227104953600
+      },
+      {
+        "id": "anthropic/claude-sonnet-5",
+        "name": "Anthropic: Claude Sonnet 5",
+        "revenue": 582343.16,
+        "total_tokens": 97057194161
+      },
+      {
+        "id": "deepseek/deepseek-v4.1-flash",
+        "name": "DeepSeek: DeepSeek V4.1 Flash",
+        "revenue": 533994.0,
+        "total_tokens": 2011276823004
+      },
+      {
+        "id": "openai/gpt-5.6-luna",
+        "name": "OpenAI: GPT-5.6 Luna",
+        "revenue": 491753.39,
+        "total_tokens": 702504843666
+      },
+      {
+        "id": "google/gemini-4-hydrogen",
+        "name": "Google: Gemini 4 Hydrogen",
+        "revenue": 448930.24,
+        "total_tokens": 99762276166
+      },
+      {
+        "id": "z-ai/glm-5.2",
+        "name": "Z.ai: GLM 5.2",
+        "revenue": 412075.11,
+        "total_tokens": 141923579131
+      },
+      {
+        "id": "z-ai/glm-5.3",
+        "name": "Z.ai: GLM 5.3",
+        "revenue": 384587.16,
+        "total_tokens": 523354648658
+      },
+      {
+        "id": "openai/gpt-6-luna",
+        "name": "OpenAI: GPT-6 Luna",
+        "revenue": 363648.52,
+        "total_tokens": 1212161729757
+      },
+      {
+        "id": "tencent/hy4-flash",
+        "name": "Tencent: Hy4 flash",
+        "revenue": 219010.05,
+        "total_tokens": 1247920513096
+      },
+      {
+        "id": "google/gemini-3-flash-preview",
+        "name": "Google: Gemini 3 Flash Preview",
+        "revenue": 177506.35,
+        "total_tokens": 101432202095
+      },
+      {
+        "id": "anthropic/claude-haiku-5.5",
+        "name": "Anthropic: Claude Haiku 5.5",
+        "revenue": 159705.93,
+        "total_tokens": 532353086832
+      },
+      {
+        "id": "deepseek/deepseek-v4-pro",
+        "name": "DeepSeek: DeepSeek V4 Pro 0423",
+        "revenue": 128755.26,
+        "total_tokens": 121820501746
+      },
+      {
+        "id": "minimax/minimax-m3.1-flash",
+        "name": "MiniMax: MiniMax M3.1 Flash",
+        "revenue": 123755.92,
+        "total_tokens": 660031568696
+      },
+      {
+        "id": "tencent/hy4",
+        "name": "Tencent: Hy4",
+        "revenue": 105513.68,
+        "total_tokens": 126553141255
+      },
+      {
+        "id": "qwen/qwen3.8-27b",
+        "name": "Qwen: Qwen3.8 27B",
+        "revenue": 102993.9,
+        "total_tokens": 101974159253
+      },
+      {
+        "id": "google/gemini-3.1-flash-lite",
+        "name": "Google: Gemini 3.1 Flash Lite",
+        "revenue": 81433.21,
+        "total_tokens": 93066526540
+      },
+      {
+        "id": "meta/muse-spark-1.3-contributor",
+        "name": "Meta: Muse Spark 1.3 Contributor",
+        "revenue": 71073.82,
+        "total_tokens": 473825451750
+      },
+      {
+        "id": "xiaomi/mimo-v2.6-pro",
+        "name": "Xiaomi: MiMo-V2.6-Pro",
+        "revenue": 70724.59,
+        "total_tokens": 108390178956
+      },
+      {
+        "id": "meta/muse-ember",
+        "name": "Meta: Muse Ember",
+        "revenue": 70118.59,
+        "total_tokens": 233728623508
+      },
+      {
+        "id": "xiaomi/mimo-v2.6-flash",
+        "name": "Xiaomi: MiMo-V2.6-Flash",
+        "revenue": 67126.69,
+        "total_tokens": 319650906026
+      },
+      {
+        "id": "minimax/minimax-m3",
+        "name": "MiniMax: MiniMax M3",
+        "revenue": 63646.6,
+        "total_tokens": 84862138136
+      },
+      {
+        "id": "thinkingmachines/inkling-2-small",
+        "name": "Thinking Machines: Inkling 2 Small",
+        "revenue": 58088.7,
+        "total_tokens": 178734466747
+      },
+      {
+        "id": "deepseek/deepseek-v4-flash",
+        "name": "DeepSeek: DeepSeek V4 Flash 0423",
+        "revenue": 51026.61,
+        "total_tokens": 377974853765
+      },
+      {
+        "id": "qwen/qwen3.8-flash",
+        "name": "Qwen: Qwen3.8 Flash",
+        "revenue": 42918.46,
+        "total_tokens": 138446646720
+      },
+      {
+        "id": "deepseek/deepseek-v4-flash",
+        "name": "DeepSeek: DeepSeek V4 Flash 0423",
+        "revenue": 33846.67,
+        "total_tokens": 250716072714
+      },
+      {
+        "id": "openai/gpt-6-luna-pro",
+        "name": "OpenAI: GPT-6 Luna Pro",
+        "revenue": 30074.92,
+        "total_tokens": 100249729746
+      },
+      {
+        "id": "google/gemma-4-31b-it",
+        "name": "Google: Gemma 4 31B",
+        "revenue": 25852.82,
+        "total_tokens": 86176058897
+      },
+      {
+        "id": "upstage/solar-mini-4-5",
+        "name": "Upstage: Solar Mini 4.5",
+        "revenue": 2524.63,
+        "total_tokens": 100985379625
+      },
+      {
+        "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "name": "NVIDIA: Nemotron 3 Ultra (free)",
+        "revenue": 0.0,
+        "total_tokens": 674506107728
+      },
+      {
+        "id": "nvidia/nemotron-3.5-super-vl:free",
+        "name": "NVIDIA: Nemotron 3.5 Super VL (free)",
+        "revenue": 0.0,
+        "total_tokens": 436650212232
+      },
+      {
+        "id": "baidu/ernie-5.5-flash-preview:free",
+        "name": "Baidu: ERNIE-5.5-Flash-Preview (free)",
+        "revenue": 0.0,
+        "total_tokens": 425327480775
       }
     ]
   }
