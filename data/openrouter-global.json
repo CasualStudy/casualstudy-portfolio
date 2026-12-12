@@ -1,7 +1,7 @@
 [
   {
     "date": "2026-05-24",
-    "total_revenue": 9090561.36,
+    "total_revenue": 8946230.69,
     "models": [
       {
         "id": "anthropic/claude-opus-4.7",
@@ -44,12 +44,6 @@
         "name": "Google: Gemini 3 Flash Preview",
         "revenue": 215142.38,
         "total_tokens": 122938500948
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 144330.67,
-        "total_tokens": 400918535711
       },
       {
         "id": "google/gemini-3.1-pro-preview",
@@ -259,7 +253,7 @@
   },
   {
     "date": "2026-05-25",
-    "total_revenue": 12263035.29,
+    "total_revenue": 12112071.16,
     "models": [
       {
         "id": "anthropic/claude-opus-4.7",
@@ -320,12 +314,6 @@
         "name": "MoonshotAI: Kimi K2.6",
         "revenue": 157983.12,
         "total_tokens": 77632980663
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 150964.13,
-        "total_tokens": 419344807257
       },
       {
         "id": "deepseek/deepseek-v4-pro",
@@ -511,7 +499,7 @@
   },
   {
     "date": "2026-05-26",
-    "total_revenue": 19179757.3,
+    "total_revenue": 19022820.44,
     "models": [
       {
         "id": "anthropic/claude-opus-4.7",
@@ -566,12 +554,6 @@
         "name": "Anthropic: Claude Sonnet 4.5",
         "revenue": 167586.94,
         "total_tokens": 18620771544
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 156936.86,
-        "total_tokens": 435935726416
       },
       {
         "id": "moonshotai/kimi-k2.6",
@@ -775,7 +757,7 @@
   },
   {
     "date": "2026-05-27",
-    "total_revenue": 14619799.03,
+    "total_revenue": 14445942.71,
     "models": [
       {
         "id": "anthropic/claude-opus-4.7",
@@ -830,12 +812,6 @@
         "name": "Google: Gemini 3 Flash Preview",
         "revenue": 265680.71,
         "total_tokens": 151817547545
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 173856.32,
-        "total_tokens": 482934219407
       },
       {
         "id": "anthropic/claude-sonnet-4.5",
@@ -1045,7 +1021,7 @@
   },
   {
     "date": "2026-05-28",
-    "total_revenue": 14279015.87,
+    "total_revenue": 14089130.42,
     "models": [
       {
         "id": "anthropic/claude-opus-4.7",
@@ -1112,12 +1088,6 @@
         "name": "Anthropic: Claude Opus 4.8",
         "revenue": 201384.6,
         "total_tokens": 13425639885
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 189885.45,
-        "total_tokens": 527459593282
       },
       {
         "id": "anthropic/claude-sonnet-4.5",
@@ -1303,7 +1273,7 @@
   },
   {
     "date": "2026-05-29",
-    "total_revenue": 13116011.52,
+    "total_revenue": 12965163.01,
     "models": [
       {
         "id": "anthropic/claude-opus-4.7",
@@ -1370,12 +1340,6 @@
         "name": "Anthropic: Claude Sonnet 4.5",
         "revenue": 160753.94,
         "total_tokens": 17861548600
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 150848.51,
-        "total_tokens": 419023648628
       },
       {
         "id": "deepseek/deepseek-v4-pro",
@@ -1561,7 +1525,7 @@
   },
   {
     "date": "2026-05-30",
-    "total_revenue": 9121450.44,
+    "total_revenue": 8984496.45,
     "models": [
       {
         "id": "anthropic/claude-opus-4.7",
@@ -1616,12 +1580,6 @@
         "name": "Google: Gemini 3.1 Pro Preview",
         "revenue": 145470.87,
         "total_tokens": 20781553510
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 136953.99,
-        "total_tokens": 380427755633
       },
       {
         "id": "anthropic/claude-sonnet-4.5",
@@ -1825,7 +1783,7 @@
   },
   {
     "date": "2026-05-31",
-    "total_revenue": 10674535.99,
+    "total_revenue": 10543981.83,
     "models": [
       {
         "id": "anthropic/claude-opus-4.7",
@@ -1874,12 +1832,6 @@
         "name": "Google: Gemini 3.1 Pro Preview",
         "revenue": 170288.41,
         "total_tokens": 24326915564
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 130554.16,
-        "total_tokens": 362650457872
       },
       {
         "id": "openai/gpt-5.4",
@@ -2095,7 +2047,7 @@
   },
   {
     "date": "2026-06-01",
-    "total_revenue": 12355305.24,
+    "total_revenue": 12236730.1,
     "models": [
       {
         "id": "anthropic/claude-opus-4.7",
@@ -2168,12 +2120,6 @@
         "name": "DeepSeek: DeepSeek V4 Pro 0423",
         "revenue": 128110.96,
         "total_tokens": 196338629807
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 118575.14,
-        "total_tokens": 329375394726
       },
       {
         "id": "openai/gpt-5.3-codex",
@@ -2365,7 +2311,7 @@
   },
   {
     "date": "2026-06-02",
-    "total_revenue": 12363451.86,
+    "total_revenue": 12247716.01,
     "models": [
       {
         "id": "anthropic/claude-sonnet-4.6",
@@ -2456,12 +2402,6 @@
         "name": "OpenAI: GPT-5.1",
         "revenue": 120913.39,
         "total_tokens": 21495714447
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 115735.85,
-        "total_tokens": 321488479814
       },
       {
         "id": "anthropic/claude-haiku-4.5",
@@ -2635,7 +2575,7 @@
   },
   {
     "date": "2026-06-03",
-    "total_revenue": 14290433.0,
+    "total_revenue": 14129692.32,
     "models": [
       {
         "id": "anthropic/claude-opus-4.7",
@@ -2702,12 +2642,6 @@
         "name": "Anthropic: Claude Sonnet 4.5",
         "revenue": 161042.31,
         "total_tokens": 17893589851
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 160740.68,
-        "total_tokens": 446501878179
       },
       {
         "id": "google/gemini-2.5-flash-image",
@@ -2905,7 +2839,7 @@
   },
   {
     "date": "2026-06-04",
-    "total_revenue": 14697479.61,
+    "total_revenue": 14538988.14,
     "models": [
       {
         "id": "anthropic/claude-opus-4.7",
@@ -2966,12 +2900,6 @@
         "name": "Google: Gemini 3 Flash Preview",
         "revenue": 296011.13,
         "total_tokens": 169149219903
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 158491.47,
-        "total_tokens": 440254080736
       },
       {
         "id": "deepseek/deepseek-v4-pro",
@@ -3175,7 +3103,7 @@
   },
   {
     "date": "2026-06-05",
-    "total_revenue": 13879033.92,
+    "total_revenue": 13716771.04,
     "models": [
       {
         "id": "anthropic/claude-opus-4.8",
@@ -3242,12 +3170,6 @@
         "name": "DeepSeek: DeepSeek V4 Pro 0423",
         "revenue": 195707.75,
         "total_tokens": 299935254886
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 162262.88,
-        "total_tokens": 450730232492
       },
       {
         "id": "anthropic/claude-sonnet-4.5",
@@ -3445,7 +3367,7 @@
   },
   {
     "date": "2026-06-06",
-    "total_revenue": 10929554.61,
+    "total_revenue": 10761670.09,
     "models": [
       {
         "id": "anthropic/claude-opus-4.7",
@@ -3506,12 +3428,6 @@
         "name": "DeepSeek: DeepSeek V4 Pro 0423",
         "revenue": 168712.07,
         "total_tokens": 258562559992
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 167884.52,
-        "total_tokens": 466345884290
       },
       {
         "id": "google/gemini-3.1-pro-preview",
@@ -3703,7 +3619,7 @@
   },
   {
     "date": "2026-06-07",
-    "total_revenue": 12625134.13,
+    "total_revenue": 12449380.45,
     "models": [
       {
         "id": "anthropic/claude-opus-4.7",
@@ -3764,12 +3680,6 @@
         "name": "Google: Gemini 3.1 Pro Preview",
         "revenue": 178495.72,
         "total_tokens": 25499388305
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 175753.68,
-        "total_tokens": 488204659800
       },
       {
         "id": "openai/gpt-5.4",
@@ -3961,7 +3871,7 @@
   },
   {
     "date": "2026-06-08",
-    "total_revenue": 16436371.36,
+    "total_revenue": 16188454.4,
     "models": [
       {
         "id": "anthropic/claude-opus-4.7",
@@ -4016,12 +3926,6 @@
         "name": "OpenAI: GPT-5.4",
         "revenue": 268337.93,
         "total_tokens": 30667191977
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 247916.96,
-        "total_tokens": 688658226108
       },
       {
         "id": "deepseek/deepseek-v4-pro",
@@ -4225,7 +4129,7 @@
   },
   {
     "date": "2026-06-09",
-    "total_revenue": 16437744.39,
+    "total_revenue": 16240430.63,
     "models": [
       {
         "id": "anthropic/claude-opus-4.7",
@@ -4292,12 +4196,6 @@
         "name": "DeepSeek: DeepSeek V4 Pro 0423",
         "revenue": 247653.52,
         "total_tokens": 379545627369
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 197313.76,
-        "total_tokens": 548093781872
       },
       {
         "id": "anthropic/claude-sonnet-4.5",
@@ -4483,7 +4381,7 @@
   },
   {
     "date": "2026-06-10",
-    "total_revenue": 20066125.9,
+    "total_revenue": 19811615.25,
     "models": [
       {
         "id": "anthropic/claude-opus-4.7",
@@ -4550,12 +4448,6 @@
         "name": "Google: Gemini 3 Flash Preview",
         "revenue": 273148.21,
         "total_tokens": 156084690792
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 254510.65,
-        "total_tokens": 706974022354
       },
       {
         "id": "z-ai/glm-5.1",
@@ -4741,7 +4633,7 @@
   },
   {
     "date": "2026-06-11",
-    "total_revenue": 20389040.12,
+    "total_revenue": 20116957.4,
     "models": [
       {
         "id": "anthropic/claude-opus-4.7",
@@ -4802,12 +4694,6 @@
         "name": "Google: Gemini 3.1 Pro Preview",
         "revenue": 338299.57,
         "total_tokens": 48328510441
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 272082.72,
-        "total_tokens": 755785342595
       },
       {
         "id": "google/gemini-3-flash-preview",
@@ -4999,7 +4885,7 @@
   },
   {
     "date": "2026-06-12",
-    "total_revenue": 18863417.48,
+    "total_revenue": 18639884.95,
     "models": [
       {
         "id": "anthropic/claude-opus-4.7",
@@ -5072,12 +4958,6 @@
         "name": "Google: Gemini 3 Flash Preview",
         "revenue": 245963.98,
         "total_tokens": 140550843974
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 223532.53,
-        "total_tokens": 620923683915
       },
       {
         "id": "openai/gpt-5.3-codex",
@@ -5257,7 +5137,7 @@
   },
   {
     "date": "2026-06-13",
-    "total_revenue": 13839309.11,
+    "total_revenue": 13677134.1,
     "models": [
       {
         "id": "anthropic/claude-opus-4.7",
@@ -5324,12 +5204,6 @@
         "name": "Google: Gemini 3 Flash Preview",
         "revenue": 190479.77,
         "total_tokens": 108845584911
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 162175.01,
-        "total_tokens": 450486140448
       },
       {
         "id": "deepseek/deepseek-v4-pro",
@@ -5503,7 +5377,7 @@
   },
   {
     "date": "2026-06-14",
-    "total_revenue": 13113341.92,
+    "total_revenue": 12981268.06,
     "models": [
       {
         "id": "anthropic/claude-opus-4.7",
@@ -5570,12 +5444,6 @@
         "name": "DeepSeek: DeepSeek V4 Pro 0423",
         "revenue": 174908.34,
         "total_tokens": 268058763952
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 132073.86,
-        "total_tokens": 366871827892
       },
       {
         "id": "openai/gpt-5.3-codex",
@@ -5755,7 +5623,7 @@
   },
   {
     "date": "2026-06-15",
-    "total_revenue": 17926977.51,
+    "total_revenue": 17774414.68,
     "models": [
       {
         "id": "anthropic/claude-opus-4.7",
@@ -5834,12 +5702,6 @@
         "name": "MoonshotAI: Kimi K2.6",
         "revenue": 162627.97,
         "total_tokens": 79915463541
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 152562.83,
-        "total_tokens": 423785629498
       },
       {
         "id": "anthropic/claude-sonnet-4.5",
@@ -6013,7 +5875,7 @@
   },
   {
     "date": "2026-06-16",
-    "total_revenue": 20284304.82,
+    "total_revenue": 20098672.2,
     "models": [
       {
         "id": "anthropic/claude-opus-4.7",
@@ -6092,12 +5954,6 @@
         "name": "Google: Gemini 3.1 Pro Preview",
         "revenue": 237138.09,
         "total_tokens": 33876870010
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 185632.62,
-        "total_tokens": 515646157199
       },
       {
         "id": "anthropic/claude-sonnet-4.5",
@@ -6271,7 +6127,7 @@
   },
   {
     "date": "2026-06-17",
-    "total_revenue": 24024087.74,
+    "total_revenue": 23815801.45,
     "models": [
       {
         "id": "anthropic/claude-opus-4.7",
@@ -6356,12 +6212,6 @@
         "name": "MoonshotAI: Kimi K2.6",
         "revenue": 217496.69,
         "total_tokens": 106877978255
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 208286.29,
-        "total_tokens": 578573018846
       },
       {
         "id": "openai/gpt-5.3-codex",
@@ -6541,7 +6391,7 @@
   },
   {
     "date": "2026-06-18",
-    "total_revenue": 21746045.47,
+    "total_revenue": 21508690.09,
     "models": [
       {
         "id": "anthropic/claude-opus-4.7",
@@ -6614,12 +6464,6 @@
         "name": "DeepSeek: DeepSeek V4 Pro 0423",
         "revenue": 265464.56,
         "total_tokens": 406842236776
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 237355.38,
-        "total_tokens": 659320489755
       },
       {
         "id": "google/gemini-3.1-pro-preview",
@@ -6811,7 +6655,7 @@
   },
   {
     "date": "2026-06-19",
-    "total_revenue": 17499366.84,
+    "total_revenue": 17316997.09,
     "models": [
       {
         "id": "anthropic/claude-opus-4.7",
@@ -6890,12 +6734,6 @@
         "name": "Google: Gemini 3 Flash Preview",
         "revenue": 227023.42,
         "total_tokens": 129727670346
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 182369.75,
-        "total_tokens": 506582634488
       },
       {
         "id": "z-ai/glm-5.1",
@@ -7081,7 +6919,7 @@
   },
   {
     "date": "2026-06-20",
-    "total_revenue": 13969662.41,
+    "total_revenue": 13795914.82,
     "models": [
       {
         "id": "anthropic/claude-opus-4.8",
@@ -7154,12 +6992,6 @@
         "name": "Google: Gemini 3.5 Flash",
         "revenue": 183577.81,
         "total_tokens": 34967202023
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 173747.59,
-        "total_tokens": 482632192459
       },
       {
         "id": "moonshotai/kimi-k2.6",
@@ -7351,7 +7183,7 @@
   },
   {
     "date": "2026-06-21",
-    "total_revenue": 12900125.43,
+    "total_revenue": 12734317.18,
     "models": [
       {
         "id": "anthropic/claude-opus-4.8",
@@ -7424,12 +7256,6 @@
         "name": "DeepSeek: DeepSeek V4 Pro 0423",
         "revenue": 167194.28,
         "total_tokens": 256236450337
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 165808.25,
-        "total_tokens": 460578476711
       },
       {
         "id": "stepfun/step-3.7-flash",
@@ -7615,7 +7441,7 @@
   },
   {
     "date": "2026-06-22",
-    "total_revenue": 19019601.53,
+    "total_revenue": 18849359.31,
     "models": [
       {
         "id": "anthropic/claude-opus-4.7",
@@ -7688,12 +7514,6 @@
         "name": "DeepSeek: DeepSeek V4 Pro 0423",
         "revenue": 179035.05,
         "total_tokens": 274383220850
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 170242.22,
-        "total_tokens": 472895053037
       },
       {
         "id": "stepfun/step-3.7-flash",
@@ -7873,7 +7693,7 @@
   },
   {
     "date": "2026-06-23",
-    "total_revenue": 21933367.37,
+    "total_revenue": 21776173.86,
     "models": [
       {
         "id": "anthropic/claude-opus-4.7",
@@ -7952,12 +7772,6 @@
         "name": "StepFun: Step 3.7 Flash",
         "revenue": 167911.36,
         "total_tokens": 248757565566
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 157193.51,
-        "total_tokens": 436648646041
       },
       {
         "id": "moonshotai/kimi-k2.6",
@@ -8143,7 +7957,7 @@
   },
   {
     "date": "2026-06-24",
-    "total_revenue": 22520691.7,
+    "total_revenue": 22370307.7,
     "models": [
       {
         "id": "anthropic/claude-opus-4.7",
@@ -8222,12 +8036,6 @@
         "name": "StepFun: Step 3.7 Flash",
         "revenue": 159696.61,
         "total_tokens": 236587566433
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 150384.0,
-        "total_tokens": 417733321670
       },
       {
         "id": "anthropic/claude-sonnet-4.5",
@@ -8407,7 +8215,7 @@
   },
   {
     "date": "2026-06-25",
-    "total_revenue": 19006913.86,
+    "total_revenue": 18832779.48,
     "models": [
       {
         "id": "anthropic/claude-opus-4.8",
@@ -8480,12 +8288,6 @@
         "name": "DeepSeek: DeepSeek V4 Pro 0423",
         "revenue": 201710.81,
         "total_tokens": 309135345152
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 174134.38,
-        "total_tokens": 483706597916
       },
       {
         "id": "moonshotai/kimi-k2.6",
@@ -8677,7 +8479,7 @@
   },
   {
     "date": "2026-06-26",
-    "total_revenue": 18890699.96,
+    "total_revenue": 18700811.56,
     "models": [
       {
         "id": "anthropic/claude-opus-4.8",
@@ -8750,12 +8552,6 @@
         "name": "Google: Gemini 3.1 Pro Preview",
         "revenue": 204380.58,
         "total_tokens": 29197225914
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 189888.4,
-        "total_tokens": 527467786405
       },
       {
         "id": "stepfun/step-3.7-flash",
@@ -8941,7 +8737,7 @@
   },
   {
     "date": "2026-06-27",
-    "total_revenue": 12384934.33,
+    "total_revenue": 12207467.4,
     "models": [
       {
         "id": "anthropic/claude-opus-4.7",
@@ -9008,12 +8804,6 @@
         "name": "DeepSeek: DeepSeek V4 Pro 0423",
         "revenue": 177999.88,
         "total_tokens": 272796745281
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 177466.93,
-        "total_tokens": 492963681321
       },
       {
         "id": "google/gemini-3.1-pro-preview",
@@ -9205,7 +8995,7 @@
   },
   {
     "date": "2026-06-28",
-    "total_revenue": 13801512.77,
+    "total_revenue": 13610753.08,
     "models": [
       {
         "id": "openai/gpt-5.5",
@@ -9272,12 +9062,6 @@
         "name": "Google: Gemini 3 Flash Preview",
         "revenue": 193734.98,
         "total_tokens": 110705700902
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 190759.69,
-        "total_tokens": 529888029140
       },
       {
         "id": "deepseek/deepseek-v4-pro",
@@ -9463,7 +9247,7 @@
   },
   {
     "date": "2026-06-29",
-    "total_revenue": 18274996.11,
+    "total_revenue": 18069282.87,
     "models": [
       {
         "id": "anthropic/claude-opus-4.8",
@@ -9530,12 +9314,6 @@
         "name": "Google: Gemini 3.1 Pro Preview",
         "revenue": 215505.9,
         "total_tokens": 30786557747
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 205713.24,
-        "total_tokens": 571425673732
       },
       {
         "id": "deepseek/deepseek-v4-pro",
@@ -9721,7 +9499,7 @@
   },
   {
     "date": "2026-06-30",
-    "total_revenue": 19471801.22,
+    "total_revenue": 19247698.01,
     "models": [
       {
         "id": "anthropic/claude-opus-4.8",
@@ -9794,12 +9572,6 @@
         "name": "DeepSeek: DeepSeek V4 Pro 0423",
         "revenue": 228951.61,
         "total_tokens": 350883698149
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 224103.21,
-        "total_tokens": 622508906567
       },
       {
         "id": "stepfun/step-3.7-flash",
@@ -9979,7 +9751,7 @@
   },
   {
     "date": "2026-07-01",
-    "total_revenue": 20467291.85,
+    "total_revenue": 20279591.18,
     "models": [
       {
         "id": "anthropic/claude-opus-4.8",
@@ -10058,12 +9830,6 @@
         "name": "Google: Gemini 3.1 Pro Preview",
         "revenue": 229926.4,
         "total_tokens": 32846628187
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 187700.67,
-        "total_tokens": 521390748545
       },
       {
         "id": "stepfun/step-3.7-flash",
@@ -10249,7 +10015,7 @@
   },
   {
     "date": "2026-07-02",
-    "total_revenue": 23542202.65,
+    "total_revenue": 23393311.65,
     "models": [
       {
         "id": "anthropic/claude-opus-4.8",
@@ -10340,12 +10106,6 @@
         "name": "StepFun: Step 3.7 Flash",
         "revenue": 162588.26,
         "total_tokens": 240871498128
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 148891.0,
-        "total_tokens": 413586106577
       },
       {
         "id": "anthropic/claude-sonnet-4.5",
@@ -10519,7 +10279,7 @@
   },
   {
     "date": "2026-07-03",
-    "total_revenue": 22418848.8,
+    "total_revenue": 22277485.86,
     "models": [
       {
         "id": "anthropic/claude-opus-4.7",
@@ -10610,12 +10370,6 @@
         "name": "StepFun: Step 3.7 Flash",
         "revenue": 155259.01,
         "total_tokens": 230013350652
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 141362.94,
-        "total_tokens": 392674837906
       },
       {
         "id": "google/gemini-2.5-flash-image",
@@ -10777,7 +10531,7 @@
   },
   {
     "date": "2026-07-04",
-    "total_revenue": 16181122.37,
+    "total_revenue": 16064852.68,
     "models": [
       {
         "id": "anthropic/claude-opus-4.7",
@@ -10868,12 +10622,6 @@
         "name": "StepFun: Step 3.7 Flash",
         "revenue": 137105.07,
         "total_tokens": 203118620182
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 116269.69,
-        "total_tokens": 322971354165
       },
       {
         "id": "google/gemini-2.5-flash-image",
@@ -11035,7 +10783,7 @@
   },
   {
     "date": "2026-07-05",
-    "total_revenue": 17177517.42,
+    "total_revenue": 17075674.13,
     "models": [
       {
         "id": "anthropic/claude-opus-4.7",
@@ -11126,12 +10874,6 @@
         "name": "StepFun: Step 3.7 Flash",
         "revenue": 137730.04,
         "total_tokens": 204044509554
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 101843.29,
-        "total_tokens": 282898030190
       },
       {
         "id": "moonshotai/kimi-k2.6",
@@ -11293,7 +11035,7 @@
   },
   {
     "date": "2026-07-06",
-    "total_revenue": 22135007.7,
+    "total_revenue": 22017347.56,
     "models": [
       {
         "id": "anthropic/claude-opus-4.7",
@@ -11410,12 +11152,6 @@
         "total_tokens": 748538478929
       },
       {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 93097.1,
-        "total_tokens": 258603057552
-      },
-      {
         "id": "openai/gpt-5.4-mini",
         "name": "OpenAI: GPT-5.4 Mini",
         "revenue": 92974.1,
@@ -11462,12 +11198,6 @@
         "name": "SpaceXSI: Grok 4.3",
         "revenue": 31609.08,
         "total_tokens": 16858175610
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 24563.04,
-        "total_tokens": 68230666185
       },
       {
         "id": "openai/gpt-5-mini",
@@ -11563,7 +11293,7 @@
   },
   {
     "date": "2026-07-07",
-    "total_revenue": 23366682.13,
+    "total_revenue": 23017505.3,
     "models": [
       {
         "id": "anthropic/claude-opus-4.7",
@@ -11630,12 +11360,6 @@
         "name": "DeepSeek: DeepSeek V4 Pro 0423",
         "revenue": 346220.04,
         "total_tokens": 530605425492
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 308695.0,
-        "total_tokens": 857486103764
       },
       {
         "id": "google/gemini-3-flash-preview",
@@ -11714,12 +11438,6 @@
         "name": "Z.ai: GLM 5",
         "revenue": 50084.29,
         "total_tokens": 39749438159
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 40481.83,
-        "total_tokens": 112449515842
       },
       {
         "id": "z-ai/glm-5.1",
@@ -11833,7 +11551,7 @@
   },
   {
     "date": "2026-07-08",
-    "total_revenue": 24150956.15,
+    "total_revenue": 23646777.44,
     "models": [
       {
         "id": "anthropic/claude-opus-4.7",
@@ -11888,12 +11606,6 @@
         "name": "MiniMax: MiniMax M3",
         "revenue": 510058.22,
         "total_tokens": 680077632982
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 485249.47,
-        "total_tokens": 970498933449
       },
       {
         "id": "openai/gpt-5.4",
@@ -12028,12 +11740,6 @@
         "total_tokens": 25316632031
       },
       {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 18929.24,
-        "total_tokens": 37858484337
-      },
-      {
         "id": "openai/gpt-4o-mini",
         "name": "OpenAI: GPT-4o-mini",
         "revenue": 17869.67,
@@ -12103,7 +11809,7 @@
   },
   {
     "date": "2026-07-09",
-    "total_revenue": 21275191.74,
+    "total_revenue": 20928106.72,
     "models": [
       {
         "id": "anthropic/claude-opus-4.8",
@@ -12158,12 +11864,6 @@
         "name": "Z.ai: GLM 5.2",
         "revenue": 349462.28,
         "total_tokens": 401680786636
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 347085.02,
-        "total_tokens": 964125052896
       },
       {
         "id": "deepseek/deepseek-v4-pro",
@@ -12373,7 +12073,7 @@
   },
   {
     "date": "2026-07-10",
-    "total_revenue": 19691420.0,
+    "total_revenue": 19304935.52,
     "models": [
       {
         "id": "anthropic/claude-opus-4.8",
@@ -12434,12 +12134,6 @@
         "name": "Anthropic: Claude Opus 4.6",
         "revenue": 433193.28,
         "total_tokens": 28879551856
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 386484.48,
-        "total_tokens": 1073568000037
       },
       {
         "id": "openai/gpt-5.4",
@@ -12643,7 +12337,7 @@
   },
   {
     "date": "2026-07-11",
-    "total_revenue": 13859882.22,
+    "total_revenue": 13477066.41,
     "models": [
       {
         "id": "anthropic/claude-opus-4.7",
@@ -12698,12 +12392,6 @@
         "name": "MiniMax: MiniMax M3",
         "revenue": 386924.02,
         "total_tokens": 515898688927
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 382815.81,
-        "total_tokens": 1063377248260
       },
       {
         "id": "anthropic/claude-opus-4.6",
@@ -12913,7 +12601,7 @@
   },
   {
     "date": "2026-07-12",
-    "total_revenue": 13737446.37,
+    "total_revenue": 13328342.25,
     "models": [
       {
         "id": "anthropic/claude-opus-4.8",
@@ -12956,12 +12644,6 @@
         "name": "Anthropic: Claude Sonnet 5",
         "revenue": 592680.93,
         "total_tokens": 98780155557
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 409104.12,
-        "total_tokens": 1136400331372
       },
       {
         "id": "anthropic/claude-opus-4.6",
@@ -13183,7 +12865,7 @@
   },
   {
     "date": "2026-07-13",
-    "total_revenue": 23128514.66,
+    "total_revenue": 22613277.24,
     "models": [
       {
         "id": "anthropic/claude-opus-4.8",
@@ -13232,12 +12914,6 @@
         "name": "OpenAI: GPT-5.4",
         "revenue": 657767.56,
         "total_tokens": 75173434896
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 515237.42,
-        "total_tokens": 1431215049476
       },
       {
         "id": "anthropic/claude-opus-4.6",
@@ -13459,7 +13135,7 @@
   },
   {
     "date": "2026-07-14",
-    "total_revenue": 23454784.52,
+    "total_revenue": 22876026.76,
     "models": [
       {
         "id": "anthropic/claude-opus-4.8",
@@ -13508,12 +13184,6 @@
         "name": "Anthropic: Claude Sonnet 5",
         "revenue": 925897.42,
         "total_tokens": 154316237281
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 578757.76,
-        "total_tokens": 1607660446636
       },
       {
         "id": "openai/gpt-5.4",
@@ -13735,7 +13405,7 @@
   },
   {
     "date": "2026-07-15",
-    "total_revenue": 24511149.55,
+    "total_revenue": 23898980.53,
     "models": [
       {
         "id": "anthropic/claude-opus-4.7",
@@ -13784,12 +13454,6 @@
         "name": "Anthropic: Claude Sonnet 5",
         "revenue": 888636.86,
         "total_tokens": 148106143061
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 612169.02,
-        "total_tokens": 1700469498699
       },
       {
         "id": "openai/gpt-5.4",
@@ -14011,7 +13675,7 @@
   },
   {
     "date": "2026-07-16",
-    "total_revenue": 25214424.38,
+    "total_revenue": 24341944.49,
     "models": [
       {
         "id": "anthropic/claude-opus-4.7",
@@ -14066,12 +13730,6 @@
         "name": "Anthropic: Claude Sonnet 5",
         "revenue": 970872.66,
         "total_tokens": 161812110567
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 872479.89,
-        "total_tokens": 1744959780552
       },
       {
         "id": "anthropic/claude-opus-4.6",
@@ -14287,7 +13945,7 @@
   },
   {
     "date": "2026-07-17",
-    "total_revenue": 25497490.03,
+    "total_revenue": 24567511.95,
     "models": [
       {
         "id": "anthropic/claude-opus-4.7",
@@ -14330,12 +13988,6 @@
         "name": "Anthropic: Claude Sonnet 4.6",
         "revenue": 1228560.84,
         "total_tokens": 136506760040
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 929978.08,
-        "total_tokens": 1859956151208
       },
       {
         "id": "z-ai/glm-5.2",
@@ -14563,7 +14215,7 @@
   },
   {
     "date": "2026-07-18",
-    "total_revenue": 17723201.85,
+    "total_revenue": 16918947.14,
     "models": [
       {
         "id": "anthropic/claude-opus-4.7",
@@ -14606,12 +14258,6 @@
         "name": "Z.ai: GLM 5.2",
         "revenue": 821821.53,
         "total_tokens": 437325205595
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 804254.71,
-        "total_tokens": 1608509427235
       },
       {
         "id": "anthropic/claude-sonnet-5",
@@ -14833,7 +14479,7 @@
   },
   {
     "date": "2026-07-19",
-    "total_revenue": 14694812.15,
+    "total_revenue": 13912932.88,
     "models": [
       {
         "id": "anthropic/claude-opus-4.7",
@@ -14870,12 +14516,6 @@
         "name": "OpenAI: GPT-5.6 Sol",
         "revenue": 976432.03,
         "total_tokens": 55796115996
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 781879.27,
-        "total_tokens": 1563758543400
       },
       {
         "id": "anthropic/claude-sonnet-5",
@@ -15103,7 +14743,7 @@
   },
   {
     "date": "2026-07-20",
-    "total_revenue": 20384653.15,
+    "total_revenue": 19507286.21,
     "models": [
       {
         "id": "anthropic/claude-opus-4.7",
@@ -15152,12 +14792,6 @@
         "name": "Anthropic: Claude Sonnet 5",
         "revenue": 1054359.6,
         "total_tokens": 175726599405
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 877366.94,
-        "total_tokens": 1754733881115
       },
       {
         "id": "z-ai/glm-5.2",
@@ -15373,7 +15007,7 @@
   },
   {
     "date": "2026-07-21",
-    "total_revenue": 23145527.94,
+    "total_revenue": 22847168.14,
     "models": [
       {
         "id": "anthropic/claude-opus-4.8",
@@ -15446,12 +15080,6 @@
         "name": "Google: Gemini 3.5 Flash",
         "revenue": 488190.57,
         "total_tokens": 92988679346
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 298359.8,
-        "total_tokens": 596719599029
       },
       {
         "id": "x-ai/grok-4.5",
@@ -15631,7 +15259,7 @@
   },
   {
     "date": "2026-07-22",
-    "total_revenue": 22147671.84,
+    "total_revenue": 21890924.3,
     "models": [
       {
         "id": "anthropic/claude-opus-4.8",
@@ -15734,12 +15362,6 @@
         "name": "MiniMax: MiniMax M3",
         "revenue": 258158.3,
         "total_tokens": 344211072717
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 256747.54,
-        "total_tokens": 713187597726
       },
       {
         "id": "google/gemini-3.1-pro-preview",
@@ -15883,7 +15505,7 @@
   },
   {
     "date": "2026-07-23",
-    "total_revenue": 19752636.78,
+    "total_revenue": 19492296.59,
     "models": [
       {
         "id": "anthropic/claude-opus-4.8",
@@ -15980,12 +15602,6 @@
         "name": "StepFun: Step 3.7 Flash",
         "revenue": 263142.22,
         "total_tokens": 389840332596
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 260340.19,
-        "total_tokens": 723167189703
       },
       {
         "id": "minimax/minimax-m3",
@@ -16153,7 +15769,7 @@
   },
   {
     "date": "2026-07-24",
-    "total_revenue": 17123169.76,
+    "total_revenue": 16864983.68,
     "models": [
       {
         "id": "anthropic/claude-opus-4.8",
@@ -16244,12 +15860,6 @@
         "name": "Google: Gemini 3.5 Flash",
         "revenue": 263767.33,
         "total_tokens": 50241395621
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 258186.08,
-        "total_tokens": 717183543723
       },
       {
         "id": "google/gemini-3-flash-preview",
@@ -16423,7 +16033,7 @@
   },
   {
     "date": "2026-07-25",
-    "total_revenue": 11909052.79,
+    "total_revenue": 11714342.18,
     "models": [
       {
         "id": "moonshotai/kimi-k3",
@@ -16514,12 +16124,6 @@
         "name": "MiniMax: MiniMax M3",
         "revenue": 196866.96,
         "total_tokens": 262489278923
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 194710.61,
-        "total_tokens": 590032165782
       },
       {
         "id": "openai/gpt-5.6-terra",
@@ -16687,7 +16291,7 @@
   },
   {
     "date": "2026-07-26",
-    "total_revenue": 10734661.33,
+    "total_revenue": 10537559.22,
     "models": [
       {
         "id": "moonshotai/kimi-k3",
@@ -16772,12 +16376,6 @@
         "name": "Google: Gemini 3.6 Flash",
         "revenue": 227543.6,
         "total_tokens": 50565244364
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 197102.11,
-        "total_tokens": 597279135408
       },
       {
         "id": "minimax/minimax-m3",
@@ -16951,7 +16549,7 @@
   },
   {
     "date": "2026-07-27",
-    "total_revenue": 14865856.45,
+    "total_revenue": 14595306.26,
     "models": [
       {
         "id": "anthropic/claude-opus-5",
@@ -17030,12 +16628,6 @@
         "name": "Anthropic: Claude Opus 4.7",
         "revenue": 378732.13,
         "total_tokens": 25248808594
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 270550.19,
-        "total_tokens": 819849057454
       },
       {
         "id": "google/gemini-3-flash-preview",
@@ -17215,7 +16807,7 @@
   },
   {
     "date": "2026-07-28",
-    "total_revenue": 16772228.29,
+    "total_revenue": 16494330.39,
     "models": [
       {
         "id": "anthropic/claude-opus-5",
@@ -17294,12 +16886,6 @@
         "name": "DeepSeek: DeepSeek V4 Pro 0423",
         "revenue": 371060.74,
         "total_tokens": 568675460854
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 277897.9,
-        "total_tokens": 842114840403
       },
       {
         "id": "google/gemini-3-flash-preview",
@@ -17479,7 +17065,7 @@
   },
   {
     "date": "2026-07-29",
-    "total_revenue": 17448846.65,
+    "total_revenue": 17246309.1,
     "models": [
       {
         "id": "anthropic/claude-opus-5",
@@ -17600,12 +17186,6 @@
         "name": "StepFun: Step 3.7 Flash",
         "revenue": 219290.6,
         "total_tokens": 324874967863
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 202537.55,
-        "total_tokens": 613750145291
       },
       {
         "id": "google/gemini-3.1-pro-preview",
@@ -17743,7 +17323,7 @@
   },
   {
     "date": "2026-07-30",
-    "total_revenue": 17610916.06,
+    "total_revenue": 17408796.71,
     "models": [
       {
         "id": "anthropic/claude-opus-5",
@@ -17858,12 +17438,6 @@
         "name": "MiniMax: MiniMax M3",
         "revenue": 228002.74,
         "total_tokens": 304003653272
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 202119.35,
-        "total_tokens": 612482883789
       },
       {
         "id": "google/gemini-3.5-flash",
@@ -18007,7 +17581,7 @@
   },
   {
     "date": "2026-07-31",
-    "total_revenue": 16028224.21,
+    "total_revenue": 15788986.99,
     "models": [
       {
         "id": "anthropic/claude-opus-5",
@@ -18098,12 +17672,6 @@
         "name": "Google: Gemini 3 Flash Preview",
         "revenue": 258711.85,
         "total_tokens": 147835344114
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 239237.22,
-        "total_tokens": 724961260849
       },
       {
         "id": "openai/gpt-5.4",
@@ -18265,7 +17833,7 @@
   },
   {
     "date": "2026-08-01",
-    "total_revenue": 10046263.06,
+    "total_revenue": 9854805.63,
     "models": [
       {
         "id": "moonshotai/kimi-k3",
@@ -18344,12 +17912,6 @@
         "name": "OpenAI: GPT-5.6 Luna",
         "revenue": 196232.28,
         "total_tokens": 560663670927
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 191457.43,
-        "total_tokens": 580174036708
       },
       {
         "id": "google/gemini-3-flash-preview",
@@ -18529,7 +18091,7 @@
   },
   {
     "date": "2026-08-02",
-    "total_revenue": 9887509.88,
+    "total_revenue": 9679197.87,
     "models": [
       {
         "id": "moonshotai/kimi-k3",
@@ -18596,12 +18158,6 @@
         "name": "OpenAI: GPT-5.6 Luna",
         "revenue": 213767.7,
         "total_tokens": 610764858788
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 208312.01,
-        "total_tokens": 631248510132
       },
       {
         "id": "z-ai/glm-5.2",
@@ -18787,7 +18343,7 @@
   },
   {
     "date": "2026-08-03",
-    "total_revenue": 15976771.79,
+    "total_revenue": 15686277.54,
     "models": [
       {
         "id": "anthropic/claude-opus-5",
@@ -18860,12 +18416,6 @@
         "name": "Anthropic: Claude Opus 4.7",
         "revenue": 330100.5,
         "total_tokens": 22006700052
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 290494.25,
-        "total_tokens": 880285616809
       },
       {
         "id": "google/gemini-3.6-flash",
@@ -19063,7 +18613,7 @@
   },
   {
     "date": "2026-08-04",
-    "total_revenue": 16409033.34,
+    "total_revenue": 16091490.99,
     "models": [
       {
         "id": "anthropic/claude-opus-5",
@@ -19130,12 +18680,6 @@
         "name": "OpenAI: GPT-5.5",
         "revenue": 392842.36,
         "total_tokens": 22448134651
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 317542.35,
-        "total_tokens": 962249536920
       },
       {
         "id": "deepseek/deepseek-v4-pro",
@@ -19333,7 +18877,7 @@
   },
   {
     "date": "2026-08-05",
-    "total_revenue": 21413607.65,
+    "total_revenue": 21095206.87,
     "models": [
       {
         "id": "google/gemini-3.6-flash",
@@ -19412,12 +18956,6 @@
         "name": "Anthropic: Claude Opus 4.6",
         "revenue": 361851.05,
         "total_tokens": 24123403492
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 318400.78,
-        "total_tokens": 964850842858
       },
       {
         "id": "deepseek/deepseek-v4-flash",
@@ -19609,7 +19147,7 @@
   },
   {
     "date": "2026-08-06",
-    "total_revenue": 21357646.72,
+    "total_revenue": 21044313.86,
     "models": [
       {
         "id": "google/gemini-3.6-flash",
@@ -19682,12 +19220,6 @@
         "name": "Anthropic: Claude Opus 4.6",
         "revenue": 366495.16,
         "total_tokens": 24433010686
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 313332.86,
-        "total_tokens": 949493504420
       },
       {
         "id": "deepseek/deepseek-v4-flash",
@@ -19879,7 +19411,7 @@
   },
   {
     "date": "2026-08-07",
-    "total_revenue": 17962720.01,
+    "total_revenue": 17541658.25,
     "models": [
       {
         "id": "anthropic/claude-opus-5",
@@ -19946,12 +19478,6 @@
         "name": "OpenAI: GPT-5.6 Terra",
         "revenue": 440747.84,
         "total_tokens": 125927953272
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 421061.76,
-        "total_tokens": 1275944731371
       },
       {
         "id": "anthropic/claude-opus-4.6",
@@ -20149,7 +19675,7 @@
   },
   {
     "date": "2026-08-08",
-    "total_revenue": 13066965.57,
+    "total_revenue": 12583122.3,
     "models": [
       {
         "id": "anthropic/claude-opus-5",
@@ -20198,12 +19724,6 @@
         "name": "Anthropic: Claude Sonnet 5",
         "revenue": 544018.64,
         "total_tokens": 90669772618
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 483843.27,
-        "total_tokens": 1466191716606
       },
       {
         "id": "google/gemini-3.6-flash",
@@ -20419,7 +19939,7 @@
   },
   {
     "date": "2026-08-09",
-    "total_revenue": 13472803.38,
+    "total_revenue": 12960936.21,
     "models": [
       {
         "id": "anthropic/claude-opus-5",
@@ -20468,12 +19988,6 @@
         "name": "Anthropic: Claude Sonnet 5",
         "revenue": 582619.11,
         "total_tokens": 97103185484
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 511867.17,
-        "total_tokens": 1551112637864
       },
       {
         "id": "anthropic/claude-opus-4.7",
@@ -20689,7 +20203,7 @@
   },
   {
     "date": "2026-08-10",
-    "total_revenue": 17498275.9,
+    "total_revenue": 16915350.91,
     "models": [
       {
         "id": "anthropic/claude-opus-5",
@@ -20732,12 +20246,6 @@
         "name": "Anthropic: Claude Sonnet 5",
         "revenue": 961516.98,
         "total_tokens": 160252830720
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 582924.99,
-        "total_tokens": 1766439374939
       },
       {
         "id": "anthropic/claude-opus-4.7",
@@ -20959,7 +20467,7 @@
   },
   {
     "date": "2026-08-11",
-    "total_revenue": 19950702.81,
+    "total_revenue": 19452160.53,
     "models": [
       {
         "id": "anthropic/claude-opus-5",
@@ -21026,12 +20534,6 @@
         "name": "OpenAI: GPT-5.5",
         "revenue": 515179.78,
         "total_tokens": 29438844718
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 498542.28,
-        "total_tokens": 1510734193395
       },
       {
         "id": "openai/gpt-5.6-terra",
@@ -21223,7 +20725,7 @@
   },
   {
     "date": "2026-08-12",
-    "total_revenue": 22736327.05,
+    "total_revenue": 22215671.41,
     "models": [
       {
         "id": "anthropic/claude-opus-5",
@@ -21290,12 +20792,6 @@
         "name": "Anthropic: Claude Opus 4.7",
         "revenue": 562986.9,
         "total_tokens": 37532460202
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 520655.64,
-        "total_tokens": 1577744350200
       },
       {
         "id": "openai/gpt-5.6-terra",
@@ -21493,7 +20989,7 @@
   },
   {
     "date": "2026-08-13",
-    "total_revenue": 22395107.73,
+    "total_revenue": 21901064.38,
     "models": [
       {
         "id": "anthropic/claude-opus-5",
@@ -21566,12 +21062,6 @@
         "name": "OpenAI: GPT-5.6 Terra",
         "revenue": 549756.96,
         "total_tokens": 157073416086
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 494043.35,
-        "total_tokens": 1497101053022
       },
       {
         "id": "anthropic/claude-opus-4.6",
@@ -21769,7 +21259,7 @@
   },
   {
     "date": "2026-08-14",
-    "total_revenue": 23578933.18,
+    "total_revenue": 23110734.59,
     "models": [
       {
         "id": "anthropic/claude-opus-5",
@@ -21854,12 +21344,6 @@
         "name": "OpenAI: GPT-5.6 Terra",
         "revenue": 504355.69,
         "total_tokens": 144101627094
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 468198.59,
-        "total_tokens": 1418783594603
       },
       {
         "id": "x-ai/grok-4.6",
@@ -22051,7 +21535,7 @@
   },
   {
     "date": "2026-08-15",
-    "total_revenue": 21099497.72,
+    "total_revenue": 20730667.0,
     "models": [
       {
         "id": "anthropic/claude-opus-5",
@@ -22118,12 +21602,6 @@
         "name": "OpenAI: GPT-5.6 Terra",
         "revenue": 387195.14,
         "total_tokens": 110627182627
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 368830.72,
-        "total_tokens": 1117668844080
       },
       {
         "id": "anthropic/claude-opus-4.6",
@@ -22321,7 +21799,7 @@
   },
   {
     "date": "2026-08-16",
-    "total_revenue": 23797309.87,
+    "total_revenue": 23445912.46,
     "models": [
       {
         "id": "anthropic/claude-opus-5",
@@ -22400,12 +21878,6 @@
         "name": "OpenAI: GPT-5.6 Terra",
         "revenue": 372807.21,
         "total_tokens": 106516346648
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 351397.41,
-        "total_tokens": 1064840646049
       },
       {
         "id": "deepseek/deepseek-v4-pro",
@@ -22597,7 +22069,7 @@
   },
   {
     "date": "2026-08-17",
-    "total_revenue": 22855609.68,
+    "total_revenue": 22354857.35,
     "models": [
       {
         "id": "anthropic/claude-opus-5",
@@ -22670,12 +22142,6 @@
         "name": "DeepSeek: DeepSeek V4 Pro 0423",
         "revenue": 559679.62,
         "total_tokens": 319451835281
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 500752.33,
-        "total_tokens": 1517431295872
       },
       {
         "id": "openai/gpt-5.6-terra",
@@ -22879,7 +22345,7 @@
   },
   {
     "date": "2026-08-18",
-    "total_revenue": 21401141.04,
+    "total_revenue": 20861816.03,
     "models": [
       {
         "id": "anthropic/claude-opus-5",
@@ -22952,12 +22418,6 @@
         "name": "OpenAI: GPT-5.6 Luna",
         "revenue": 730793.82,
         "total_tokens": 1043991168589
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 539325.01,
-        "total_tokens": 1634318224014
       },
       {
         "id": "anthropic/claude-opus-4.6",
@@ -23161,7 +22621,7 @@
   },
   {
     "date": "2026-08-19",
-    "total_revenue": 20563254.07,
+    "total_revenue": 20161869.92,
     "models": [
       {
         "id": "anthropic/claude-opus-5",
@@ -23240,12 +22700,6 @@
         "name": "Anthropic: Claude Opus 4.7",
         "revenue": 501877.22,
         "total_tokens": 33458481427
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 401384.15,
-        "total_tokens": 1216315602266
       },
       {
         "id": "deepseek/deepseek-v4-pro",
@@ -23443,7 +22897,7 @@
   },
   {
     "date": "2026-08-20",
-    "total_revenue": 20170029.2,
+    "total_revenue": 19756034.68,
     "models": [
       {
         "id": "anthropic/claude-opus-5",
@@ -23522,12 +22976,6 @@
         "name": "DeepSeek: DeepSeek V4 Pro 0423",
         "revenue": 454592.07,
         "total_tokens": 210459293332
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 413994.52,
-        "total_tokens": 1254528836009
       },
       {
         "id": "deepseek/deepseek-v4-pro",
@@ -23725,7 +23173,7 @@
   },
   {
     "date": "2026-08-21",
-    "total_revenue": 17884462.16,
+    "total_revenue": 17514035.44,
     "models": [
       {
         "id": "anthropic/claude-opus-5",
@@ -23810,12 +23258,6 @@
         "name": "DeepSeek: DeepSeek V4 Pro 0423",
         "revenue": 377668.09,
         "total_tokens": 157361704999
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 370426.72,
-        "total_tokens": 1122505219616
       },
       {
         "id": "z-ai/glm-5.3",
@@ -24001,7 +23443,7 @@
   },
   {
     "date": "2026-08-22",
-    "total_revenue": 12470735.33,
+    "total_revenue": 12221930.72,
     "models": [
       {
         "id": "anthropic/claude-opus-5",
@@ -24092,12 +23534,6 @@
         "name": "SpaceXSI: Grok 4.6",
         "revenue": 259859.98,
         "total_tokens": 64964993959
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 248804.61,
-        "total_tokens": 753953351520
       },
       {
         "id": "google/gemini-3.7-flash",
@@ -24277,7 +23713,7 @@
   },
   {
     "date": "2026-08-23",
-    "total_revenue": 13301235.72,
+    "total_revenue": 13067888.27,
     "models": [
       {
         "id": "anthropic/claude-opus-5",
@@ -24362,12 +23798,6 @@
         "name": "SpaceXSI: Grok 4.6",
         "revenue": 256441.71,
         "total_tokens": 64110426453
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 233347.45,
-        "total_tokens": 707113475965
       },
       {
         "id": "deepseek/deepseek-v4-pro",
@@ -24547,7 +23977,7 @@
   },
   {
     "date": "2026-08-24",
-    "total_revenue": 18600211.37,
+    "total_revenue": 18246576.52,
     "models": [
       {
         "id": "anthropic/claude-opus-5",
@@ -24632,12 +24062,6 @@
         "name": "Z.ai: GLM 5.3",
         "revenue": 382134.54,
         "total_tokens": 131770531152
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 353634.85,
-        "total_tokens": 1071620753596
       },
       {
         "id": "x-ai/grok-4.6",
@@ -24823,7 +24247,7 @@
   },
   {
     "date": "2026-08-25",
-    "total_revenue": 19899702.33,
+    "total_revenue": 19559535.77,
     "models": [
       {
         "id": "anthropic/claude-opus-5",
@@ -24914,12 +24338,6 @@
         "name": "DeepSeek: DeepSeek V4 Pro 0423",
         "revenue": 367673.07,
         "total_tokens": 310151715462
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 340166.56,
-        "total_tokens": 1030807763953
       },
       {
         "id": "x-ai/grok-4.6",
@@ -25099,7 +24517,7 @@
   },
   {
     "date": "2026-08-26",
-    "total_revenue": 19907598.53,
+    "total_revenue": 19565979.89,
     "models": [
       {
         "id": "anthropic/claude-opus-5",
@@ -25184,12 +24602,6 @@
         "name": "Anthropic: Claude Opus 4.6",
         "revenue": 355604.21,
         "total_tokens": 23706947362
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 341618.64,
-        "total_tokens": 1035208001410
       },
       {
         "id": "deepseek/deepseek-v4-flash",
@@ -25381,7 +24793,7 @@
   },
   {
     "date": "2026-08-27",
-    "total_revenue": 19476677.04,
+    "total_revenue": 19248082.46,
     "models": [
       {
         "id": "anthropic/claude-opus-5",
@@ -25484,12 +24896,6 @@
         "name": "MiniMax: MiniMax M3",
         "revenue": 236828.17,
         "total_tokens": 315770897550
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 228594.58,
-        "total_tokens": 1108337370693
       },
       {
         "id": "z-ai/glm-5.3-flash",
@@ -25657,7 +25063,7 @@
   },
   {
     "date": "2026-08-28",
-    "total_revenue": 18600182.62,
+    "total_revenue": 18282389.27,
     "models": [
       {
         "id": "anthropic/claude-opus-5",
@@ -25742,12 +25148,6 @@
         "name": "Google: Gemini 3.1 Pro Preview",
         "revenue": 322671.43,
         "total_tokens": 46095918686
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 317793.35,
-        "total_tokens": 963010163292
       },
       {
         "id": "deepseek/deepseek-v4-pro",
@@ -25945,7 +25345,7 @@
   },
   {
     "date": "2026-08-29",
-    "total_revenue": 14109253.82,
+    "total_revenue": 13965065.56,
     "models": [
       {
         "id": "anthropic/claude-opus-5",
@@ -26066,12 +25466,6 @@
         "name": "SpaceXSI: Grok 4.6",
         "revenue": 148026.53,
         "total_tokens": 37006632075
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 144188.26,
-        "total_tokens": 699094605935
       },
       {
         "id": "minimax/minimax-m3",
@@ -26227,7 +25621,7 @@
   },
   {
     "date": "2026-08-30",
-    "total_revenue": 14071524.2,
+    "total_revenue": 13917173.12,
     "models": [
       {
         "id": "moonshotai/kimi-k3",
@@ -26342,12 +25736,6 @@
         "name": "DeepSeek: DeepSeek V4 Pro 0423",
         "revenue": 159048.02,
         "total_tokens": 200519709382
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 154351.08,
-        "total_tokens": 748368879569
       },
       {
         "id": "minimax/minimax-m3",
@@ -26515,7 +25903,7 @@
   },
   {
     "date": "2026-08-31",
-    "total_revenue": 18708407.18,
+    "total_revenue": 18538334.82,
     "models": [
       {
         "id": "anthropic/claude-opus-5",
@@ -26642,12 +26030,6 @@
         "name": "Google: Gemini 3.1 Pro Preview",
         "revenue": 180670.46,
         "total_tokens": 25810065799
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 170072.36,
-        "total_tokens": 824593260298
       },
       {
         "id": "minimax/minimax-m3",
@@ -26803,7 +26185,7 @@
   },
   {
     "date": "2026-09-01",
-    "total_revenue": 22179473.93,
+    "total_revenue": 22073226.97,
     "models": [
       {
         "id": "anthropic/claude-opus-5",
@@ -26950,12 +26332,6 @@
         "total_tokens": 82172611702
       },
       {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 106246.96,
-        "total_tokens": 515136778213
-      },
-      {
         "id": "deepseek/deepseek-v4-flash",
         "name": "DeepSeek: DeepSeek V4 Flash 0423",
         "revenue": 96170.01,
@@ -27091,7 +26467,7 @@
   },
   {
     "date": "2026-09-02",
-    "total_revenue": 25018026.29,
+    "total_revenue": 24867439.55,
     "models": [
       {
         "id": "anthropic/claude-opus-5",
@@ -27224,12 +26600,6 @@
         "name": "MiniMax: MiniMax M3",
         "revenue": 165656.64,
         "total_tokens": 220875513589
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 150586.74,
-        "total_tokens": 730117549857
       },
       {
         "id": "anthropic/claude-haiku-4.5",
@@ -27379,7 +26749,7 @@
   },
   {
     "date": "2026-09-03",
-    "total_revenue": 27576817.85,
+    "total_revenue": 27418445.73,
     "models": [
       {
         "id": "anthropic/claude-opus-5",
@@ -27506,12 +26876,6 @@
         "name": "SpaceXSI: Grok 4.6",
         "revenue": 194342.2,
         "total_tokens": 48585549229
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 158372.12,
-        "total_tokens": 767864805706
       },
       {
         "id": "minimax/minimax-m3",
@@ -27667,7 +27031,7 @@
   },
   {
     "date": "2026-09-04",
-    "total_revenue": 27415353.26,
+    "total_revenue": 27310230.12,
     "models": [
       {
         "id": "anthropic/claude-opus-5",
@@ -27806,12 +27170,6 @@
         "name": "Qwen: Qwen3.8 Max (0902) (batch)",
         "revenue": 113963.41,
         "total_tokens": 49549310822
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 105123.14,
-        "total_tokens": 509687952886
       },
       {
         "id": "google/gemini-2.5-flash-image",
@@ -27955,7 +27313,7 @@
   },
   {
     "date": "2026-09-05",
-    "total_revenue": 22754186.87,
+    "total_revenue": 22683358.08,
     "models": [
       {
         "id": "anthropic/claude-opus-5",
@@ -28126,12 +27484,6 @@
         "total_tokens": 35677808866
       },
       {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 70828.79,
-        "total_tokens": 343412337473
-      },
-      {
         "id": "google/gemini-3.1-flash-lite",
         "name": "Google: Gemini 3.1 Flash Lite",
         "revenue": 43698.52,
@@ -28249,7 +27601,7 @@
   },
   {
     "date": "2026-09-06",
-    "total_revenue": 20396518.68,
+    "total_revenue": 20334356.4,
     "models": [
       {
         "id": "anthropic/claude-opus-5",
@@ -28414,12 +27766,6 @@
         "total_tokens": 53927197356
       },
       {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 62162.28,
-        "total_tokens": 301392865318
-      },
-      {
         "id": "qwen/qwen3.8-27b",
         "name": "Qwen: Qwen3.8 27B",
         "revenue": 54947.97,
@@ -28543,7 +27889,7 @@
   },
   {
     "date": "2026-09-07",
-    "total_revenue": 27689869.07,
+    "total_revenue": 27587788.22,
     "models": [
       {
         "id": "anthropic/claude-opus-5",
@@ -28702,12 +28048,6 @@
         "total_tokens": 43849766156
       },
       {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 102080.85,
-        "total_tokens": 494937455807
-      },
-      {
         "id": "google/gemini-2.5-flash-image",
         "name": "Google: Nano Banana (Gemini 2.5 Flash Image)",
         "revenue": 87961.32,
@@ -28831,7 +28171,7 @@
   },
   {
     "date": "2026-09-08",
-    "total_revenue": 28105619.85,
+    "total_revenue": 27986994.44,
     "models": [
       {
         "id": "openai/gpt-6-astra",
@@ -28990,12 +28330,6 @@
         "total_tokens": 46532610084
       },
       {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 118625.41,
-        "total_tokens": 575153523308
-      },
-      {
         "id": "google/gemini-2.5-flash-image",
         "name": "Google: Nano Banana (Gemini 2.5 Flash Image)",
         "revenue": 98273.78,
@@ -29119,7 +28453,7 @@
   },
   {
     "date": "2026-09-09",
-    "total_revenue": 25269743.8,
+    "total_revenue": 25152066.33,
     "models": [
       {
         "id": "openai/gpt-6-astra",
@@ -29272,12 +28606,6 @@
         "total_tokens": 58630162761
       },
       {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 117677.47,
-        "total_tokens": 570557417889
-      },
-      {
         "id": "anthropic/claude-haiku-4.5",
         "name": "Anthropic: Claude Haiku 4.5",
         "revenue": 107319.81,
@@ -29401,7 +28729,7 @@
   },
   {
     "date": "2026-09-10",
-    "total_revenue": 25753445.67,
+    "total_revenue": 25640581.92,
     "models": [
       {
         "id": "openai/gpt-6-astra",
@@ -29560,12 +28888,6 @@
         "total_tokens": 56946738249
       },
       {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 112863.75,
-        "total_tokens": 547218166106
-      },
-      {
         "id": "google/gemini-2.5-flash-image",
         "name": "Google: Nano Banana (Gemini 2.5 Flash Image)",
         "revenue": 104544.63,
@@ -29683,7 +29005,7 @@
   },
   {
     "date": "2026-09-11",
-    "total_revenue": 23777012.35,
+    "total_revenue": 23637114.42,
     "models": [
       {
         "id": "openai/gpt-6-astra",
@@ -29836,12 +29158,6 @@
         "total_tokens": 204939970032
       },
       {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 139897.93,
-        "total_tokens": 678292982162
-      },
-      {
         "id": "google/gemini-2.5-flash-image",
         "name": "Google: Nano Banana (Gemini 2.5 Flash Image)",
         "revenue": 93998.6,
@@ -29965,7 +29281,7 @@
   },
   {
     "date": "2026-09-12",
-    "total_revenue": 17533416.95,
+    "total_revenue": 17377244.29,
     "models": [
       {
         "id": "openai/gpt-5.6-luna",
@@ -30080,12 +29396,6 @@
         "name": "Google: Gemini 3 Flash Preview",
         "revenue": 173120.8,
         "total_tokens": 98926169248
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 156172.66,
-        "total_tokens": 473250473699
       },
       {
         "id": "qwen/qwen3.8-max-0902:batch",
@@ -30247,7 +29557,7 @@
   },
   {
     "date": "2026-09-13",
-    "total_revenue": 17057983.31,
+    "total_revenue": 16906820.69,
     "models": [
       {
         "id": "openai/gpt-5.6-luna",
@@ -30362,12 +29672,6 @@
         "name": "Google: Gemini 3 Flash Preview",
         "revenue": 179181.57,
         "total_tokens": 102389467602
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 151162.62,
-        "total_tokens": 458068532851
       },
       {
         "id": "deepseek/deepseek-v4-flash",
@@ -30523,7 +29827,7 @@
   },
   {
     "date": "2026-09-14",
-    "total_revenue": 24978369.15,
+    "total_revenue": 24722399.42,
     "models": [
       {
         "id": "openai/gpt-6-astra",
@@ -30638,12 +29942,6 @@
         "name": "DeepSeek: DeepSeek V4 Pro 0423",
         "revenue": 357256.61,
         "total_tokens": 148856919081
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 255969.73,
-        "total_tokens": 775665854952
       },
       {
         "id": "deepseek/deepseek-v4-flash",
@@ -30805,7 +30103,7 @@
   },
   {
     "date": "2026-09-15",
-    "total_revenue": 25272126.9,
+    "total_revenue": 25013942.06,
     "models": [
       {
         "id": "openai/gpt-6-astra",
@@ -30914,12 +30212,6 @@
         "name": "DeepSeek: DeepSeek V4 Pro 0423",
         "revenue": 380878.71,
         "total_tokens": 158699464095
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 258184.84,
-        "total_tokens": 782378301855
       },
       {
         "id": "x-ai/grok-4.6",
@@ -31087,7 +30379,7 @@
   },
   {
     "date": "2026-09-16",
-    "total_revenue": 29876445.63,
+    "total_revenue": 29626854.05,
     "models": [
       {
         "id": "openai/gpt-6-astra",
@@ -31196,12 +30488,6 @@
         "name": "DeepSeek: DeepSeek V4 Pro 0423",
         "revenue": 374078.34,
         "total_tokens": 155865974323
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 249591.58,
-        "total_tokens": 756338132351
       },
       {
         "id": "x-ai/grok-4.6",
@@ -31363,7 +30649,7 @@
   },
   {
     "date": "2026-09-17",
-    "total_revenue": 47694267.9,
+    "total_revenue": 47441479.67,
     "models": [
       {
         "id": "openai/gpt-6-astra",
@@ -31472,12 +30758,6 @@
         "name": "Z.ai: GLM 5.3 Flash",
         "revenue": 297932.11,
         "total_tokens": 1964603439979
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 252788.23,
-        "total_tokens": 766024944219
       },
       {
         "id": "x-ai/grok-4.6",
@@ -31639,7 +30919,7 @@
   },
   {
     "date": "2026-09-18",
-    "total_revenue": 29429952.3,
+    "total_revenue": 29189568.05,
     "models": [
       {
         "id": "openai/gpt-6-astra",
@@ -31754,12 +31034,6 @@
         "name": "DeepSeek: DeepSeek V4 Pro 0423",
         "revenue": 334226.05,
         "total_tokens": 139260853910
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 240384.25,
-        "total_tokens": 728437121813
       },
       {
         "id": "google/gemini-3-flash-preview",
@@ -31915,7 +31189,7 @@
   },
   {
     "date": "2026-09-19",
-    "total_revenue": 18732605.37,
+    "total_revenue": 18572800.9,
     "models": [
       {
         "id": "openai/gpt-6-astra",
@@ -32024,12 +31298,6 @@
         "name": "Google: Gemini 3 Flash Preview",
         "revenue": 165079.27,
         "total_tokens": 94331009187
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 159804.47,
-        "total_tokens": 484255983453
       },
       {
         "id": "qwen/qwen3.8-max-0902:batch",
@@ -32191,7 +31459,7 @@
   },
   {
     "date": "2026-09-20",
-    "total_revenue": 17022687.68,
+    "total_revenue": 16861710.3,
     "models": [
       {
         "id": "openai/gpt-6-astra",
@@ -32282,12 +31550,6 @@
         "name": "Google: Gemini 3 Flash Preview",
         "revenue": 165841.96,
         "total_tokens": 94766834060
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 160977.38,
-        "total_tokens": 487810242296
       },
       {
         "id": "x-ai/grok-4.6",
@@ -32461,7 +31723,7 @@
   },
   {
     "date": "2026-09-21",
-    "total_revenue": 24512267.16,
+    "total_revenue": 24408756.63,
     "models": [
       {
         "id": "openai/gpt-6-astra",
@@ -32620,12 +31882,6 @@
         "total_tokens": 80234123900
       },
       {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 103510.53,
-        "total_tokens": 501869218016
-      },
-      {
         "id": "qwen/qwen3.8-27b",
         "name": "Qwen: Qwen3.8 27B",
         "revenue": 76438.22,
@@ -32737,7 +31993,7 @@
   },
   {
     "date": "2026-09-22",
-    "total_revenue": 24970309.3,
+    "total_revenue": 24870769.46,
     "models": [
       {
         "id": "openai/gpt-6-astra",
@@ -32902,12 +32158,6 @@
         "total_tokens": 59522333736
       },
       {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 99539.84,
-        "total_tokens": 482617399211
-      },
-      {
         "id": "google/gemini-3.1-flash-lite",
         "name": "Google: Gemini 3.1 Flash Lite",
         "revenue": 71383.03,
@@ -33013,7 +32263,7 @@
   },
   {
     "date": "2026-09-23",
-    "total_revenue": 27262586.52,
+    "total_revenue": 27168436.74,
     "models": [
       {
         "id": "openai/gpt-6-astra",
@@ -33190,12 +32440,6 @@
         "total_tokens": 167222260206
       },
       {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 94149.78,
-        "total_tokens": 456483783693
-      },
-      {
         "id": "google/gemini-3.1-flash-lite",
         "name": "Google: Gemini 3.1 Flash Lite",
         "revenue": 75845.77,
@@ -33289,7 +32533,7 @@
   },
   {
     "date": "2026-09-24",
-    "total_revenue": 26804373.53,
+    "total_revenue": 26667233.55,
     "models": [
       {
         "id": "openai/gpt-6-astra",
@@ -33448,12 +32692,6 @@
         "total_tokens": 1138661880704
       },
       {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 137139.98,
-        "total_tokens": 415575685914
-      },
-      {
         "id": "xiaomi/mimo-v2.6-pro",
         "name": "Xiaomi: MiMo-V2.6-Pro",
         "revenue": 115646.46,
@@ -33565,7 +32803,7 @@
   },
   {
     "date": "2026-09-25",
-    "total_revenue": 28922396.93,
+    "total_revenue": 28877565.61,
     "models": [
       {
         "id": "anthropic/claude-fable-5.1",
@@ -33754,12 +32992,6 @@
         "total_tokens": 214114762125
       },
       {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 44831.32,
-        "total_tokens": 217363957648
-      },
-      {
         "id": "openai/gpt-oss-120b",
         "name": "OpenAI: gpt-oss-120b",
         "revenue": 37585.07,
@@ -33841,7 +33073,7 @@
   },
   {
     "date": "2026-09-26",
-    "total_revenue": 21154391.25,
+    "total_revenue": 21106458.97,
     "models": [
       {
         "id": "openai/gpt-6-astra",
@@ -34018,12 +33250,6 @@
         "total_tokens": 57976742371
       },
       {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 47932.28,
-        "total_tokens": 232398920442
-      },
-      {
         "id": "upstage/solar-pro4",
         "name": "Upstage: Solar Pro 4",
         "revenue": 47881.67,
@@ -34117,7 +33343,7 @@
   },
   {
     "date": "2026-09-27",
-    "total_revenue": 17292464.98,
+    "total_revenue": 17238298.62,
     "models": [
       {
         "id": "openai/gpt-6-astra",
@@ -34276,12 +33502,6 @@
         "total_tokens": 841010990367
       },
       {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 54166.36,
-        "total_tokens": 262624758617
-      },
-      {
         "id": "upstage/solar-pro4",
         "name": "Upstage: Solar Pro 4",
         "revenue": 46941.84,
@@ -34393,7 +33613,7 @@
   },
   {
     "date": "2026-09-28",
-    "total_revenue": 25462273.98,
+    "total_revenue": 25373415.1,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -34570,12 +33790,6 @@
         "total_tokens": 66175667564
       },
       {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 88858.88,
-        "total_tokens": 430830913934
-      },
-      {
         "id": "google/gemini-3.1-flash-lite",
         "name": "Google: Gemini 3.1 Flash Lite",
         "revenue": 71365.14,
@@ -34669,7 +33883,7 @@
   },
   {
     "date": "2026-09-29",
-    "total_revenue": 27378792.09,
+    "total_revenue": 27288490.98,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -34858,12 +34072,6 @@
         "total_tokens": 54739811747
       },
       {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 90301.11,
-        "total_tokens": 437823584291
-      },
-      {
         "id": "google/gemini-3.1-flash-lite",
         "name": "Google: Gemini 3.1 Flash Lite",
         "revenue": 74762.63,
@@ -34945,7 +34153,7 @@
   },
   {
     "date": "2026-09-30",
-    "total_revenue": 30497988.67,
+    "total_revenue": 30416323.11,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -35134,12 +34342,6 @@
         "total_tokens": 70022255456
       },
       {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 81665.56,
-        "total_tokens": 395954245479
-      },
-      {
         "id": "google/gemini-3.1-flash-lite",
         "name": "Google: Gemini 3.1 Flash Lite",
         "revenue": 70358.9,
@@ -35221,7 +34423,7 @@
   },
   {
     "date": "2026-10-01",
-    "total_revenue": 35009131.55,
+    "total_revenue": 34935389.53,
     "models": [
       {
         "id": "openai/gpt-6-astra",
@@ -35404,12 +34606,6 @@
         "total_tokens": 52859408383
       },
       {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 73742.02,
-        "total_tokens": 223460678361
-      },
-      {
         "id": "google/gemini-3.1-flash-lite",
         "name": "Google: Gemini 3.1 Flash Lite",
         "revenue": 64465.93,
@@ -35497,7 +34693,7 @@
   },
   {
     "date": "2026-10-02",
-    "total_revenue": 31750613.88,
+    "total_revenue": 31707879.07,
     "models": [
       {
         "id": "openai/gpt-6-astra",
@@ -35674,12 +34870,6 @@
         "total_tokens": 748543750000
       },
       {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 42734.81,
-        "total_tokens": 207199060607
-      },
-      {
         "id": "deepseek/deepseek-v4-pro",
         "name": "DeepSeek: DeepSeek V4 Pro 0423",
         "revenue": 39341.81,
@@ -35767,7 +34957,7 @@
   },
   {
     "date": "2026-10-03",
-    "total_revenue": 22020235.64,
+    "total_revenue": 21981444.69,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -35932,12 +35122,6 @@
         "total_tokens": 59272111108
       },
       {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 38790.95,
-        "total_tokens": 188077314486
-      },
-      {
         "id": "deepseek/deepseek-v4-pro",
         "name": "DeepSeek: DeepSeek V4 Pro 0423",
         "revenue": 30079.77,
@@ -36043,7 +35227,7 @@
   },
   {
     "date": "2026-10-04",
-    "total_revenue": 20317030.27,
+    "total_revenue": 20278198.13,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -36202,12 +35386,6 @@
         "total_tokens": 56076776020
       },
       {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 38832.14,
-        "total_tokens": 188277022087
-      },
-      {
         "id": "deepseek/deepseek-v4-flash",
         "name": "DeepSeek: DeepSeek V4 Flash 0423",
         "revenue": 31457.63,
@@ -36313,7 +35491,7 @@
   },
   {
     "date": "2026-10-05",
-    "total_revenue": 32996461.52,
+    "total_revenue": 32950977.66,
     "models": [
       {
         "id": "deepseek/deepseek-v4.1-flash",
@@ -36490,12 +35668,6 @@
         "total_tokens": 150911677139
       },
       {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 45483.86,
-        "total_tokens": 220527783445
-      },
-      {
         "id": "deepseek/deepseek-v4-pro",
         "name": "DeepSeek: DeepSeek V4 Pro 0423",
         "revenue": 37455.01,
@@ -36583,7 +35755,7 @@
   },
   {
     "date": "2026-10-06",
-    "total_revenue": 35929140.17,
+    "total_revenue": 35843253.24,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -36748,12 +35920,6 @@
         "total_tokens": 68915973396
       },
       {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 85886.93,
-        "total_tokens": 260263433505
-      },
-      {
         "id": "google/gemini-3.1-flash-lite",
         "name": "Google: Gemini 3.1 Flash Lite",
         "revenue": 68353.02,
@@ -36859,7 +36025,7 @@
   },
   {
     "date": "2026-10-07",
-    "total_revenue": 36537461.77,
+    "total_revenue": 36440475.87,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -37024,12 +36190,6 @@
         "total_tokens": 182225220243
       },
       {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 96985.9,
-        "total_tokens": 293896655608
-      },
-      {
         "id": "google/gemini-2.5-flash-image",
         "name": "Google: Nano Banana (Gemini 2.5 Flash Image)",
         "revenue": 91205.6,
@@ -37135,7 +36295,7 @@
   },
   {
     "date": "2026-10-08",
-    "total_revenue": 37117139.6,
+    "total_revenue": 36963300.19,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -37282,12 +36442,6 @@
         "total_tokens": 75776627649
       },
       {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 153839.41,
-        "total_tokens": 466180018103
-      },
-      {
         "id": "minimax/minimax-m3",
         "name": "MiniMax: MiniMax M3",
         "revenue": 151012.72,
@@ -37411,7 +36565,7 @@
   },
   {
     "date": "2026-10-09",
-    "total_revenue": 41781458.39,
+    "total_revenue": 41620736.83,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -37564,12 +36718,6 @@
         "total_tokens": 298919946507
       },
       {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 160721.56,
-        "total_tokens": 487035032677
-      },
-      {
         "id": "minimax/minimax-m3",
         "name": "MiniMax: MiniMax M3",
         "revenue": 156664.02,
@@ -37687,7 +36835,7 @@
   },
   {
     "date": "2026-10-10",
-    "total_revenue": 37117020.91,
+    "total_revenue": 37022910.58,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -37846,12 +36994,6 @@
         "total_tokens": 177886558942
       },
       {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 94110.33,
-        "total_tokens": 456292513032
-      },
-      {
         "id": "google/gemini-2.5-flash-image",
         "name": "Google: Nano Banana (Gemini 2.5 Flash Image)",
         "revenue": 71587.78,
@@ -37963,7 +37105,7 @@
   },
   {
     "date": "2026-10-11",
-    "total_revenue": 38114367.6,
+    "total_revenue": 38005597.72,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -38122,12 +37264,6 @@
         "total_tokens": 169862382976
       },
       {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 108769.88,
-        "total_tokens": 329605703330
-      },
-      {
         "id": "meta/muse-spark-1.3-contributor",
         "name": "Meta: Muse Spark 1.3 Contributor",
         "revenue": 61408.97,
@@ -38239,7 +37375,7 @@
   },
   {
     "date": "2026-10-12",
-    "total_revenue": 41113294.02,
+    "total_revenue": 40952978.17,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -38392,12 +37528,6 @@
         "total_tokens": 119932050940
       },
       {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 160315.85,
-        "total_tokens": 485805599260
-      },
-      {
         "id": "minimax/minimax-m3",
         "name": "MiniMax: MiniMax M3",
         "revenue": 151892.78,
@@ -38509,7 +37639,7 @@
   },
   {
     "date": "2026-10-13",
-    "total_revenue": 39793801.08,
+    "total_revenue": 39691818.65,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -38674,12 +37804,6 @@
         "total_tokens": 369627326900
       },
       {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 101982.43,
-        "total_tokens": 494460257092
-      },
-      {
         "id": "google/gemini-2.5-flash-image",
         "name": "Google: Nano Banana (Gemini 2.5 Flash Image)",
         "revenue": 83882.41,
@@ -38785,7 +37909,7 @@
   },
   {
     "date": "2026-10-14",
-    "total_revenue": 37891217.24,
+    "total_revenue": 37727369.58,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -38926,12 +38050,6 @@
         "total_tokens": 258672328112
       },
       {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 163847.66,
-        "total_tokens": 496508063265
-      },
-      {
         "id": "openai/gpt-5.4-mini",
         "name": "OpenAI: GPT-5.4 Mini",
         "revenue": 161319.1,
@@ -39061,7 +38179,7 @@
   },
   {
     "date": "2026-10-15",
-    "total_revenue": 36838762.7,
+    "total_revenue": 36670681.29,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -39196,12 +38314,6 @@
         "total_tokens": 245022426766
       },
       {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 168081.41,
-        "total_tokens": 509337607211
-      },
-      {
         "id": "xiaomi/mimo-v2.6-pro",
         "name": "Xiaomi: MiMo-V2.6-Pro",
         "revenue": 156829.74,
@@ -39331,7 +38443,7 @@
   },
   {
     "date": "2026-10-16",
-    "total_revenue": 34342356.59,
+    "total_revenue": 34243842.61,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -39496,12 +38608,6 @@
         "total_tokens": 85509820051
       },
       {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 98513.98,
-        "total_tokens": 477643557727
-      },
-      {
         "id": "anthropic/claude-haiku-5.5",
         "name": "Anthropic: Claude Haiku 5.5",
         "revenue": 90778.8,
@@ -39601,7 +38707,7 @@
   },
   {
     "date": "2026-10-17",
-    "total_revenue": 23615888.71,
+    "total_revenue": 23506129.33,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -39728,12 +38834,6 @@
         "name": "Xiaomi: MiMo-V2.6-Pro",
         "revenue": 131942.97,
         "total_tokens": 202211447140
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 109759.38,
-        "total_tokens": 332604194486
       },
       {
         "id": "google/gemini-3.7-flash",
@@ -39871,7 +38971,7 @@
   },
   {
     "date": "2026-10-18",
-    "total_revenue": 21773726.94,
+    "total_revenue": 21671013.4,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -39992,12 +39092,6 @@
         "name": "OpenAI: GPT-5.6 Luna",
         "revenue": 124361.71,
         "total_tokens": 177659591808
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 102713.54,
-        "total_tokens": 311253156701
       },
       {
         "id": "google/gemini-3.7-flash",
@@ -40141,7 +39235,7 @@
   },
   {
     "date": "2026-10-19",
-    "total_revenue": 29615088.07,
+    "total_revenue": 29511539.1,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -40288,12 +39382,6 @@
         "total_tokens": 61319869793
       },
       {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 103548.97,
-        "total_tokens": 502055607111
-      },
-      {
         "id": "deepseek/deepseek-v4-flash",
         "name": "DeepSeek: DeepSeek V4 Flash 0423",
         "revenue": 85486.07,
@@ -40411,7 +39499,7 @@
   },
   {
     "date": "2026-10-20",
-    "total_revenue": 36704506.8,
+    "total_revenue": 36533886.63,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -40526,12 +39614,6 @@
         "name": "DeepSeek: DeepSeek V4 Pro 0423",
         "revenue": 203435.51,
         "total_tokens": 141975665135
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 170620.17,
-        "total_tokens": 517030813251
       },
       {
         "id": "google/gemini-3-flash-preview",
@@ -40681,7 +39763,7 @@
   },
   {
     "date": "2026-10-21",
-    "total_revenue": 37314715.15,
+    "total_revenue": 37170393.63,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -40828,12 +39910,6 @@
         "total_tokens": 253936979104
       },
       {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 144321.52,
-        "total_tokens": 437337934680
-      },
-      {
         "id": "deepseek/deepseek-v4-pro",
         "name": "DeepSeek: DeepSeek V4 Pro 0423",
         "revenue": 136067.62,
@@ -40957,7 +40033,7 @@
   },
   {
     "date": "2026-10-22",
-    "total_revenue": 45760446.95,
+    "total_revenue": 45608616.95,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -41110,12 +40186,6 @@
         "total_tokens": 232718516034
       },
       {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 151830.0,
-        "total_tokens": 460090895991
-      },
-      {
         "id": "xiaomi/mimo-v2.6-pro",
         "name": "Xiaomi: MiMo-V2.6-Pro",
         "revenue": 143502.18,
@@ -41233,7 +40303,7 @@
   },
   {
     "date": "2026-10-23",
-    "total_revenue": 48324112.55,
+    "total_revenue": 48235220.56,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -41410,12 +40480,6 @@
         "total_tokens": 78570782795
       },
       {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 88891.99,
-        "total_tokens": 430991448782
-      },
-      {
         "id": "deepseek/deepseek-v4-flash",
         "name": "DeepSeek: DeepSeek V4 Flash 0423",
         "revenue": 82043.9,
@@ -41509,7 +40573,7 @@
   },
   {
     "date": "2026-10-24",
-    "total_revenue": 32646816.38,
+    "total_revenue": 32529781.27,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -41650,12 +40714,6 @@
         "total_tokens": 52638246983
       },
       {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 117035.11,
-        "total_tokens": 354651859680
-      },
-      {
         "id": "xiaomi/mimo-v2.6-pro",
         "name": "Xiaomi: MiMo-V2.6-Pro",
         "revenue": 116185.3,
@@ -41785,7 +40843,7 @@
   },
   {
     "date": "2026-10-25",
-    "total_revenue": 27029929.15,
+    "total_revenue": 26957579.22,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -41950,12 +41008,6 @@
         "total_tokens": 349295370634
       },
       {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 72349.93,
-        "total_tokens": 350787523867
-      },
-      {
         "id": "deepseek/deepseek-v4-flash",
         "name": "DeepSeek: DeepSeek V4 Flash 0423",
         "revenue": 69742.89,
@@ -42061,7 +41113,7 @@
   },
   {
     "date": "2026-10-26",
-    "total_revenue": 33956617.27,
+    "total_revenue": 33848583.1,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -42226,12 +41278,6 @@
         "total_tokens": 54618192437
       },
       {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 108034.17,
-        "total_tokens": 523802042363
-      },
-      {
         "id": "anthropic/claude-haiku-5.5",
         "name": "Anthropic: Claude Haiku 5.5",
         "revenue": 103686.52,
@@ -42337,7 +41383,7 @@
   },
   {
     "date": "2026-10-27",
-    "total_revenue": 35802818.84,
+    "total_revenue": 35707189.46,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -42520,12 +41566,6 @@
         "total_tokens": 112506081105
       },
       {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 95629.38,
-        "total_tokens": 463657596583
-      },
-      {
         "id": "deepseek/deepseek-v4-flash",
         "name": "DeepSeek: DeepSeek V4 Flash 0423",
         "revenue": 91849.6,
@@ -42613,7 +41653,7 @@
   },
   {
     "date": "2026-10-28",
-    "total_revenue": 38887635.9,
+    "total_revenue": 38791712.23,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -42790,12 +41830,6 @@
         "total_tokens": 114681848354
       },
       {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 95923.67,
-        "total_tokens": 465084439385
-      },
-      {
         "id": "xiaomi/mimo-v2.6-flash",
         "name": "Xiaomi: MiMo-V2.6-Flash",
         "revenue": 93703.15,
@@ -42889,7 +41923,7 @@
   },
   {
     "date": "2026-10-29",
-    "total_revenue": 46757022.74,
+    "total_revenue": 46662148.26,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -43054,12 +42088,6 @@
         "total_tokens": 177450398159
       },
       {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 94874.48,
-        "total_tokens": 459997462840
-      },
-      {
         "id": "xiaomi/mimo-v2.6-flash",
         "name": "Xiaomi: MiMo-V2.6-Flash",
         "revenue": 89454.51,
@@ -43159,7 +42187,7 @@
   },
   {
     "date": "2026-10-30",
-    "total_revenue": 38954223.96,
+    "total_revenue": 38814303.5,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -43300,12 +42328,6 @@
         "total_tokens": 82720194038
       },
       {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 139920.46,
-        "total_tokens": 424001384914
-      },
-      {
         "id": "thinkingmachines/inkling",
         "name": "Thinking Machines: Inkling",
         "revenue": 137045.59,
@@ -43435,7 +42457,7 @@
   },
   {
     "date": "2026-10-31",
-    "total_revenue": 25912651.13,
+    "total_revenue": 25791333.28,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -43582,12 +42604,6 @@
         "total_tokens": 1832407402968
       },
       {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 121317.85,
-        "total_tokens": 367629860227
-      },
-      {
         "id": "google/gemini-3.7-flash",
         "name": "Google: Gemini 3.7 Flash",
         "revenue": 120135.41,
@@ -43711,7 +42727,7 @@
   },
   {
     "date": "2026-11-01",
-    "total_revenue": 26134900.64,
+    "total_revenue": 26015681.77,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -43858,12 +42874,6 @@
         "total_tokens": 1410325136160
       },
       {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 119218.87,
-        "total_tokens": 361269312110
-      },
-      {
         "id": "google/gemini-3.7-flash",
         "name": "Google: Gemini 3.7 Flash",
         "revenue": 109941.08,
@@ -43993,7 +43003,7 @@
   },
   {
     "date": "2026-11-02",
-    "total_revenue": 38249266.59,
+    "total_revenue": 38098647.71,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -44134,12 +43144,6 @@
         "total_tokens": 2584974354262
       },
       {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 150618.88,
-        "total_tokens": 456420846032
-      },
-      {
         "id": "thinkingmachines/inkling",
         "name": "Thinking Machines: Inkling",
         "revenue": 142298.22,
@@ -44275,7 +43279,7 @@
   },
   {
     "date": "2026-11-03",
-    "total_revenue": 39741879.92,
+    "total_revenue": 39586374.81,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -44422,12 +43426,6 @@
         "total_tokens": 91629499822
       },
       {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 155505.11,
-        "total_tokens": 471227602462
-      },
-      {
         "id": "google/gemini-3.7-flash",
         "name": "Google: Gemini 3.7 Flash",
         "revenue": 132688.69,
@@ -44557,7 +43555,7 @@
   },
   {
     "date": "2026-11-04",
-    "total_revenue": 40311018.9,
+    "total_revenue": 40226892.56,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -44710,12 +43708,6 @@
         "total_tokens": 143235739382
       },
       {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 84126.34,
-        "total_tokens": 407885293928
-      },
-      {
         "id": "qwen/qwen3.8-27b",
         "name": "Qwen: Qwen3.8 27B",
         "revenue": 81525.02,
@@ -44827,7 +43819,7 @@
   },
   {
     "date": "2026-11-05",
-    "total_revenue": 39888387.46,
+    "total_revenue": 39764294.92,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -44980,12 +43972,6 @@
         "total_tokens": 157543879658
       },
       {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 124092.54,
-        "total_tokens": 376037986918
-      },
-      {
         "id": "minimax/minimax-m3.1-flash",
         "name": "MiniMax: MiniMax M3.1 Flash",
         "revenue": 123153.03,
@@ -45097,7 +44083,7 @@
   },
   {
     "date": "2026-11-06",
-    "total_revenue": 39169416.85,
+    "total_revenue": 39062479.89,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -45250,12 +44236,6 @@
         "total_tokens": 109233858477
       },
       {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 106936.96,
-        "total_tokens": 324051407953
-      },
-      {
         "id": "deepseek/deepseek-v4-pro",
         "name": "DeepSeek: DeepSeek V4 Pro 0423",
         "revenue": 106553.86,
@@ -45367,7 +44347,7 @@
   },
   {
     "date": "2026-11-07",
-    "total_revenue": 31351198.05,
+    "total_revenue": 31274581.61,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -45514,12 +44494,6 @@
         "total_tokens": 140597019361
       },
       {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 76616.44,
-        "total_tokens": 232171031469
-      },
-      {
         "id": "minimax/minimax-m3",
         "name": "MiniMax: MiniMax M3",
         "revenue": 67796.17,
@@ -45637,7 +44611,7 @@
   },
   {
     "date": "2026-11-08",
-    "total_revenue": 28753286.32,
+    "total_revenue": 28709286.93,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -45814,12 +44788,6 @@
         "total_tokens": 52639597454
       },
       {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 43999.39,
-        "total_tokens": 213330390078
-      },
-      {
         "id": "deepseek/deepseek-v4-flash",
         "name": "DeepSeek: DeepSeek V4 Flash 0423",
         "revenue": 43213.23,
@@ -45907,7 +44875,7 @@
   },
   {
     "date": "2026-11-09",
-    "total_revenue": 35112675.44,
+    "total_revenue": 35006223.9,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -46048,12 +45016,6 @@
         "total_tokens": 376725679260
       },
       {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 106451.54,
-        "total_tokens": 322580414003
-      },
-      {
         "id": "minimax/minimax-m3.1-flash",
         "name": "MiniMax: MiniMax M3.1 Flash",
         "revenue": 104786.94,
@@ -46177,7 +45139,7 @@
   },
   {
     "date": "2026-11-10",
-    "total_revenue": 42437446.56,
+    "total_revenue": 42370262.05,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -46372,12 +45334,6 @@
         "total_tokens": 78915561001
       },
       {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 67184.51,
-        "total_tokens": 325743088660
-      },
-      {
         "id": "meta/muse-spark-1.3-contributor",
         "name": "Meta: Muse Spark 1.3 Contributor",
         "revenue": 65089.41,
@@ -46453,7 +45409,7 @@
   },
   {
     "date": "2026-11-11",
-    "total_revenue": 46514298.14,
+    "total_revenue": 46446133.7,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -46642,12 +45598,6 @@
         "total_tokens": 95172257037
       },
       {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 68164.44,
-        "total_tokens": 330494256114
-      },
-      {
         "id": "google/gemini-3.1-flash-lite",
         "name": "Google: Gemini 3.1 Flash Lite",
         "revenue": 66220.51,
@@ -46729,7 +45679,7 @@
   },
   {
     "date": "2026-11-12",
-    "total_revenue": 43075475.02,
+    "total_revenue": 42964020.53,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -46900,12 +45850,6 @@
         "total_tokens": 186680830618
       },
       {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 111454.49,
-        "total_tokens": 337740863690
-      },
-      {
         "id": "z-ai/glm-5.3-flash",
         "name": "Z.ai: GLM 5.3 Flash",
         "revenue": 97002.47,
@@ -47005,7 +45949,7 @@
   },
   {
     "date": "2026-11-13",
-    "total_revenue": 48349376.57,
+    "total_revenue": 48278193.72,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -47188,12 +46132,6 @@
         "total_tokens": 132085587797
       },
       {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 71182.85,
-        "total_tokens": 345128969907
-      },
-      {
         "id": "google/gemini-3.1-flash-lite",
         "name": "Google: Gemini 3.1 Flash Lite",
         "revenue": 69292.19,
@@ -47281,7 +46219,7 @@
   },
   {
     "date": "2026-11-14",
-    "total_revenue": 35535065.2,
+    "total_revenue": 35488586.3,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -47488,12 +46426,6 @@
         "total_tokens": 153322025229
       },
       {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 46478.9,
-        "total_tokens": 225352226834
-      },
-      {
         "id": "thinkingmachines/inkling-2-small",
         "name": "Thinking Machines: Inkling 2 Small",
         "revenue": 41509.46,
@@ -47557,7 +46489,7 @@
   },
   {
     "date": "2026-11-15",
-    "total_revenue": 27603057.98,
+    "total_revenue": 27549284.32,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
@@ -47750,12 +46682,6 @@
         "name": "MiniMax: MiniMax M3",
         "revenue": 56266.89,
         "total_tokens": 75022517052
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "revenue": 53773.66,
-        "total_tokens": 162950485373
       },
       {
         "id": "deepseek/deepseek-v4-flash",
@@ -54571,55 +53497,55 @@
   },
   {
     "date": "2026-12-10",
-    "total_revenue": 66979041.47,
+    "total_revenue": 66979394.69,
     "models": [
       {
         "id": "anthropic/claude-opus-5.5",
         "name": "Anthropic: Claude Opus 5.5",
-        "revenue": 23278161.86,
-        "total_tokens": 1939846821590
+        "revenue": 23278216.68,
+        "total_tokens": 1939851389620
       },
       {
         "id": "anthropic/claude-fable-5.2",
         "name": "Anthropic: Claude Fable 5.2",
-        "revenue": 10331061.69,
-        "total_tokens": 430460903919
+        "revenue": 10331097.25,
+        "total_tokens": 430462385402
       },
       {
         "id": "moonshotai/kimi-k3.1-pro",
         "name": "MoonshotAI: Kimi K3.1 Pro",
-        "revenue": 6078297.63,
-        "total_tokens": 1455356788077
+        "revenue": 6078449.63,
+        "total_tokens": 1455393183705
       },
       {
         "id": "google/gemini-4-neon",
         "name": "Google: Gemini 4 Neon",
-        "revenue": 5752673.06,
-        "total_tokens": 639185895641
+        "revenue": 5752731.7,
+        "total_tokens": 639192411153
       },
       {
         "id": "deepseek/deepseek-v4.1-flash",
         "name": "DeepSeek: DeepSeek V4.1 Flash",
-        "revenue": 3608969.45,
-        "total_tokens": 12029898152856
+        "revenue": 3608972.74,
+        "total_tokens": 12029909130138
       },
       {
         "id": "anthropic/claude-sonnet-5.5",
         "name": "Anthropic: Claude Sonnet 5.5",
-        "revenue": 3284554.38,
-        "total_tokens": 547425730825
+        "revenue": 3284557.5,
+        "total_tokens": 547426249458
       },
       {
         "id": "openai/gpt-6.2-sol",
         "name": "OpenAI: GPT-6.2 Sol",
-        "revenue": 2727094.6,
-        "total_tokens": 454515767297
+        "revenue": 2727096.87,
+        "total_tokens": 454516145048
       },
       {
         "id": "openai/gpt-6.1-sol",
         "name": "OpenAI: GPT-6.1 Sol",
-        "revenue": 1875822.16,
-        "total_tokens": 312637026937
+        "revenue": 1875848.25,
+        "total_tokens": 312641375476
       },
       {
         "id": "amazon/ergo-1.0",
@@ -54630,14 +53556,14 @@
       {
         "id": "z-ai/glm-5.4",
         "name": "Z.ai: GLM 5.4",
-        "revenue": 812025.29,
-        "total_tokens": 280008720658
+        "revenue": 812026.53,
+        "total_tokens": 280009148344
       },
       {
         "id": "moonshotai/kimi-k3",
         "name": "MoonshotAI: Kimi K3",
-        "revenue": 731901.52,
-        "total_tokens": 90964643583
+        "revenue": 731902.65,
+        "total_tokens": 90964784191
       },
       {
         "id": "google/gemini-3.8-flash",
@@ -54648,8 +53574,8 @@
       {
         "id": "deepseek/deepseek-v4.1-flash",
         "name": "DeepSeek: DeepSeek V4.1 Flash",
-        "revenue": 601055.29,
-        "total_tokens": 2003517621362
+        "revenue": 601056.07,
+        "total_tokens": 2003520221958
       },
       {
         "id": "openai/gpt-6-sol",
@@ -54666,50 +53592,50 @@
       {
         "id": "minimax/minimax-m4",
         "name": "MiniMax: MiniMax M4",
-        "revenue": 489843.7,
-        "total_tokens": 251201898509
+        "revenue": 489844.14,
+        "total_tokens": 251202124788
       },
       {
         "id": "openai/gpt-6.1-terra",
         "name": "OpenAI: GPT-6.1 Terra",
-        "revenue": 473007.68,
-        "total_tokens": 157669226789
+        "revenue": 473008.14,
+        "total_tokens": 157669379449
       },
       {
         "id": "z-ai/glm-5.3-flash",
         "name": "Z.ai: GLM 5.3 Flash",
-        "revenue": 429531.04,
-        "total_tokens": 1930476583701
+        "revenue": 429533.63,
+        "total_tokens": 1930488244665
       },
       {
         "id": "openai/gpt-6-luna",
         "name": "OpenAI: GPT-6 Luna",
-        "revenue": 407396.46,
-        "total_tokens": 1357988208260
+        "revenue": 407396.55,
+        "total_tokens": 1357988486946
       },
       {
         "id": "z-ai/glm-5.2",
         "name": "Z.ai: GLM 5.2",
-        "revenue": 338096.89,
-        "total_tokens": 116444597912
+        "revenue": 338098.84,
+        "total_tokens": 116445270359
       },
       {
         "id": "z-ai/glm-5.3",
         "name": "Z.ai: GLM 5.3",
-        "revenue": 283871.55,
-        "total_tokens": 386298631067
+        "revenue": 283872.65,
+        "total_tokens": 386300125450
       },
       {
         "id": "tencent/hy4",
         "name": "Tencent: Hy4",
-        "revenue": 207422.36,
-        "total_tokens": 124391219210
+        "revenue": 207423.61,
+        "total_tokens": 124391968906
       },
       {
         "id": "tencent/hy4-flash",
         "name": "Tencent: Hy4 flash",
-        "revenue": 191264.96,
-        "total_tokens": 1089828853120
+        "revenue": 191265.56,
+        "total_tokens": 1089832267959
       },
       {
         "id": "anthropic/claude-haiku-5.5",
@@ -54726,20 +53652,20 @@
       {
         "id": "minimax/minimax-m3.1-flash",
         "name": "MiniMax: MiniMax M3.1 Flash",
-        "revenue": 144649.63,
-        "total_tokens": 771464673622
+        "revenue": 144649.93,
+        "total_tokens": 771466318889
       },
       {
         "id": "qwen/qwen3.8-27b",
         "name": "Qwen: Qwen3.8 27B",
-        "revenue": 111551.33,
-        "total_tokens": 110446865170
+        "revenue": 111552.2,
+        "total_tokens": 110447726355
       },
       {
         "id": "deepseek/deepseek-v4-pro",
         "name": "DeepSeek: DeepSeek V4 Pro 0423",
-        "revenue": 109063.93,
-        "total_tokens": 102754788466
+        "revenue": 109064.85,
+        "total_tokens": 102755649545
       },
       {
         "id": "openai/gpt-5.6-luna",
@@ -54750,8 +53676,8 @@
       {
         "id": "google/gemini-3.1-flash-lite",
         "name": "Google: Gemini 3.1 Flash Lite",
-        "revenue": 91702.94,
-        "total_tokens": 104803356958
+        "revenue": 91703.04,
+        "total_tokens": 104803472357
       },
       {
         "id": "meta/muse-ember",
@@ -54762,14 +53688,14 @@
       {
         "id": "xiaomi/mimo-v2.6-pro",
         "name": "Xiaomi: MiMo-V2.6-Pro",
-        "revenue": 76160.19,
-        "total_tokens": 116720597978
+        "revenue": 76160.94,
+        "total_tokens": 116721744401
       },
       {
         "id": "meta/muse-spark-1.3-contributor",
         "name": "Meta: Muse Spark 1.3 Contributor",
-        "revenue": 68093.44,
-        "total_tokens": 453956297468
+        "revenue": 68093.46,
+        "total_tokens": 453956410484
       },
       {
         "id": "minimax/minimax-m3",
@@ -54780,8 +53706,8 @@
       {
         "id": "xiaomi/mimo-v2.6-flash",
         "name": "Xiaomi: MiMo-V2.6-Flash",
-        "revenue": 62998.2,
-        "total_tokens": 299991417695
+        "revenue": 63000.07,
+        "total_tokens": 300000312691
       },
       {
         "id": "deepseek/deepseek-v4-flash",
@@ -54792,38 +53718,38 @@
       {
         "id": "thinkingmachines/inkling-2-small",
         "name": "Thinking Machines: Inkling 2 Small",
-        "revenue": 46617.4,
-        "total_tokens": 143438159895
+        "revenue": 46617.6,
+        "total_tokens": 143438783198
       },
       {
         "id": "openai/gpt-oss-120b",
         "name": "OpenAI: gpt-oss-120b",
-        "revenue": 35086.47,
-        "total_tokens": 155939880734
+        "revenue": 35086.56,
+        "total_tokens": 155940245905
       },
       {
         "id": "deepseek/deepseek-v4-flash",
         "name": "DeepSeek: DeepSeek V4 Flash 0423",
-        "revenue": 34578.13,
-        "total_tokens": 256134262392
+        "revenue": 34578.45,
+        "total_tokens": 256136636000
       },
       {
         "id": "qwen/qwen3.8-flash",
         "name": "Qwen: Qwen3.8 Flash",
-        "revenue": 28532.48,
-        "total_tokens": 115282748214
+        "revenue": 28532.67,
+        "total_tokens": 115283522893
       },
       {
         "id": "qwen/qwen4-35b-a3b",
         "name": "Qwen: Qwen4 35B A3B",
-        "revenue": 22611.67,
-        "total_tokens": 269186550075
+        "revenue": 22611.71,
+        "total_tokens": 269187060100
       },
       {
         "id": "google/gemma-4-31b-it",
         "name": "Google: Gemma 4 31B",
-        "revenue": 21352.69,
-        "total_tokens": 97057686129
+        "revenue": 21352.82,
+        "total_tokens": 97058267017
       },
       {
         "id": "upstage/solar-mini-4-5",
@@ -54835,19 +53761,295 @@
         "id": "meta/muse-ember-1.1:free",
         "name": "Meta: Muse Ember 1.1 (free)",
         "revenue": 0.0,
-        "total_tokens": 2571661085665
+        "total_tokens": 2571662884814
       },
       {
         "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
         "name": "NVIDIA: Nemotron 3 Ultra (free)",
         "revenue": 0.0,
-        "total_tokens": 504917290773
+        "total_tokens": 504928446405
       },
       {
         "id": "nvidia/nemotron-3.5-super-vl:free",
         "name": "NVIDIA: Nemotron 3.5 Super VL (free)",
         "revenue": 0.0,
-        "total_tokens": 324029077874
+        "total_tokens": 324032325759
+      }
+    ]
+  },
+  {
+    "date": "2026-12-11",
+    "total_revenue": 58986512.7,
+    "models": [
+      {
+        "id": "anthropic/claude-opus-5.5",
+        "name": "Anthropic: Claude Opus 5.5",
+        "revenue": 20341166.3,
+        "total_tokens": 1695097191842
+      },
+      {
+        "id": "anthropic/claude-fable-5.2",
+        "name": "Anthropic: Claude Fable 5.2",
+        "revenue": 7884488.48,
+        "total_tokens": 328520353357
+      },
+      {
+        "id": "google/gemini-4-neon",
+        "name": "Google: Gemini 4 Neon",
+        "revenue": 4879614.02,
+        "total_tokens": 542179336009
+      },
+      {
+        "id": "moonshotai/kimi-k3.1-pro",
+        "name": "MoonshotAI: Kimi K3.1 Pro",
+        "revenue": 4516392.26,
+        "total_tokens": 1081382080059
+      },
+      {
+        "id": "deepseek/deepseek-v4.1-flash",
+        "name": "DeepSeek: DeepSeek V4.1 Flash",
+        "revenue": 4301725.76,
+        "total_tokens": 14339085867957
+      },
+      {
+        "id": "anthropic/claude-sonnet-5.5",
+        "name": "Anthropic: Claude Sonnet 5.5",
+        "revenue": 3371089.66,
+        "total_tokens": 561848277446
+      },
+      {
+        "id": "openai/gpt-6.2-sol",
+        "name": "OpenAI: GPT-6.2 Sol",
+        "revenue": 2720135.26,
+        "total_tokens": 453355876390
+      },
+      {
+        "id": "openai/gpt-6.1-sol",
+        "name": "OpenAI: GPT-6.1 Sol",
+        "revenue": 2163064.19,
+        "total_tokens": 360510698688
+      },
+      {
+        "id": "amazon/ergo-1.0",
+        "name": "Amazon Ergo",
+        "revenue": 1295982.89,
+        "total_tokens": 647991445743
+      },
+      {
+        "id": "google/gemini-4-carbon",
+        "name": "Google: Gemini 4 Carbon",
+        "revenue": 1147111.8,
+        "total_tokens": 95592649742
+      },
+      {
+        "id": "z-ai/glm-5.4",
+        "name": "Z.ai: GLM 5.4",
+        "revenue": 733650.36,
+        "total_tokens": 252982883463
+      },
+      {
+        "id": "deepseek/deepseek-v4.1-flash",
+        "name": "DeepSeek: DeepSeek V4.1 Flash",
+        "revenue": 586571.11,
+        "total_tokens": 1955237038370
+      },
+      {
+        "id": "google/gemini-3.8-flash",
+        "name": "Google: Gemini 3.8 Flash",
+        "revenue": 551530.35,
+        "total_tokens": 222840546155
+      },
+      {
+        "id": "openai/gpt-6.1-terra",
+        "name": "OpenAI: GPT-6.1 Terra",
+        "revenue": 505949.27,
+        "total_tokens": 168649755477
+      },
+      {
+        "id": "google/gemini-4-hydrogen",
+        "name": "Google: Gemini 4 Hydrogen",
+        "revenue": 500028.48,
+        "total_tokens": 111117440275
+      },
+      {
+        "id": "z-ai/glm-5.3-flash",
+        "name": "Z.ai: GLM 5.3 Flash",
+        "revenue": 494072.4,
+        "total_tokens": 2220550115815
+      },
+      {
+        "id": "openai/gpt-6-luna",
+        "name": "OpenAI: GPT-6 Luna",
+        "revenue": 358035.12,
+        "total_tokens": 1193450413542
+      },
+      {
+        "id": "qwen/qwen4-max",
+        "name": "Qwen: Qwen4 Max",
+        "revenue": 270112.43,
+        "total_tokens": 94776292610
+      },
+      {
+        "id": "z-ai/glm-5.3",
+        "name": "Z.ai: GLM 5.3",
+        "revenue": 254963.65,
+        "total_tokens": 346960130012
+      },
+      {
+        "id": "z-ai/glm-5.2",
+        "name": "Z.ai: GLM 5.2",
+        "revenue": 244370.2,
+        "total_tokens": 84164008905
+      },
+      {
+        "id": "tencent/hy4",
+        "name": "Tencent: Hy4",
+        "revenue": 209991.23,
+        "total_tokens": 125931770502
+      },
+      {
+        "id": "tencent/hy4-flash",
+        "name": "Tencent: Hy4 flash",
+        "revenue": 183496.02,
+        "total_tokens": 1045561377933
+      },
+      {
+        "id": "google/gemini-3-flash-preview",
+        "name": "Google: Gemini 3 Flash Preview",
+        "revenue": 165871.4,
+        "total_tokens": 94783656136
+      },
+      {
+        "id": "anthropic/claude-haiku-5.5",
+        "name": "Anthropic: Claude Haiku 5.5",
+        "revenue": 160121.75,
+        "total_tokens": 533739180759
+      },
+      {
+        "id": "minimax/minimax-m3.1-flash",
+        "name": "MiniMax: MiniMax M3.1 Flash",
+        "revenue": 117140.86,
+        "total_tokens": 624751240799
+      },
+      {
+        "id": "qwen/qwen3.8-27b",
+        "name": "Qwen: Qwen3.8 27B",
+        "revenue": 115396.65,
+        "total_tokens": 114254113215
+      },
+      {
+        "id": "openai/gpt-5.6-luna",
+        "name": "OpenAI: GPT-5.6 Luna",
+        "revenue": 113155.78,
+        "total_tokens": 161651119824
+      },
+      {
+        "id": "deepseek/deepseek-v4-pro",
+        "name": "DeepSeek: DeepSeek V4 Pro 0423",
+        "revenue": 103519.04,
+        "total_tokens": 98124634333
+      },
+      {
+        "id": "meta/muse-ember",
+        "name": "Meta: Muse Ember",
+        "revenue": 92512.96,
+        "total_tokens": 308376537316
+      },
+      {
+        "id": "google/gemini-3.1-flash-lite",
+        "name": "Google: Gemini 3.1 Flash Lite",
+        "revenue": 83619.28,
+        "total_tokens": 95564889412
+      },
+      {
+        "id": "thinkingmachines/inkling-2-small",
+        "name": "Thinking Machines: Inkling 2 Small",
+        "revenue": 76082.35,
+        "total_tokens": 234099541438
+      },
+      {
+        "id": "xiaomi/mimo-v2.6-pro",
+        "name": "Xiaomi: MiMo-V2.6-Pro",
+        "revenue": 74105.57,
+        "total_tokens": 113571754880
+      },
+      {
+        "id": "meta/muse-spark-1.3-contributor",
+        "name": "Meta: Muse Spark 1.3 Contributor",
+        "revenue": 69280.97,
+        "total_tokens": 461873165150
+      },
+      {
+        "id": "minimax/minimax-m3",
+        "name": "MiniMax: MiniMax M3",
+        "revenue": 68057.21,
+        "total_tokens": 90742950308
+      },
+      {
+        "id": "xiaomi/mimo-v2.6-flash",
+        "name": "Xiaomi: MiMo-V2.6-Flash",
+        "revenue": 60535.16,
+        "total_tokens": 288262666092
+      },
+      {
+        "id": "deepseek/deepseek-v4-flash",
+        "name": "DeepSeek: DeepSeek V4 Flash 0423",
+        "revenue": 41291.24,
+        "total_tokens": 305861051039
+      },
+      {
+        "id": "deepseek/deepseek-v4-flash",
+        "name": "DeepSeek: DeepSeek V4 Flash 0423",
+        "revenue": 31463.23,
+        "total_tokens": 233060929346
+      },
+      {
+        "id": "google/gemma-4-31b-it",
+        "name": "Google: Gemma 4 31B",
+        "revenue": 27428.31,
+        "total_tokens": 91427697637
+      },
+      {
+        "id": "qwen/qwen3.8-flash",
+        "name": "Qwen: Qwen3.8 Flash",
+        "revenue": 22897.02,
+        "total_tokens": 92513225656
+      },
+      {
+        "id": "openai/gpt-oss-120b",
+        "name": "OpenAI: gpt-oss-120b",
+        "revenue": 21127.97,
+        "total_tokens": 93902074966
+      },
+      {
+        "id": "qwen/qwen4-35b-a3b",
+        "name": "Qwen: Qwen4 35B A3B",
+        "revenue": 18400.32,
+        "total_tokens": 219051457744
+      },
+      {
+        "id": "upstage/solar-mini-4-5",
+        "name": "Upstage: Solar Mini 4.5",
+        "revenue": 10964.39,
+        "total_tokens": 438575789736
+      },
+      {
+        "id": "meta/muse-ember-1.1:free",
+        "name": "Meta: Muse Ember 1.1 (free)",
+        "revenue": 0.0,
+        "total_tokens": 3244089376130
+      },
+      {
+        "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "name": "NVIDIA: Nemotron 3 Ultra (free)",
+        "revenue": 0.0,
+        "total_tokens": 563835915552
+      },
+      {
+        "id": "nvidia/nemotron-3.5-super-vl:free",
+        "name": "NVIDIA: Nemotron 3.5 Super VL (free)",
+        "revenue": 0.0,
+        "total_tokens": 281778075698
       }
     ]
   }
