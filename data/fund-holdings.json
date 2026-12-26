@@ -38,6 +38,17 @@
           "ticker": "BRK.A"
         },
         {
+          "name": "Berkshire Hathaway Inc",
+          "class": "Common Stock",
+          "value": 0,
+          "shares": 11,
+          "weight": 0,
+          "is_13g": true,
+          "form_type": "13D/A",
+          "event_date": "2026-12-21",
+          "ticker": "BRK.A"
+        },
+        {
           "name": "Apple Inc",
           "class": "COM",
           "value": 75901188420.0,
@@ -78,7 +89,7 @@
           "class": "COM",
           "value": 24812509222.0,
           "shares": 455860908,
-          "ticker": "BAC-PS",
+          "ticker": "BAC-PE",
           "weight": 8.156735067147453,
           "is_13g": false
         },
