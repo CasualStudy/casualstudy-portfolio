@@ -1,28 +1,28 @@
 {
-  "last_updated": "2026-12-31 08:31:35 EST",
+  "last_updated": "2027-01-01 08:31:27 EST",
   "data": {
     "SPY": {
       "today": {
-        "date": "2026-12-30",
-        "classic_dir": "Up",
-        "classic_pct": 0.02,
+        "date": "2026-12-31",
+        "classic_dir": "Down",
+        "classic_pct": 0.18,
         "classic_bucket": "<0.5%",
         "range_dir": null,
         "range_pct": 0.0,
         "range_bucket": null,
-        "open": 736.42,
-        "prev_close": 736.27,
-        "prev_high": 738.67,
-        "prev_low": 734.55
+        "open": 728.3,
+        "prev_close": 729.61,
+        "prev_high": 736.98,
+        "prev_low": 726.93
       },
       "stats": {
         "5Y": {
           "Classic": {
             "Up": {
               "<0.5%": {
-                "total": 479,
-                "filled": 352,
-                "prob": 73.5
+                "total": 481,
+                "filled": 355,
+                "prob": 73.8
               },
               "0.5%-1%": {
                 "total": 153,
@@ -47,9 +47,9 @@
             },
             "Down": {
               "<0.5%": {
-                "total": 378,
-                "filled": 289,
-                "prob": 76.5
+                "total": 376,
+                "filled": 286,
+                "prob": 76.1
               },
               "0.5%-1%": {
                 "total": 114,
@@ -134,9 +134,9 @@
           "Classic": {
             "Up": {
               "<0.5%": {
-                "total": 1027,
-                "filled": 719,
-                "prob": 70.0
+                "total": 1030,
+                "filled": 722,
+                "prob": 70.1
               },
               "0.5%-1%": {
                 "total": 291,
@@ -161,9 +161,9 @@
             },
             "Down": {
               "<0.5%": {
-                "total": 750,
-                "filled": 575,
-                "prob": 76.7
+                "total": 747,
+                "filled": 571,
+                "prob": 76.4
               },
               "0.5%-1%": {
                 "total": 206,
@@ -217,8 +217,8 @@
             },
             "Down": {
               "<0.5%": {
-                "total": 266,
-                "filled": 215,
+                "total": 265,
+                "filled": 214,
                 "prob": 80.8
               },
               "0.5%-1%": {
@@ -248,19 +248,19 @@
           "Classic": {
             "Up": {
               "<0.5%": {
-                "total": 2984,
-                "filled": 2244,
-                "prob": 75.2
+                "total": 2981,
+                "filled": 2237,
+                "prob": 75.0
               },
               "0.5%-1%": {
                 "total": 887,
-                "filled": 422,
-                "prob": 47.6
+                "filled": 419,
+                "prob": 47.2
               },
               "1%-2%": {
                 "total": 283,
-                "filled": 82,
-                "prob": 29.0
+                "filled": 83,
+                "prob": 29.3
               },
               "2%-3%": {
                 "total": 49,
@@ -275,14 +275,14 @@
             },
             "Down": {
               "<0.5%": {
-                "total": 2329,
-                "filled": 1852,
-                "prob": 79.5
+                "total": 2333,
+                "filled": 1853,
+                "prob": 79.4
               },
               "0.5%-1%": {
                 "total": 632,
-                "filled": 295,
-                "prob": 46.7
+                "filled": 294,
+                "prob": 46.5
               },
               "1%-2%": {
                 "total": 286,
@@ -291,8 +291,8 @@
               },
               "2%-3%": {
                 "total": 55,
-                "filled": 21,
-                "prob": 38.2
+                "filled": 22,
+                "prob": 40.0
               },
               ">=3%": {
                 "total": 22,
@@ -304,9 +304,9 @@
           "Range": {
             "Up": {
               "<0.5%": {
-                "total": 1380,
+                "total": 1378,
                 "filled": 1120,
-                "prob": 81.2
+                "prob": 81.3
               },
               "0.5%-1%": {
                 "total": 255,
@@ -315,8 +315,8 @@
               },
               "1%-2%": {
                 "total": 71,
-                "filled": 19,
-                "prob": 26.8
+                "filled": 18,
+                "prob": 25.4
               },
               "2%-3%": {
                 "total": 18,
@@ -331,9 +331,9 @@
             },
             "Down": {
               "<0.5%": {
-                "total": 764,
-                "filled": 641,
-                "prob": 83.9
+                "total": 769,
+                "filled": 646,
+                "prob": 84.0
               },
               "0.5%-1%": {
                 "total": 192,
@@ -362,31 +362,31 @@
     },
     "QQQ": {
       "today": {
-        "date": "2026-12-30",
-        "classic_dir": "Up",
-        "classic_pct": 0.24,
+        "date": "2026-12-31",
+        "classic_dir": "Down",
+        "classic_pct": 0.2,
         "classic_bucket": "<0.5%",
         "range_dir": null,
         "range_pct": 0.0,
         "range_bucket": null,
-        "open": 676.37,
-        "prev_close": 674.72,
-        "prev_high": 679.33,
-        "prev_low": 673.3
+        "open": 668.32,
+        "prev_close": 669.63,
+        "prev_high": 677.92,
+        "prev_low": 665.42
       },
       "stats": {
         "5Y": {
           "Classic": {
             "Up": {
               "<0.5%": {
-                "total": 382,
-                "filled": 289,
+                "total": 383,
+                "filled": 290,
                 "prob": 75.7
               },
               "0.5%-1%": {
                 "total": 175,
-                "filled": 83,
-                "prob": 47.4
+                "filled": 84,
+                "prob": 48.0
               },
               "1%-2%": {
                 "total": 99,
@@ -406,9 +406,9 @@
             },
             "Down": {
               "<0.5%": {
-                "total": 304,
-                "filled": 244,
-                "prob": 80.3
+                "total": 303,
+                "filled": 243,
+                "prob": 80.2
               },
               "0.5%-1%": {
                 "total": 152,
@@ -435,9 +435,9 @@
           "Range": {
             "Up": {
               "<0.5%": {
-                "total": 183,
-                "filled": 152,
-                "prob": 83.1
+                "total": 184,
+                "filled": 153,
+                "prob": 83.2
               },
               "0.5%-1%": {
                 "total": 83,
@@ -493,14 +493,14 @@
           "Classic": {
             "Up": {
               "<0.5%": {
-                "total": 853,
-                "filled": 628,
-                "prob": 73.6
+                "total": 856,
+                "filled": 631,
+                "prob": 73.7
               },
               "0.5%-1%": {
                 "total": 362,
-                "filled": 161,
-                "prob": 44.5
+                "filled": 162,
+                "prob": 44.8
               },
               "1%-2%": {
                 "total": 169,
@@ -520,9 +520,9 @@
             },
             "Down": {
               "<0.5%": {
-                "total": 628,
-                "filled": 493,
-                "prob": 78.5
+                "total": 625,
+                "filled": 490,
+                "prob": 78.4
               },
               "0.5%-1%": {
                 "total": 262,
@@ -549,9 +549,9 @@
           "Range": {
             "Up": {
               "<0.5%": {
-                "total": 461,
-                "filled": 359,
-                "prob": 77.9
+                "total": 463,
+                "filled": 362,
+                "prob": 78.2
               },
               "0.5%-1%": {
                 "total": 145,
@@ -607,14 +607,14 @@
           "Classic": {
             "Up": {
               "<0.5%": {
-                "total": 2358,
-                "filled": 1841,
-                "prob": 78.1
+                "total": 2361,
+                "filled": 1842,
+                "prob": 78.0
               },
               "0.5%-1%": {
                 "total": 945,
-                "filled": 492,
-                "prob": 52.1
+                "filled": 497,
+                "prob": 52.6
               },
               "1%-2%": {
                 "total": 468,
@@ -634,24 +634,24 @@
             },
             "Down": {
               "<0.5%": {
-                "total": 1820,
-                "filled": 1486,
+                "total": 1818,
+                "filled": 1484,
                 "prob": 81.6
               },
               "0.5%-1%": {
                 "total": 699,
-                "filled": 393,
-                "prob": 56.2
+                "filled": 396,
+                "prob": 56.7
               },
               "1%-2%": {
                 "total": 436,
-                "filled": 187,
-                "prob": 42.9
+                "filled": 185,
+                "prob": 42.4
               },
               "2%-3%": {
                 "total": 85,
-                "filled": 25,
-                "prob": 29.4
+                "filled": 24,
+                "prob": 28.2
               },
               ">=3%": {
                 "total": 42,
@@ -664,8 +664,8 @@
             "Up": {
               "<0.5%": {
                 "total": 1063,
-                "filled": 852,
-                "prob": 80.2
+                "filled": 854,
+                "prob": 80.3
               },
               "0.5%-1%": {
                 "total": 315,
@@ -674,8 +674,8 @@
               },
               "1%-2%": {
                 "total": 133,
-                "filled": 50,
-                "prob": 37.6
+                "filled": 51,
+                "prob": 38.3
               },
               "2%-3%": {
                 "total": 23,
@@ -690,14 +690,14 @@
             },
             "Down": {
               "<0.5%": {
-                "total": 573,
+                "total": 570,
                 "filled": 497,
-                "prob": 86.7
+                "prob": 87.2
               },
               "0.5%-1%": {
                 "total": 208,
-                "filled": 116,
-                "prob": 55.8
+                "filled": 117,
+                "prob": 56.2
               },
               "1%-2%": {
                 "total": 129,
@@ -706,8 +706,8 @@
               },
               "2%-3%": {
                 "total": 32,
-                "filled": 13,
-                "prob": 40.6
+                "filled": 12,
+                "prob": 37.5
               },
               ">=3%": {
                 "total": 17,
